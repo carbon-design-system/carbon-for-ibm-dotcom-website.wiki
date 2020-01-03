@@ -9,6 +9,6 @@ The Cupcake website is part of a controlled adoption of the new Carbon Design Sy
 🚨The roadmap for the Digital Design System, based on our planned design and development path. It is a list of our priorities in various broad initiative areas.
 
 
-👉 If you would like to view the Cupcake website specific roadmap and priority, you can view it [here](https://ibm.box.com/s/shfaj40t7zhi1cd2l3wgrhz0dx1tg9c2).
+👉 If you would like to view the Cupcake website specific roadmap and priority, you can view it [here](Cupcake Website 2020 task list).
 
 🚨The Document is not a delivery commitment and is subject to change based on user needs and feedback.
