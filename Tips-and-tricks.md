@@ -1,3 +1,5 @@
+Here are some tips and tricks for using the Gatsby theme.
+
 # How to open a destination page in a new window
 
 Instead of linking with markdown as follows:
