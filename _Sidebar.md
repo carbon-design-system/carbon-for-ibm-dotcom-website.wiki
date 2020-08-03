@@ -1,4 +1,4 @@
-* **Draft guidelines**
+* **Draft design guidelines**
   * [Type pairings](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Type-sizes-and-spacing)
   * [Expressive theme research](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Expressive-Theme:-research)
   * [2x Grid formula](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2x-Grid-formula)
