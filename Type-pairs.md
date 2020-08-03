@@ -11,4 +11,4 @@ These are some of the common and known type-parings. This document defines the s
 ***
 
 
-##### The source file for the above specs is <a href="https://github.com/carbon-design-system/digital-design-ideation/blob/master/file-dump/images/wiki--type-parings/type-pairings.png" target="_blank">here</a>.
+##### The source file for the above specs is <a href="https://ibm.box.com/s/ik1wfuqjedh0xybj3pvh6gykukwlk9g1" target="_blank">here</a>.
