@@ -1,6 +1,6 @@
 # Welcome to the IBM.com Library website wiki!
 
-This is a place for mainly two things:
+This is a companion space for the official IBM.com Library website. We currently have two sections here:
 
 ##### Draft guidelines
 Some of the work-in-progress draft guidelines will be published here for early adopters, before officially being incorporated into the website.
