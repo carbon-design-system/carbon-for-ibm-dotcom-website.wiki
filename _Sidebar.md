@@ -6,4 +6,5 @@
   * [2x Grid formula](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2x-Grid-formula)
   * [Glossary](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Glossary)
 * **Publishing guidelines**
+  * [Publishing process](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2020-website-content-publishing-process)
   * [Tips & trick](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Publishing-tips-and-tricks)
