@@ -7,3 +7,4 @@ These are some of the common and known type-parings. This document defines the s
 ##### The source file for the above specs is [here](https://github.com/carbon-design-system/digital-design-ideation/blob/master/file-dump/images/wiki--type-parings/type-pairings.png).
 
 # Link-pairing
+![Type pairings](https://github.com/carbon-design-system/digital-design-ideation/blob/master/file-dump/images/wiki--type-parings/link-pairing.png)
