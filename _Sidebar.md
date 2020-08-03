@@ -1,4 +1,3 @@
-* [Home](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/0.-Home)
 * Draft guidelines
   * [Type pairings](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Type-sizes-and-spacing)
   * [Expressive theme research](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Expressive-Theme:-research)
