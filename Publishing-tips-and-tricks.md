@@ -13,3 +13,21 @@ Link using the HTML anchor tag as follows:
 # How to create em dash with markdown
 
 Add the `&mdash;` in between the name and the &mdash; will show up.
+
+# Applying grid to images and content
+Use the following two React components to create rows and columns.
+
+`<Row>` creates a row.
+`<Column>` creates a column.
+
+The following example creates a column structure that spans 8 columns, leaving the right 4 columns empty.
+
+```
+<Row>
+<Column colMd={8} colLg={8}>
+
+![Base type size change](../../images/guidelines/expressive-theme/exp-theme-research-visual.png)
+
+</Column>
+</Row>
+```
