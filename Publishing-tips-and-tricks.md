@@ -1,6 +1,6 @@
 Here are some tips and tricks for using the Gatsby theme.
 
-# How to open a destination page in a new window
+### How to open a destination page in a new window
 
 Instead of linking with markdown as follows:
 
@@ -10,11 +10,15 @@ Link using the HTML anchor tag as follows:
 
 ```<a href="https://ibm.box.com/s/26ze6is6ff50nohlx5v28fubkh2w2f2x" target="_blank">link</a>```
 
-# How to create em dash with markdown
+<hr>
+
+### How to create em dash with markdown
 
 Add the `&mdash;` in between the name and the &mdash; will show up.
 
-# Applying grid to images and content
+<hr>
+
+### Applying grid to images and content
 Use the following two React components to create rows and columns.
 
 `<Row>` creates a row.
@@ -31,3 +35,11 @@ The following example creates a column structure that spans 8 columns, leaving t
 </Column>
 </Row>
 ```
+
+<hr>
+
+### Adding a horizontal rule
+
+Use the following element:
+
+`<hr/>`
