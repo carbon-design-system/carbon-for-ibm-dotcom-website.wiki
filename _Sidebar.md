@@ -7,5 +7,5 @@
   * [Glossary](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Glossary)
 * **Publishing guidelines**
   * [Publishing process](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2020-website-content-publishing-process)
-  * [Tips & trick](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Publishing-tips-and-tricks)
+  * [Tips & tricks](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Publishing-tips-and-tricks)
   * [Content crafting](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/content-crafting)
