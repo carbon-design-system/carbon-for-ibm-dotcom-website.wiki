@@ -1,4 +1,4 @@
-For anyone interested in contributing to the Carbon Design System website, we follow a set of guidelines to ensure consistency across site content.
+For anyone interested in contributing to the Carbon for IBM.com website, we follow a set of guidelines to ensure consistency across site content.
 
 1. Read these production guidelines for best practices. 
 2. Look over our [markdown cheatsheet](https://gatsby-theme-carbon.now.sh/components/markdown/) for how to properly style content. 
