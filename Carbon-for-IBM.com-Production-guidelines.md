@@ -3,9 +3,8 @@ For anyone interested in contributing to the Carbon for IBM.com website, we foll
 1. Read these production guidelines for best practices. 
 2. Look over our [markdown cheatsheet](https://gatsby-theme-carbon.now.sh/components/markdown/) for how to properly style content. 
 2. Create your content, images, etc.
-3. Submit a PR to the `carbon-for-ibm-dotcom-website`. Check out our [how-to guide](https://github.com/carbon-design-system/carbon-website/wiki/Updating-content-on-carbondesignsystem.com) for help.
+3. Submit a PR to the `carbon-for-ibm-dotcom-website`.
 
-For Pattern contributions, you can use our Markdown template for guidance when documenting your pattern.
 
 ### Index
 * [Writing content](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/#writing-content)
@@ -24,10 +23,11 @@ For Pattern contributions, you can use our Markdown template for guidance when d
 
 # Writing content
 
-The website is written in markdown, which makes it easy for anyone to contribute content in a systematic way. If you are not familiar with markdown, check out Carbon's handy markdown styling [cheatsheet](https://github.com/carbon-design-system/carbon-website/wiki/Markdown-cheatsheet).
+The website is written in markdown, which makes it easy for anyone to contribute content in a systematic way. If you are not familiar with markdown, check out [markdown cheatsheet](https://gatsby-theme-carbon.now.sh/components/markdown/).
 
 - Aim for a friendly and encouraging tone.
 - Speak directly to the user. You can use the second person pronoun ("you").
+- Use “the user” when it doesn’t have to be multiple, and “users” when the notion of multiple users is needed.
 - Keep sentences and paragraphs short and focused.
 - Be clear and concise by removing unnecessary words. The more concise the text, the easier it is for all users to understand.
 - Use sentence case for everything, including component names, e.g. `Content switcher` and `Data table`.
