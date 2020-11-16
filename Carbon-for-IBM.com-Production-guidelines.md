@@ -3,7 +3,7 @@ For anyone interested in contributing to the Carbon for IBM.com website, we foll
 1. Read these production guidelines for best practices. 
 2. Look over our [markdown cheatsheet](https://gatsby-theme-carbon.now.sh/components/markdown/) for how to properly style content. 
 2. Create your content, images, etc.
-3. Submit a PR to the `carbon-website`. Check out our [how-to guide](https://github.com/carbon-design-system/carbon-website/wiki/Updating-content-on-carbondesignsystem.com) for help.
+3. Submit a PR to the `carbon-for-ibm-dotcom-website`. Check out our [how-to guide](https://github.com/carbon-design-system/carbon-website/wiki/Updating-content-on-carbondesignsystem.com) for help.
 
 For Pattern contributions, you can use our Markdown template for guidance when documenting your pattern.
 
