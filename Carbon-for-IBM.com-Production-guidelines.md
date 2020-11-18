@@ -43,10 +43,10 @@ We support four image sizes based on type:
 
 | SIZE | WIDTH (PX) | TYPE |  EXAMPLE |
 |------- |---------|---------|---------|
-| Large/lg    | 1120px    | Wide format images and larger components (Ex. Masthead)      |  EXAMPLE |
-| Medium/md    | 736px    | Full width image       |  EXAMPLE |
-| Small/sm    | 448px    | Half width image, small components (Ex. Buttons), and cropped images  |  EXAMPLE |
-| Extra small/xs    | 352px    | Half width image, ex-small components. Usually a 2 up do/don't pair|  EXAMPLE |
+| Large/lg    | 1120px    | Wide format images and larger components (Ex. Masthead)      |  Masthead/ Masthead Level 0 image: https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/components/masthead |
+| Medium/md    | 736px    | Full width image       |  Card/Default image: https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/components/card |
+| Small/sm    | 448px    | Half width image, and cropped images  |  No current example |
+| Extra small/xs    | 352px    | Half width image, ex-small components. Usually a 2 up do/don't pair|  Layout/2X Grid do/don't images:https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/guidelines/layout |
 
 
 Please export images at largest size an image would ever appear.
@@ -61,19 +61,23 @@ The artwork in an image does not have to fill the full image size. White space i
 The Carbon fro IBM.com website supports and hosts `JPG`, `PNG`, `SVG` and `GIF` image formats. 
 
 
-### JPG
-- JPG is preferred for raster-graphics, like static images and photographs (to show redlined components, for example).
+### JPG/JPEG
+- JPEG is a file extension that stands for Joint Photographic Experts Group, JEPG is defined with the additional extension as JPG.
+- JPG is preferred for raster-graphics, like static images and photographs (Ex. Lead space).
+- While the JPG format is great for color and photographs, it is also important to note that there is a slight loss of quality due to compression.
 
 ### PNG
- 
+- PNG is a file extension that stands for Portable Network Graphics. 
 - PNG is used for graphs, diagrams, and anywhere you want to display flat colors and lines that won’t need to scale up. They are a lossless image format, which means when they are compressed, they don’t lose any data. They also allow for alpha transparency. When you need to overlay an image on a different colored background, PNG files work well. 
 - **Note:** Text inside of a png is not accessible and therefore a PNG should never contain important information that cannot be accessed elsewhere on the page.
 
 ### SVG
-- SVG (Scalable Vector Graphic) is preferred for vector-graphics. 
+- SVG is a file extension that stands for Scalable Vector Graphic.
+- SVG is preferred for vector-graphics. 
 - Use an SVG file format when you have a flat, relatively simple asset such as logos, icons, basic shapes, and line art. Accessible text inside SVGs is possible but long strands of copy should be avoided.
 
 ### GIF
+- GIF is a file extension that stands for Graphics Interchange Format. 
 - GIFs are the preferred animation image format used on Carbon to show motion and interactions examples.
  
 ## Exporting PNG and SVG
