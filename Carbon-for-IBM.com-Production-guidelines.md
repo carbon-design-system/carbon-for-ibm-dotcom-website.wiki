@@ -45,7 +45,7 @@ We support four image sizes based on type:
 |------- |---------|---------|---------|
 | Large/lg    | 1120px    | Wide format images and larger components (Ex. Masthead)      |  Masthead/ Masthead Level 0 image: https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/components/masthead |
 | Medium/md    | 736px    | Full width image       |  Card/Default image: https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/components/card |
-| Small/sm    | 448px    | Half width image, and cropped images  |  No current example |
+| Small/sm    | 448px    | Half width image, and cropped images  |   -  |
 | Extra small/xs    | 352px    | Half width image, ex-small components. Usually a 2 up do/don't pair|  Layout/2X Grid do/don't images:https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/guidelines/layout |
 
 
