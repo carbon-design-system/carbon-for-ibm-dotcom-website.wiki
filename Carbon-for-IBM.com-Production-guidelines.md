@@ -41,7 +41,7 @@ The website is written in markdown, which makes it easy for anyone to contribute
 ## Sizes
 We support four image sizes based on type:
 
-| SIZE | WIDTH (PX) | TYPE |  EXAMPLE |
+| SIZE | WIDTH | TYPE |  EXAMPLE |
 |------- |---------|---------|---------|
 | Large/lg    | 1120px    | Wide format images and larger components (Ex. Masthead)      |  Masthead/ Masthead Level 0 image: https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/components/masthead |
 | Medium/md    | 736px    | Full width image       |  Card/Default image: https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/components/card |
