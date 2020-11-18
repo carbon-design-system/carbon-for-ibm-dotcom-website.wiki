@@ -49,7 +49,7 @@ We support four image sizes based on type:
 | Extra small/xs    | 352px    | Half width image, ex-small components. Usually a 2 up do/don't pair|  Layout/2X Grid do/don't images:https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/guidelines/layout |
 
 
-Please export images at largest size an image would ever appear.
+Please export images at 2x size.
 
 Images should have white background. When presenting components on Gray 10 theme, use a 16px white border on the image so it doesn't blend into webpage background. 
 
