@@ -1,6 +1,6 @@
 * [**Home**](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki)
   * [General best practices](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/General-best-practices)
-  * [Carbon for IBM.com Production guidelines](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Production-guidelines)
+  * [Carbon for IBM.com Production guidelines](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Carbon-for-IBM.com-Production-guidelines)
 * **Design guideline drafts**
   * [Character count standards](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Character-count-standards)
   * [Type pairings](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Type-sizes-and-spacing)
