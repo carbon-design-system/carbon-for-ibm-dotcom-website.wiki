@@ -58,15 +58,14 @@ The artwork in an image does not have to fill the full image size. White space i
 > **Pro-tip:** Two half width images (290px) can be arranged side by side to give the appearance of a full image. This allows images to stack a responsive breakpoints without having to generate two sets of images. 
 
 ## File type
-The Carbon website supports and hosts `JPG`, `PNG`, `SVG` and `GIF` image formats. 
+The Carbon fro IBM.com website supports and hosts `JPG`, `PNG`, `SVG` and `GIF` image formats. 
 
 
 ### JPG
-- PNG is preferred
+- JPG is preferred for raster-graphics, like static images and photographs (to show redlined components, for example).
 
 ### PNG
-
-- PNG is preferred for raster-graphics, like static images and photographs (to show redlined components, for example). 
+ 
 - PNG is used for graphs, diagrams, and anywhere you want to display flat colors and lines that won’t need to scale up. They are a lossless image format, which means when they are compressed, they don’t lose any data. They also allow for alpha transparency. When you need to overlay an image on a different colored background, PNG files work well. 
 - **Note:** Text inside of a png is not accessible and therefore a PNG should never contain important information that cannot be accessed elsewhere on the page.
 
