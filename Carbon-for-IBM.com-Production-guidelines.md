@@ -78,7 +78,6 @@ The Carbon website supports and hosts `PNG`, `SVG` and `GIF` image formats.
 For images to render properly, export them from Sketch or Illustrator by:
 
 * Aligning all elements to the pixel grid
-* Using one of the three image sizes: 290px, 604px, 894px
 * Export at 2x for PNG
 * Background should be transparent
 
