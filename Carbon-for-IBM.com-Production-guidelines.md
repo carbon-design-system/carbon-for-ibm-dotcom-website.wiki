@@ -41,12 +41,12 @@ The website is written in markdown, which makes it easy for anyone to contribute
 ## Sizes
 We support four image sizes based on type:
 
-| SIZE | Width (PX) | TYPE | 
+| SIZE | WIDTH (PX) | TYPE |  EXAMPLE |
 |------- |---------|---------|
-| Large/lg    | 1120px    | Wide format images and larger components (Ex. Masthead)      |
-| Medium/md    | 736px    | Full width image       |
-| Small/sm    | 448px    | Half width image, small components (Ex. Buttons), and cropped images  |
-| Extra small/xs    | 352px    | Half width image, ex-small components. Usually a 2 up do/don't pair|
+| Large/lg    | 1120px    | Wide format images and larger components (Ex. Masthead)      |  EXAMPLE |
+| Medium/md    | 736px    | Full width image       |  EXAMPLE |
+| Small/sm    | 448px    | Half width image, small components (Ex. Buttons), and cropped images  |  EXAMPLE |
+| Extra small/xs    | 352px    | Half width image, ex-small components. Usually a 2 up do/don't pair|  EXAMPLE |
 
 
 Please export images at largest size an image would ever appear.
@@ -58,8 +58,11 @@ The artwork in an image does not have to fill the full image size. White space i
 > **Pro-tip:** Two half width images (290px) can be arranged side by side to give the appearance of a full image. This allows images to stack a responsive breakpoints without having to generate two sets of images. 
 
 ## File type
-The Carbon website supports and hosts `PNG`, `SVG` and `GIF` image formats. 
+The Carbon website supports and hosts `JPG`, `PNG`, `SVG` and `GIF` image formats. 
 
+
+### JPG
+- PNG is preferred
 
 ### PNG
 
@@ -89,18 +92,11 @@ Images are named using the format: `page-name-tabname-#.png`
 
 **Examples:** 
 
-Components > Data table > Usage tab
+components > section name > usge
 
-- `data-table-usage-1.png`
-
-- `data-table-usage-2.png`
+- `masthead-beheavor-default.jpg`
 
 
-Style > Layer > Overview
-
-- `layer-overview-1.png`
-
-- `layer-overview-2.png`
 
 
 ## Accessibility
