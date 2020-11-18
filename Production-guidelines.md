@@ -42,7 +42,7 @@ We support four image sizes based on type:
 
 | SIZE | Width (PX) | TYPE | 
 |------- |---------|---------|
-| Large/lg    | 1120px    | Wide format images and larger components (Ex. Data Tables)      |
+| Large/lg    | 1120px    | Wide format images and larger components (Ex. Masthead)      |
 | Medium/md    | 736px    | Full width image       |
 | Small/sm    | 448px    | Half width image, small components (Ex. Buttons), and cropped images  |
 | Extra small/xs    | 352px    | Half width image, ex-small components. Usually a 2 up do/don't pair.|
