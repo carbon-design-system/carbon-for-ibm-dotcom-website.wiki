@@ -4,6 +4,7 @@ For anyone interested in contributing to the Carbon for IBM.com website, we foll
 2. Look over our [markdown cheatsheet](https://gatsby-theme-carbon.now.sh/components/markdown/) for how to properly style content. 
 2. Create your content, images, etc.
 3. Submit a PR to the `carbon-for-ibm-dotcom-website`.
+4. View the [Contribution overview page](https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/contributions/overview) for contribution details.
 
 
 ### Index
