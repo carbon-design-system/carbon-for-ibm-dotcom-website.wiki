@@ -42,7 +42,7 @@ The website is written in markdown, which makes it easy for anyone to contribute
 We support four image sizes based on type:
 
 | SIZE | WIDTH (PX) | TYPE |  EXAMPLE |
-|------- |---------|---------|
+|------- |---------|---------|---------|
 | Large/lg    | 1120px    | Wide format images and larger components (Ex. Masthead)      |  EXAMPLE |
 | Medium/md    | 736px    | Full width image       |  EXAMPLE |
 | Small/sm    | 448px    | Half width image, small components (Ex. Buttons), and cropped images  |  EXAMPLE |
