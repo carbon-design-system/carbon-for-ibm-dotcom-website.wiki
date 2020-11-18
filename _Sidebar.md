@@ -10,4 +10,3 @@
 * **Publishing guidelines**
   * [Publishing process](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2020-website-content-publishing-process)
   * [Tips & tricks](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Publishing-tips-and-tricks)
-  * [Content crafting](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/content-crafting)
