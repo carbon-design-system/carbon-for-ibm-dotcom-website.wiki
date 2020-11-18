@@ -91,15 +91,12 @@ For images to render properly, export them from Sketch or Illustrator by:
 We recommend using the image sizes above and a tool called [GIF Brewery](http://gifbrewery.com/) for creating animated GIFs by recording from your desktop or open browser window. 
 
 ## Naming conventions
-Images are named using the format: `page-name-tabname-#.png`
+Images are named using the format: `page name - section name - usage.file format`
 
 **Examples:** 
 
-components > section name > usge
-
-- `masthead-beheavor-default.jpg`
-
-
+- `masthead-beheavor-default.png`
+- `footer-variations-usecase 01.jpg`
 
 
 ## Accessibility
