@@ -179,7 +179,7 @@ Link using the HTML anchor tag as follows:
 
 Add the `&mdash;` in between the name and the &mdash; will show up.
 
-### Applying grid to images and content
+### How to apply grid to images and content
 Use the following two React components to create rows and columns.
 
 `<Row>` creates a row.
@@ -197,8 +197,10 @@ The following example creates a column structure that spans 8 columns, leaving t
 </Row>
 ```
 
-### Adding a horizontal rule
+### How to add a horizontal rule
 
 Use the following element:
 
 `<hr/>`
+
+👉 To learn more about the Gatsby theme, please visit the [Gatsby Theme Carbon website](https://gatsby-theme-carbon.now.sh/).
