@@ -163,7 +163,7 @@ Spec lines have a 1px thickness and flat ends. To add endings to an open path in
 
 # Tips and tricks
 
-Here are some tips and tricks for using the Gatsby theme.
+Here are some tips and tricks for using the Gatsby theme. To learn more about the Gatsby theme, please visit the [Gatsby Theme Carbon website](https://gatsby-theme-carbon.now.sh/).
 
 ### How to open a destination page in a new window
 
@@ -202,5 +202,3 @@ The following example creates a column structure that spans 8 columns, leaving t
 Use the following element:
 
 `<hr/>`
-
-👉 To learn more about the Gatsby theme, please visit the [Gatsby Theme Carbon website](https://gatsby-theme-carbon.now.sh/).
