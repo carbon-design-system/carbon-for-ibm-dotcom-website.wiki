@@ -3,8 +3,8 @@
 * **Design guideline drafts**
   * [Character count standards](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Character-count-standards)
   * [Expressive theme research](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Expressive-Theme:-research)
-  * [2x Grid formula](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2x-Grid-formula)
   * [General best practices](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/General-best-practices)
+  * [2x Grid formula](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2x-Grid-formula)
   * [Glossary](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Glossary)
   * [Type pairings](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Type-sizes-and-spacing)
 * **Publishing guidelines**
