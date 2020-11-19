@@ -2,7 +2,7 @@
 
 This is a companion space for the official Carbon for IBM.com website. We currently have two sections here:
 
-##### Draft guidelines
+##### Design guideline drafts
 Some of the work-in-progress draft guidelines will be published here for early adopters, before officially being incorporated into the website.
 
 ##### Publishing guidelines
