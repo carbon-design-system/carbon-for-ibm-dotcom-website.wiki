@@ -19,6 +19,7 @@ For anyone interested in contributing to the Carbon for IBM.com website, we foll
    * [Code tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#code-tab)
    * [Usage tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#usage-tab)
    * [Style tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#style-tab)
+* [Tips and tricks](#tips-and-tricks)
 
 ----------------
 
@@ -159,3 +160,45 @@ Spec lines have a 1px thickness and flat ends. To add endings to an open path in
 | Purple blocks and lines | #8a3ffc| Spacing of units in components. |  - |
 
 ![spec-example-2.png](https://images.zenhubusercontent.com/5bbba771387e41362246f3dc/561f7612-2355-4b36-ac8b-353104e9a076)
+
+# Tips and tricks
+
+Here are some tips and tricks for using the Gatsby theme.
+
+### How to open a destination page in a new window
+
+Instead of linking with markdown as follows:
+
+```[link](https://ibm.box.com/s/26ze6is6ff50nohlx5v28fubkh2w2f2x)```
+
+Link using the HTML anchor tag as follows:
+
+```<a href="https://ibm.box.com/s/26ze6is6ff50nohlx5v28fubkh2w2f2x" target="_blank">link</a>```
+
+### How to create em dash with markdown
+
+Add the `&mdash;` in between the name and the &mdash; will show up.
+
+### Applying grid to images and content
+Use the following two React components to create rows and columns.
+
+`<Row>` creates a row.
+`<Column>` creates a column.
+
+The following example creates a column structure that spans 8 columns, leaving the right 4 columns empty.
+
+```
+<Row>
+<Column colMd={8} colLg={8}>
+
+![Base type size change](../../images/guidelines/expressive-theme/exp-theme-research-visual.png)
+
+</Column>
+</Row>
+```
+
+### Adding a horizontal rule
+
+Use the following element:
+
+`<hr/>`
