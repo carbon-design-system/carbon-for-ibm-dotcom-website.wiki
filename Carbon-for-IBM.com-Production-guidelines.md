@@ -1,20 +1,20 @@
 For anyone interested in contributing to the Carbon for IBM.com website, we follow a set of guidelines to ensure consistency across site content.
 
 1. Read these production guidelines for best practices. 
-2. Look over our [markdown cheatsheet](https://gatsby-theme-carbon.now.sh/components/markdown/) for how to properly style content. 
+2. For this site, Gatsby Theme with Markdown is used. Reference this page for details: [markdown cheatsheet](https://gatsby-theme-carbon.now.sh/components/markdown/). 
 2. Create your content, images, etc.
 3. Submit a PR to the `carbon-for-ibm-dotcom-website`.
 4. View the [Contribution overview page](https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/contributions/overview) for contribution details.
 
 
 ### Index
-* [Writing content](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/#writing-content)
-* [Creating images](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/#creating-images)
-   * [Sizes](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#sizes)
-   * [File types](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#file-type)
-   * [Exporting images](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#exporting-png-and-svg)
-   * [Naming conventions](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#naming-conventions)
-   * [Accessibility](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#accessibility)
+* [Writing content](#writing-content)
+* [Creating images](#creating-images)
+   * [Sizes](#sizes)
+   * [File types](#file-type)
+   * [Exporting images](#exporting-png-and-svg)
+   * [Naming conventions](#naming-conventions)
+   * [Accessibility](#accessibility)
 * [Creating content for component pages](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/#creating-content-for-component-pages)
    * [Code tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#code-tab)
    * [Usage tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#usage-tab)
