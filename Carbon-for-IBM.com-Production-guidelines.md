@@ -52,7 +52,7 @@ We support four image sizes based on type:
 
 Please export images at 2x size to support retina displays.
 
-Images should have a white background. When presenting components on the Gray 10 theme, use a 16px white border on the image so it doesn't blend into the webpage background. When presenting components on a white theme, use a 1px gray (ui-03/Gray20/#e0e0e00 border on the image so adopters can clearly see what is included in the component.
+Images should have a white background. When presenting components on the Gray 10 theme, use a 16px white border on the image so it doesn't blend into the webpage background. When presenting components on a white theme, use a 1px gray (ui-03/Gray20/#e0e0e0) border around the component itself, so adopters can see what is included in the component.
 
 The artwork in an image does not have to fill the full image size. White space is ok but the artwork should always be centered aligned on the image. If there is excessive or limited white space consider using a different size. 
 
