@@ -61,7 +61,7 @@ The artwork in an image does not have to fill the full image size. White space i
 
 ## Aspect ratio
 
-When cropping images, use a common 16:9, 4:3, 3:2, 2:1 or 1:1 aspect ratio unless otherwise specified for a particular format. These common aspect ratios work well with our 2x Grid foundation. They help create a visual rhythm within everything created using IBM Design Language—from UI components to signage, event spaces and beyond.
+When cropping images, use a common `16:9`, `4:3`, `3:2`, `2:1` or `1:1` aspect ratio unless otherwise specified for a particular format. These common aspect ratios work well with our 2x Grid foundation. They help create a visual rhythm within everything created using IBM Design Language—from UI components to signage, event spaces and beyond.
 
 
 ## File type
