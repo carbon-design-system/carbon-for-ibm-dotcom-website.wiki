@@ -11,6 +11,7 @@ For anyone interested in contributing to the Carbon for IBM.com website, we foll
 * [Writing content](#writing-content)
 * [Creating images](#creating-images)
    * [Sizes](#sizes)
+   * [Aspect ratio](#aspect-ratio)
    * [File types](#file-type)
    * [Exporting images](#exporting-png-and-svg)
    * [Naming conventions](#naming-conventions)
@@ -57,6 +58,11 @@ Images should have a white background. When presenting components on the Gray 10
 The artwork in an image does not have to fill the full image size. White space is ok but the artwork should always be centered aligned on the image. If there is excessive or limited white space consider using a different size. 
 
 > **Pro-tip:** Two half width images (290px) can be arranged side by side to give the appearance of a full image. This allows images to stack a responsive breakpoints without having to generate two sets of images. 
+
+## Aspect ratio
+
+When cropping images, use a common 16:9, 4:3, 3:2, 2:1 or 1:1 aspect ratio unless otherwise specified for a particular format. These common aspect ratios work well with our 2x Grid foundation. They help create a visual rhythm within everything created using IBM Design Language—from UI components to signage, event spaces and beyond.
+
 
 ## File type
 The Carbon fro IBM.com website supports and hosts `JPG`, `PNG`, `SVG` and `GIF` image formats. 
