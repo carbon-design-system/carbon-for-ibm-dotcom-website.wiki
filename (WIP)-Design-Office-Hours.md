@@ -22,7 +22,7 @@ IBM.com design office hours sign-up sheet can be viewed [here](https://ibm.box.c
 DGC Design Office Hours can ensure the design alignment between squads and teams, provide support for Carbon adoption, and review to help adopters create the best in class design.
 
 
-### What are the Design Office Hours covers?
+### What will the Design Office Hours covers?
 
 DGC Design Office Hours covers design-related questions, discussion, design review, critique, brainstorm, and ideation on possibilities to make your design outcome more impactful.
  
