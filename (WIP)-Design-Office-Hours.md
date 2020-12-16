@@ -1,6 +1,8 @@
 ## DGC Design Office Hours is a time reserved for makers of IBM.com to ask, share, and discuss design. 
 
-Design Office Hours are hosted **Every Wednesday at 10 am EST** by designers from the Digital Design System squad and the IBM.com Reboot squad will be available at a set time and day every week. The link to join is https://ibm.webex.com/meet/wonil.suh1.
+Design Office Hours are hosted **Every Wednesday at 10 am EST** by designers from the Digital Design System squad and the IBM.com Reboot squad will be available at a set time and day every week. 
+
+The link to join is `https://ibm.webex.com/meet/wonil.suh1`.
 
  
 ### Best practices for consideration when signing up
