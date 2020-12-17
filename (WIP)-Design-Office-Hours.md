@@ -29,8 +29,8 @@ DGC Design Office Hours covers design-related questions, discussion, design revi
 ### Who will be at the Design Office Hours?
 
 **The hosing teams:** 
-⭐️  Digital Design System Team: Olivia Flory, Jenny Sanchez, Wonil Suh. 
-⭐️ IBM.com Reboot Team: Lila Title, Shixie Trofimov
+⭐️  Digital Design System Team: Olivia, Jenny, and Wonil. 
+⭐️ IBM.com Reboot Team: Lila, and Shixie.
 
 **Attendees:** 
 This is open to anyone building IBM.com experiences. Initially, this will be open to a subset of IBM.com makers: Reboot team members and partners, and DGC designers
