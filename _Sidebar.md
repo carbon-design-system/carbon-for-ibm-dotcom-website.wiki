@@ -10,6 +10,7 @@
 * **Publishing guidelines**
   * [Carbon for IBM.com Production guidelines](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Carbon-for-IBM.com-Production-guidelines)
   * [Publishing process](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2020-website-content-publishing-process)
+  * [Markdown cheatsheet](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Markdown-cheatsheet)
   * [Tips & tricks](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Publishing-tips-and-tricks)
 * **Design Office Hours**
   * [(WIP) Design Office Hours ](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/(WIP)-Design-Office-Hours)
