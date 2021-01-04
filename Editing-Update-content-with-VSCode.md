@@ -38,7 +38,7 @@ Run `git push` from terminal The first time you do this is will give you and e
 ￼![image](https://user-images.githubusercontent.com/2753488/45694517-07921b80-bb25-11e8-8497-79555938abe6.png)
  
 ## Open new pull request
-* Go to GitHub in a browser  https://github.com/carbon-design-system/carbon-website
+* Go to GitHub in a browser  https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website
 * “New Pull Request” button
 * Click “Compare across forks”
 * Leave base fork default, and set the branch if needed 
