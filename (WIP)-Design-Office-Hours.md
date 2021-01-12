@@ -26,7 +26,7 @@ DGC Design Office Hours covers design-related questions, discussion, design revi
  
 ### Who will be at the Design Office Hours?
 
-The hosts are DGC designers: Olivia, Jenny, Wonil, Lila, and Shixie.
+**Hosts:** DGC designers - Olivia, Jenny, Wonil, Lila, and Shixie.
 
 **Attendees:** 
 This is open to anyone building IBM.com experiences. Initially, this will be open to a subset of IBM.com makers: Reboot team members and partners, and DGC designers
