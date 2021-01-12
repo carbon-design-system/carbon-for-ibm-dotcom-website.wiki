@@ -13,7 +13,7 @@ IBM.com design office hours sign-up sheet can be viewed [here](https://ibm.box.c
 
 👉 Sharing your designs beforehand with the hosting design teams usually helps the officers gain insight and make the discussion more efficient.
 
-👉 We strongly recommend sharing your designs even it's in the `prototyping stage` but `not necessarily a final or high fertility design`. By sharing early, it eyelid time for revision and further share instead of when it's close to the design delivery deadline.
+👉 We strongly recommend sharing your designs even it's in the `prototyping stage` but `not necessarily a final or high fidelity design`. By sharing early, it eyelid time for revision and further share instead of when it's close to the design delivery deadline.
 
 ### Why join Design Office Hours?
 
