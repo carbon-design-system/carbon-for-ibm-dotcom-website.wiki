@@ -13,4 +13,4 @@
   * [Markdown cheatsheet](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Markdown-cheatsheet)
   * [Tips & tricks](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Publishing-tips-and-tricks)
 * **Design Office Hours**
-  * [Design Office Hours](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/(WIP)-Design-Office-Hours)
+  * [Design Office Hours](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Design-Office-Hours)
