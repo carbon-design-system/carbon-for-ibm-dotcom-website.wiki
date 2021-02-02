@@ -39,16 +39,17 @@ The website is written in markdown, which makes it easy for anyone to contribute
 
 ## Numerals versus words
 
-In general, use numerals to represent all numbers, however large or small. For numbers below 10, it is alternatively acceptable to use words instead of numerals. Within a publication, be consistent in your approach.
+In general, use numerals to represent all numbers, however large or small. For numbers below 10, it is alternatively acceptable to use words instead of numerals. Within a publication, be consistent in your approach. please check out [numerals versus words page](https://www-03preprod.ibm.com/support/knowledgecenter/ibm_style/numerals-versus-words.html) to learn morme.
 
-- Correct example The upgrade affected 12 servers.
-- Correct example The 10th message is important.
-- Correct example The player has number 8 on his shirt.
-- Correct example The number of files processed averages 5.4 per cycle.
-- Correct example (One option) Use the 2nd method.
-- Correct example (Alternative option) Use the second method.
+**Correct examples:**
+- The upgrade affected 12 servers.
+- The 10th message is important.
+- The player has number 8 on his shirt.
+- The number of files processed averages 5.4 per cycle.
+- (One option) Use the 2nd method.
+- (Alternative option) Use the second method.
 
-Check out [numerals versus words page](https://www-03preprod.ibm.com/support/knowledgecenter/ibm_style/numerals-versus-words.html) to learn morme.
+
 
 
 ----------------
