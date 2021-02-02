@@ -9,6 +9,7 @@ For anyone interested in contributing to the Carbon for IBM.com website, we foll
 
 ### Index
 * [Writing content](#writing-content)
+   * [Numerals versus words](#numerals-versus-words)
 * [Creating images](#creating-images)
    * [Sizes](#sizes)
    * [Aspect ratio](#aspect-ratio)
