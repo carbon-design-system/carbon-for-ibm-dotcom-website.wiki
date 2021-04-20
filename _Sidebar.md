@@ -7,7 +7,7 @@
   * [2x Grid formula](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2x-Grid-formula)
   * [Glossary](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Glossary)
   * [Type pairings](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Type-sizes-and-spacing)
-  * [(WIP)Content model](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/%5BWIP%5D-Content-model)
+  * [(WIP) Component content model](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/%5BWIP%5D-Content-model)
 * **Publishing guidelines**
   * [Carbon for IBM.com Production guidelines](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Carbon-for-IBM.com-Production-guidelines)
   * [Publishing process](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2020-website-content-publishing-process)
