@@ -1,12 +1,57 @@
-* [**Home**](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki)
+[[Home]]  
+[[Resources]]
 
 <!-- categories start open="false" -->
 <details>
-  <summary><strong>Layout component</strong> (40)</summary>
+  <summary><strong>Design guideline drafts</strong> (7)</summary>
+
+- [[2x Grid formula]]
+- [[Character count standards]]
+- [[Expressive Theme: research]]
+- [[General best practices]]
+- [[Glossary]]
+- [[Type sizes and spacing]]
+- [[[WIP] Content model]]
+
+
+
+</details><details>
+  <summary><strong>Design office hours</strong> (1)</summary>
+
+- [[Design Office Hours]]
+
+
+
+</details><details>
+  <summary><strong>Design only</strong> (9)</summary>
+
+- [[Accordion]]
+- [[Audio player]]
+- [[Cookies]]
+- [[FPO images]]
+- [[Footnotes]]
+- [[Horizontal rules]]
+- [[Landscape notification]]
+- [[Locale change banner]]
+- [[Site feedback]]
+
+
+
+</details><details>
+  <summary><strong>Feature flag</strong> (4)</summary>
+
+- [[Callout data]]
+- [[Content block accordion]]
+- [[Content block card static]]
+- [[Content block headlines]]
+
+
+
+</details><details>
+  <summary><strong>Layout component</strong> (34)</summary>
 
 - [[CTA block]]
 - [[CTA section]]
-- [[Callout data]]
 - [[Callout media]]
 - [[Callout quote]]
 - [[Callout]]
@@ -15,10 +60,7 @@
 - [[Card section images]]
 - [[Card section simple]]
 - [[Card section]]
-- [[Content block accordion]]
-- [[Content block card static]]
 - [[Content block cards]]
-- [[Content block headlines]]
 - [[Content block horizontal]]
 - [[Content block media]]
 - [[Content block mixed groups]]
@@ -33,17 +75,25 @@
 - [[Content item horizontal]]
 - [[Content item]]
 - [[Content section]]
-- [[Cookies]]
 - [[Feature card block   large]]
 - [[Feature card block   medium]]
-- [[Filter panel (WIP)]]
 - [[Layout]]
+- [[Lead space   block]]
 - [[Lead space]]
-- [[Leadspace   block]]
 - [[Link list   section]]
 - [[Logo grid]]
 - [[Table of contents]]
 - [[Tabs extended media]]
+
+
+
+</details><details>
+  <summary><strong>Publishing guidelines</strong> (4)</summary>
+
+- [[2020 website content publishing process]]
+- [[Carbon for IBM]]
+- [[Markdown cheatsheet]]
+- [[Publishing tips and tricks]]
 
 
 
@@ -56,10 +106,8 @@
 
 
 </details><details>
-  <summary><strong>UI component</strong> (31)</summary>
+  <summary><strong>UI component</strong> (27)</summary>
 
-- [[Accordion]]
-- [[Audio player]]
 - [[Back to top]]
 - [[Button group]]
 - [[CTA]]
@@ -70,17 +118,15 @@
 - [[Expressive modal]]
 - [[Feature card]]
 - [[Footer]]
-- [[Footnotes]]
-- [[Horizontal rules]]
 - [[Image with caption]]
 - [[Image]]
-- [[Landscape Notification]]
 - [[Leaving ibm]]
 - [[Lightbox media viewer]]
 - [[Link list]]
 - [[Link with icon]]
-- [[Locale Change Banner]]
 - [[Locale modal]]
+- [[Masthead L0]]
+- [[Masthead L1]]
 - [[Masthead]]
 - [[Mega menu]]
 - [[Pictogram item]]
@@ -93,9 +139,16 @@
 
 
 </details><details>
-  <summary><strong>Utility</strong> (5)</summary>
+  <summary><strong>Under construction</strong> (2)</summary>
 
-- [[FPO images]]
+- [[Filter panel]]
+- [[Lead space   search]]
+
+
+
+</details><details>
+  <summary><strong>Utility</strong> (4)</summary>
+
 - [[Markdown utility]]
 - [[Same height utility]]
 - [[Scroll animations]]
@@ -105,19 +158,3 @@
 
 </details>
 <!-- categories end -->
-
-* **Design guideline drafts**
-  * [Character count standards](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Character-count-standards)
-  * [Expressive theme research](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Expressive-Theme:-research)
-  * [General best practices](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/General-best-practices)
-  * [2x Grid formula](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2x-Grid-formula)
-  * [Glossary](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Glossary)
-  * [Type pairings](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Type-sizes-and-spacing)
-  * [(WIP) Component content model](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/%5BWIP%5D-Content-model)
-* **Publishing guidelines**
-  * [Carbon for IBM.com Production guidelines](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Carbon-for-IBM.com-Production-guidelines)
-  * [Publishing process](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/2020-website-content-publishing-process)
-  * [Markdown cheatsheet](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Markdown-cheatsheet)
-  * [Tips & tricks](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Publishing-tips-and-tricks)
-* **Design Office Hours**
-  * [Design Office Hours](https://github.com/carbon-design-system/carbon-for-ibm-dotcom-website/wiki/Design-Office-Hours)

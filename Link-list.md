@@ -1,113 +1,64 @@
-<!-- category start -->
+`Core` <!-- category start -->
 `UI component`
 <!-- category end -->
 
-Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum. Vestibulum fringilla imperdiet elit non aliquam. Cras consequat in mi non facilisis. Nam pellentesque ante urna, vitae venenatis sem placerat sit amet. Praesent dignissim tristique lobortis. Donec dignissim est in odio auctor, non ultricies diam bibendum. Nam cursus venenatis rutrum.
+The [[Link list]] is a simple enough component where it lists out a collection of links with a descriptive heading. It is typically meant to be used off to the side of a main [[Content block]].
 
 <hr width="40%" />
 
-<!-- toc start -->
+<!-- toc start --><!-- toc end -->
+
 <details open="true">
-  <summary><strong>Table of contents</strong></summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
 
-- [1. Level 1](#1-level-1)
-  - [1.1 Level 2](#11-level-2)
-- [Callout examples](#callout-examples)
-
-
-<br />
-</details>
-<!-- toc end -->
-
-<details>
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
-
-- [[Component name 1]]
-- [[Component name 2]]
-- [[Component name 3]]
+- [[CTA]]
 
 <br />
 </details>
 
-<!-- usedby start --><!-- usedby end -->
-
-<!-- backlinks start --><!-- backlinks end -->
-
+<!-- usedby start -->
 <details>
-  <summary><strong>Resources</strong></summary>
+  <summary><strong>Used by</strong> (6)</summary><br />
+
+ - [[CTA block]]
+ - [[Content block]]
+ - [[Content group banner]]
+ - [[Content item horizontal]]
+ - [[Lead space   block]]
+ - [[Link list   section]]
 
 
 <br />
+</details>
+<!-- usedby end -->
 
-- r1: [Resource 1]()
-- r2: [Resource 2]()
-- r3: [Resource 3]()
+<!-- backlinks start -->
+<details>
+  <summary><strong>Back links</strong> (2)</summary><br />
+
+
+**[[CTA block]]** (1)
+- <a href="CTA-block#:~:text=%5B%5BButton%5D%5D%2C%20list%20of%20%5B%5BContent%20items%5D%5D%20or%20the%20Link%20list">...Button, list of Content items or the ***Link list***</a>
+
+**[[Link list   section]]** (1)
+- <a href="Link-list---section#:~:text=provides%20additional%20resources%20based%20on%20the%20Link%20list%20component%2C%20but%20expands%20its%20emphasis%20to%20the">...provides additional resources based on the ***Link list*** component, but expands its emphasis to the...</a>
+
+
+<br />
+</details>
+<!-- backlinks end -->
+
+<a name="resources"></a>
+<details open="true">
+  <summary><strong>Resources</strong></summary><br />
+
+- r1: [Box folder](https://ibm.ent.box.com/folder/101876058407)
 
 <br />
 </details>
 
 <hr width="40%" />
 
-{{Overview image | full width}}
+<br />
 
-### 1. Level 1
-
-Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
-
-{{Scoped image | resize}}
-
-
-#### 1.1 Level 2
-Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
-
-{{Scoped image | resize}}
-
-###### Logic
-
-|        | condition  | description  |
-|:-------|:-----------|:-------------|
-| `1.1`  |            |              |
-|        |            |              |
-|        |            |              |
-
-###### States
-
-|   | condition   | value  |
-|:--|:------------|:-------|
-|   | `default`   |        |
-|   | `:hover`    |        |
-|   | `:focus`    |        |
-|   | `:active`   |        |
-|   | `:visited`  |        |
-
-###### Data
-
-|              | data  | type  | default  |
-|:-------------|:------|:------|:---------|
-| `required`   |       |       |          |
-|              |       |       |          |
-|              |       |       |          |
-
-###### Code
-
-```javascript
-function example () { ... }
-```
-
-###### Visual example
-
-{{example image | thumbnail}}  
-
-
-<br />[Back to top](#wiki-wrapper)<br /><br /><br />
-
-
-
-
-### Callout examples
-
-> 👀 &nbsp; Check something out
-
-> 🚨 &nbsp; Identify a blocker
-
-> ❓ &nbsp; Add a question / note
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details

@@ -1,3 +1,15 @@
+
+<!-- toc start -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
+
+- [Content field types](#content-field-types)
+
+
+<br />
+</details>
+<!-- toc end -->
+
 ### Content field types
 
 - Component
@@ -7,3 +19,7 @@
 - URL
 - Media (This includes images/videos/etc)
 - True/False (Normally I would call this boolean, but that’s not as well known)
+
+---
+
+<!-- backlinks start --><!-- backlinks end -->

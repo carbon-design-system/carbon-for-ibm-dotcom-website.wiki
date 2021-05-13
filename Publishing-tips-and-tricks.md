@@ -1,3 +1,19 @@
+
+<!-- toc start -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
+
+- [Linking to an anchor on the same page:](#linking-to-an-anchor-on-the-same-page:)
+- [How to open a destination page in a new window](#how-to-open-a-destination-page-in-a-new-window)
+- [How to create em dash with markdown](#how-to-create-em-dash-with-markdown)
+- [Applying grid to images and content](#applying-grid-to-images-and-content)
+- [Adding a horizontal rule](#adding-a-horizontal-rule)
+
+
+<br />
+</details>
+<!-- toc end -->
+
 Here are some tips and tricks for using the Gatsby theme.
 
 ### Linking to an anchor on the same page:
@@ -53,3 +69,7 @@ The following example creates a column structure that spans 8 columns, leaving t
 Use the following element:
 
 `<hr/>`
+
+---
+
+<!-- backlinks start --><!-- backlinks end -->

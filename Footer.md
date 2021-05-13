@@ -1,113 +1,56 @@
-<!-- category start -->
+`Core` <!-- category start -->
 `UI component`
 <!-- category end -->
 
-Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum. Vestibulum fringilla imperdiet elit non aliquam. Cras consequat in mi non facilisis. Nam pellentesque ante urna, vitae venenatis sem placerat sit amet. Praesent dignissim tristique lobortis. Donec dignissim est in odio auctor, non ultricies diam bibendum. Nam cursus venenatis rutrum.
+The [[Footer]] is a component that appears at the bottom of every page. 
 
 <hr width="40%" />
 
-<!-- toc start -->
+<!-- toc start --><!-- toc end -->
+
 <details open="true">
-  <summary><strong>Table of contents</strong></summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->7<!-- dependencyCount end -->)</summary><br />
 
-- [1. Level 1](#1-level-1)
-  - [1.1 Level 2](#11-level-2)
-- [Callout examples](#callout-examples)
-
-
-<br />
-</details>
-<!-- toc end -->
-
-<details>
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
-
-- [[Component name 1]]
-- [[Component name 2]]
-- [[Component name 3]]
+- IBM logo <sup>[[r2](#resources)]</sup>
+- [[Locale modal]]
+- [[Locale]]
+- [[Accordion]]
+- [[Translation]]
+- Carbon link <sup>[[r3](#resources)]</sup>
+- Carbon Button <sup>[[r4](#resources)]</sup>
 
 <br />
 </details>
 
 <!-- usedby start --><!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
-
+<!-- backlinks start -->
 <details>
-  <summary><strong>Resources</strong></summary>
+  <summary><strong>Back links</strong> (1)</summary><br />
+
+
+**[[Translation]]** (1)
+- <a href="Translation#:~:text=library%20on%20things%20like%20the%20%5B%5BMasthead%5D%5D%20and%20Footer">...library on things like the Masthead and ***Footer***</a>
 
 
 <br />
+</details>
+<!-- backlinks end -->
 
-- r1: [Resource 1]()
-- r2: [Resource 2]()
-- r3: [Resource 3]()
+<a name="resources"></a>
+<details open="true">
+  <summary><strong>Resources</strong></summary><br />
+
+- r1: [Box folder](https://ibm.ent.box.com/folder/101562989787)
+- r2: [IBM logo](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/tree/master/packages/styles/icons/svg)
+- r3: [Carbon link](https://www.carbondesignsystem.com/components/link/usage/)
+- r4: [Carbon button](https://www.carbondesignsystem.com/components/button/usage/)
 
 <br />
 </details>
 
 <hr width="40%" />
 
-{{Overview image | full width}}
+<br />
 
-### 1. Level 1
-
-Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
-
-{{Scoped image | resize}}
-
-
-#### 1.1 Level 2
-Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
-
-{{Scoped image | resize}}
-
-###### Logic
-
-|        | condition  | description  |
-|:-------|:-----------|:-------------|
-| `1.1`  |            |              |
-|        |            |              |
-|        |            |              |
-
-###### States
-
-|   | condition   | value  |
-|:--|:------------|:-------|
-|   | `default`   |        |
-|   | `:hover`    |        |
-|   | `:focus`    |        |
-|   | `:active`   |        |
-|   | `:visited`  |        |
-
-###### Data
-
-|              | data  | type  | default  |
-|:-------------|:------|:------|:---------|
-| `required`   |       |       |          |
-|              |       |       |          |
-|              |       |       |          |
-
-###### Code
-
-```javascript
-function example () { ... }
-```
-
-###### Visual example
-
-{{example image | thumbnail}}  
-
-
-<br />[Back to top](#wiki-wrapper)<br /><br /><br />
-
-
-
-
-### Callout examples
-
-> 👀 &nbsp; Check something out
-
-> 🚨 &nbsp; Identify a blocker
-
-> ❓ &nbsp; Add a question / note
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details

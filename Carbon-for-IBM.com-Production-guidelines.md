@@ -1,3 +1,40 @@
+
+<!-- toc start -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
+
+- [Index](#index)
+- [Writing content](#writing-content)
+- [Numerals versus words](#numerals-versus-words)
+- [Creating images](#creating-images)
+- [Sizes](#sizes)
+- [Aspect ratio](#aspect-ratio)
+- [File type](#file-type)
+- [JPG/JPEG](#jpg/jpeg)
+- [PNG](#png)
+- [SVG](#svg)
+- [GIF](#gif)
+- [Exporting PNG and SVG](#exporting-png-and-svg)
+- [Creating GIFs](#creating-gifs)
+- [Naming conventions](#naming-conventions)
+- [Accessibility](#accessibility)
+- [Creating content for component pages](#creating-content-for-component-pages)
+- [Code tab](#code-tab)
+- [Usage tab](#usage-tab)
+- [Style tab](#style-tab)
+- [Spec guidelines](#spec-guidelines)
+- [Spec color usage](#spec-color-usage)
+- [Tips and tricks](#tips-and-tricks)
+- [How to open a destination page in a new window](#how-to-open-a-destination-page-in-a-new-window)
+- [How to create em dash with markdown](#how-to-create-em-dash-with-markdown)
+- [How to apply grid to images and content](#how-to-apply-grid-to-images-and-content)
+- [How to add a horizontal rule](#how-to-add-a-horizontal-rule)
+
+
+<br />
+</details>
+<!-- toc end -->
+
 For anyone interested in contributing to the Carbon for IBM.com website, we follow a set of guidelines to ensure consistency across site content.
 
 1. Read these production guidelines for best practices. 
@@ -224,3 +261,8 @@ The following example creates a column structure that spans 8 columns, leaving t
 Use the following element:
 
 `<hr/>`
+
+
+---
+
+<!-- backlinks start --><!-- backlinks end -->

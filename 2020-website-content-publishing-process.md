@@ -1,3 +1,18 @@
+
+<!-- toc start -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
+
+- [This is the standard publishing process for the [IBM.com Library website](https://www.ibm.com/standards/web/ibm-dotcom-library/)](#this-is-the-standard-publishing-process-for-the-[ibmcom-library-website]https://wwwibmcom/standards/web/ibm-dotcom-library/)
+- [Resources](#resources)
+- [Timeline](#timeline)
+- [Process](#process)
+
+
+<br />
+</details>
+<!-- toc end -->
+
 ### This is the standard publishing process for the [IBM.com Library website](https://www.ibm.com/standards/web/ibm-dotcom-library/)
 
 ### Resources
@@ -31,3 +46,8 @@
 |  Get adopter feedback | Review  | Ideation board and Cupcake website   | Update roadmap / GitHub, Slack communications, spot opportunity and make plan for improvement,and Catalog/consolidate feedback  | —  |Task assignee/Content creator or Visual/UX Designer | Iteration starts  |
 
 
+
+
+---
+
+<!-- backlinks start --><!-- backlinks end -->

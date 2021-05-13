@@ -1,3 +1,32 @@
+
+<!-- toc start -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
+
+- [IBM Design Language, commonly IDL](#ibm-design-language,-commonly-idl)
+- [Carbon Design System, commonly Carbon](#carbon-design-system,-commonly-carbon)
+- [IBM.com Library](#ibmcom-library)
+- [Expressive Theme](#expressive-theme)
+- [Digital Design System squad](#digital-design-system-squad)
+- [Elements](#elements)
+    - [Examples of elements](#examples-of-elements)
+    - [Examples of what are not elements](#examples-of-what-are-not-elements)
+- [Components (also UI components)](#components-also-ui-components)
+    - [Examples of components](#examples-of-components)
+    - [Examples of what are not components](#examples-of-what-are-not-components)
+- [Carbon components (also core components)](#carbon-components-also-core-components)
+- [IBM.com components](#ibmcom-components)
+- [Layout components (formerly layout patterns)](#layout-components-formerly-layout-patterns)
+- [Functional compoments](#functional-compoments)
+- [Patterns](#patterns)
+- [Layout patterns](#layout-patterns)
+- [Services](#services)
+
+
+<br />
+</details>
+<!-- toc end -->
+
 These are some of the commonly used terms in design and development.
 
 ## IBM Design Language, commonly IDL
@@ -53,3 +82,7 @@ Patterns are best practice solutions for how a user achieves a goal. They show r
 
 ## Services
 - Coming soon -
+
+---
+
+<!-- backlinks start --><!-- backlinks end -->

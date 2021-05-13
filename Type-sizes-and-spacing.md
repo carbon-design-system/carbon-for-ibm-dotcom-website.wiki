@@ -1,3 +1,17 @@
+
+<!-- toc start -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
+
+- [Type paring](#type-paring)
+- [Link pairing](#link-pairing)
+    - [The source file for the above specs is <a href="https://ibm.box.com/s/ik1wfuqjedh0xybj3pvh6gykukwlk9g1" target="_blank">here</a>.](#the-source-file-for-the-above-specs-is-<a-href="https://ibmboxcom/s/ik1wfuqjedh0xybj3pvh6gykukwlk9g1"-target="_blank">here</a>)
+
+
+<br />
+</details>
+<!-- toc end -->
+
 # Type paring
 These are some of the common and known type-parings. This document defines the standard type size pairs and the spacing between them.
 
@@ -14,3 +28,7 @@ When a link is attached to a body of text, use the spacing to reflect the conten
 
 
 ##### The source file for the above specs is <a href="https://ibm.box.com/s/ik1wfuqjedh0xybj3pvh6gykukwlk9g1" target="_blank">here</a>.
+
+---
+
+<!-- backlinks start --><!-- backlinks end -->

@@ -1,3 +1,32 @@
+
+<!-- toc start -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
+
+- [Introduction](#introduction)
+- [IBM Customers](#ibm-customers)
+- [Z system persona](#z-system-persona)
+- [Main user journey personas](#main-user-journey-personas)
+  - [1. Biz leaders](#1-biz-leaders)
+  - [2. Tech leaders](#2-tech-leaders)
+  - [3. Developers](#3-developers)
+  - [4. Business analyst](#4-business-analyst)
+- [General workforce within the industry](#general-workforce-within-the-industry)
+- [Accessibility is not just about color contrast and color blindness. It's also about age, vision, cognitive abilities.](#accessibility-is-not-just-about-color-contrast-and-color-blindness-it's-also-about-age,-vision,-cognitive-abilities)
+- [Base type size](#base-type-size)
+- [General web resources](#general-web-resources)
+  - [Desktop, 104PPI at 23 inches](#desktop,-104ppi-at-23-inches)
+  - [Laptop, 121PPI at 14 inches](#laptop,-121ppi-at-14-inches)
+  - [Phone, 167PPI at 14 inches](#phone,-167ppi-at-14-inches)
+- [Component size](#component-size)
+- [Studies](#studies)
+- [Questions](#questions)
+
+
+<br />
+</details>
+<!-- toc end -->
+
 # Introduction
 This document is to understand and establish requirements for base type size based on our users to inform the type theming design and development.
 
@@ -125,3 +154,7 @@ The Journey System team identified the following four main user persona groups, 
 # Questions
 - is it more of the website issue?
 - general type size theming
+
+---
+
+<!-- backlinks start --><!-- backlinks end -->

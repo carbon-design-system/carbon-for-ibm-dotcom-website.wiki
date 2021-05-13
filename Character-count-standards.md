@@ -1,3 +1,17 @@
+
+<!-- toc start -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
+
+- [Character count sizes](#character-count-sizes)
+- [Translation conversion table](#translation-conversion-table)
+- [Example texts (Lorem ipsum)](#example-texts-lorem-ipsum)
+
+
+<br />
+</details>
+<!-- toc end -->
+
 ### Character count sizes
 
 All patterns should use the following character count sizes when setting text content.
@@ -42,3 +56,7 @@ Note:This is the official statementabout string length calculation for translati
 |L|Lorem ipsum dolor sit amet, consecteture adipiscing elit sed dose. eiusmode tempor incididunt ut labore et dolore magnae aliqua. Ut enim ad minim veni|Lorem ipsum dolor sit amet, consecteture adipiscing elit sed dose. eiusmode tempor incididunt ut labore et dolore magnae aliqua. Ut enim ad minim veniamquis nostrud exercitation ullamco laboris nisie|
 |XL|Lorem ipsum dolor sit amet, consecteture adipiscing elit sed dose. eiusmode tempor incididunt ut labore et dolore magnae aliqua. Ut enim ad minim veniamquis nostrud exercitation ullamco laboris nisie ut aliquip ex ea commodo consequat. Duis aute irur|Lorem ipsum dolor sit amet, consecteture adipiscing elit sed dose. eiusmode tempor incididunt ut labore et dolore magnae aliqua. Ut enim ad minim veniamquis nostrud exercitation ullamco laboris nisie ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nu|
 |XXL|Lorem ipsum dolor sit amet, consecteture adipiscing elit sed dose. eiusmode tempor incididunt ut labore et dolore magnae aliqua. Ut enim ad minim veniamquis nostrud exercitation ullamco laboris nisie ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteurae|Lorem ipsum dolor sit amet, consecteture adipiscing elit sed dose. eiusmode tempor incididunt ut labore et dolore magnae aliqua. Ut enim ad minim veniamquis nostrud exercitation ullamco laboris nisie ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteurae sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum|
+
+---
+
+<!-- backlinks start --><!-- backlinks end -->

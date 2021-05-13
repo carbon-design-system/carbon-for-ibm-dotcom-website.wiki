@@ -1,3 +1,6 @@
+
+<!-- toc start --><!-- toc end -->
+
 The 2X grid is a concept, rather than a set of pre-fixed breakpoints.
 
 Formula to create a new 2X grid:
@@ -9,3 +12,7 @@ Formula to create a new 2X grid:
 - m: margin width. The standard is 16px for digital screens. This value is set to 0 for the standard small breakpoint.
 
 Try different values for `w` to find the artboard width that is a multiple of the mini-unit, 8px.
+
+---
+
+<!-- backlinks start --><!-- backlinks end -->

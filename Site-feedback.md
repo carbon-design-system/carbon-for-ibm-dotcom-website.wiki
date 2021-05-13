@@ -1,0 +1,37 @@
+`Decorator` <!-- category start -->
+`Design only`
+<!-- category end -->
+
+The [[Site feedback]] component is present on every page of IBM.com that allows users to provide feedback, and allows us to collect NPS scores across the user's journey.
+
+<hr width="40%" />
+
+<!-- toc start --><!-- toc end -->
+
+<details open="true">
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
+
+- Carbon button <sup>[[r2](#resources)]</sup>
+
+<br />
+</details>
+
+<!-- usedby start --><!-- usedby end -->
+
+<!-- backlinks start --><!-- backlinks end -->
+
+<a name="resources"></a>
+<details open="true">
+  <summary><strong>Resources</strong></summary><br />
+
+- r1: [Box folder](https://ibm.ent.box.com/folder/137103119718)
+- r2: [Carbon button](https://www.carbondesignsystem.com/components/button/usage/)
+
+<br />
+</details>
+
+<hr width="40%" />
+
+<br />
+
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
