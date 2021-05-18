@@ -6,7 +6,7 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->5<!-- dependencyCount end -->)</summary><br />
@@ -20,27 +20,27 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[Content block headlines]]
- - [[CTA section]]
+ - [[ Content block headlines ]]
+ - [[ CTA section ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[CTA section]]** (1)
-- <a href="CTA-section#:~:text=%5B%5BCTA%20Section%5D%5D%20which%20depends%20on%20the%20CTA%20block%20is%20typically%20used%20at%20the%20end%20of%20the%20page%20to%20help">CTA Section which depends on the ***CTA block*** is typically used at the end of the page to help...</a>
+**[[ CTA section ]]** (1)
+- <a href="CTA-section#:~:text=CTA%20Section%20which%20depends%20on%20the%20CTA%20block%20is%20typically%20used%20at%20the%20end%20of%20the%20page%20to%20help">CTA Section which depends on the ***CTA block*** is typically used at the end of the page to help...</a>
 
-**[[Content block headlines]]** (1)
+**[[ Content block headlines ]]** (1)
 - <a href="Content-block-headlines#:~:text=See%20CTA%20block">...See ***CTA block***</a>
 
 

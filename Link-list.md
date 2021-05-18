@@ -6,7 +6,7 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -16,32 +16,32 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[CTA block]]
- - [[Content block]]
- - [[Content group banner]]
- - [[Content item horizontal]]
- - [[Lead space   block]]
- - [[Link list   section]]
+ - [[ CTA block ]]
+ - [[ Content block ]]
+ - [[ Content group banner ]]
+ - [[ Content item horizontal ]]
+ - [[ Lead space block ]]
+ - [[ Link list section ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[CTA block]]** (1)
-- <a href="CTA-block#:~:text=%5B%5BButton%5D%5D%2C%20list%20of%20%5B%5BContent%20items%5D%5D%20or%20the%20Link%20list">...Button, list of Content items or the ***Link list***</a>
+**[[ CTA block ]]** (1)
+- <a href="CTA-block#:~:text=Button%2C%20list%20of%20Content%20items%20or%20the%20Link%20list">...Button, list of Content items or the ***Link list***</a>
 
-**[[Link list   section]]** (1)
-- <a href="Link-list---section#:~:text=provides%20additional%20resources%20based%20on%20the%20Link%20list%20component%2C%20but%20expands%20its%20emphasis%20to%20the">...provides additional resources based on the ***Link list*** component, but expands its emphasis to the...</a>
+**[[ Link list section ]]** (1)
+- <a href="Link-list-section#:~:text=provides%20additional%20resources%20based%20on%20the%20Link%20list%20component%2C%20but%20expands%20its%20emphasis%20to%20the">...provides additional resources based on the ***Link list*** component, but expands its emphasis to the...</a>
 
 
 <br />

@@ -6,7 +6,7 @@ The cookies component is present on every page of IBM.com and allows the user to
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
@@ -17,9 +17,9 @@ The cookies component is present on every page of IBM.com and allows the user to
 <br />
 </details>
 
-<!-- usedby start --><!-- usedby end -->
+<!-- usedby start open="true" --><!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

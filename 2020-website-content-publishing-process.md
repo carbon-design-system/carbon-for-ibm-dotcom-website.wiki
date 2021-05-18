@@ -3,7 +3,7 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [This is the standard publishing process for the [IBM.com Library website](https://www.ibm.com/standards/web/ibm-dotcom-library/)](#this-is-the-standard-publishing-process-for-the-[ibmcom-library-website]https://wwwibmcom/standards/web/ibm-dotcom-library/)
+- [This is the standard publishing process for the IBM.com Library website](#this-is-the-standard-publishing-process-for-the-ibmcom-library-website)
 - [Resources](#resources)
 - [Timeline](#timeline)
 - [Process](#process)
@@ -50,4 +50,4 @@
 
 ---
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->

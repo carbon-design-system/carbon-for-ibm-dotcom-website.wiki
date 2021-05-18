@@ -6,7 +6,7 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
@@ -19,25 +19,25 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[Content block media]]
- - [[Content block mixed groups]]
+ - [[ Content block media ]]
+ - [[ Content block mixed groups ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Content block media]]** (1)
-- <a href="Content-block-media#:~:text=%5B%5BContent%20block%5D%5D%2C%20which%20includes%20a%20number%20of%20Content%20group%20simple%2C%20and%20ends%20with%20an%20optional%20%5B%5BFeature%20card%20block">...Content block, which includes a number of ***Content group simple***, and ends with an optional Feature card block...</a>
+**[[ Content block media ]]** (1)
+- <a href="Content-block-media#:~:text=Content%20block%2C%20which%20includes%20a%20number%20of%20Content%20group%20simple%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20block">...Content block, which includes a number of ***Content group simple***, and ends with an optional Feature card block...</a>
 
 
 <br />

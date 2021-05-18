@@ -6,7 +6,7 @@ The [[Content section]] is a core component that can be used as a section level 
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,31 +17,29 @@ The [[Content section]] is a core component that can be used as a section level 
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
-  <summary><strong>Used by</strong> (6)</summary><br />
+  <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[CTA section]]
- - [[Card section carousel]]
- - [[Card section images]]
- - [[Card section simple]]
- - [[Card section]]
- - [[Link list   section]]
+ - [[ CTA section ]]
+ - [[ Card section carousel ]]
+ - [[ Card section ]]
+ - [[ Link list section ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[Card section carousel]]** (1)
-- <a href="Card-section-carousel#:~:text=%5B%5BCard%20section%20carousel%5D%5D%20combines%20the%20Content%20section%2C%20%5B%5BCarousel%5D%5D%20components%2C%20and%20%5B%5BCTA%5D%5D%20%5B%5BCard%5D%5Ds">Card section carousel combines the ***Content section***, Carousel components, and CTA Cards...</a>
+**[[ Card section carousel ]]** (1)
+- <a href="Card-section-carousel#:~:text=Card%20section%20carousel%20combines%20the%20Content%20section%2C%20Carousel%20components%2C%20and%20CTA%20Cards">Card section carousel combines the ***Content section***, Carousel components, and CTA Cards...</a>
 
-**[[Content block]]** (1)
+**[[ Content block ]]** (1)
 - <a href="Content-block#:~:text=more%20complex%20patterns%20by%20being%20placed%20within%20Content%20section">...more complex patterns by being placed within ***Content section***</a>
 
 

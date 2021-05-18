@@ -6,7 +6,7 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,31 +17,31 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[Logo grid]]
- - [[Card]]
- - [[Image with caption]]
+ - [[ Logo grid ]]
+ - [[ Card ]]
+ - [[ Image with caption ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (3)</summary><br />
 
 
-**[[Card in card]]** (1)
-- <a href="Card-in-card#:~:text=and%20provides%20%5B%5BCTA%5D%5D%20functionality%20to%20it.%20The%20Image%20expands%20to%20full%20width%20while%20the%20%5B%5BCard%5D%5D%E2%80%99s">...and provides CTA functionality to it. The ***Image*** expands to full width while the Card’s...</a>
+**[[ Card in card ]]** (1)
+- <a href="Card-in-card#:~:text=and%20provides%20CTA%20functionality%20to%20it.%20The%20Image%20expands%20to%20full%20width%20while%20the%20Card%E2%80%99s">...and provides CTA functionality to it. The ***Image*** expands to full width while the Card’s...</a>
 
-**[[Card]]** (1)
-- <a href="Card#:~:text=tile%2C%20or%20%5B%5BCard%20link%5D%5D%20with%20or%20without%20an%20Image%20and%20just%20an%20icon%20for%20its%20call%20to">...tile, or Card link with or without an ***Image*** and just an icon for its call to</a>
+**[[ Card ]]** (1)
+- <a href="Card#:~:text=tile%2C%20or%20Card%20link%20with%20or%20without%20an%20Image%20and%20just%20an%20icon%20for%20its%20call%20to">...tile, or Card link with or without an ***Image*** and just an icon for its call to</a>
 
-**[[Image with caption]]** (1)
+**[[ Image with caption ]]** (1)
 - <a href="Image-with-caption#:~:text=component%20wraps%20the%20responsive%20Image%20component%20we%E2%80%99ve%20built%20and%20provides%20it%20with%20a">component wraps the responsive ***Image*** component we’ve built and provides it with a...</a>
 
 

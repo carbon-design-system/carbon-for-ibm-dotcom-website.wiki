@@ -1,13 +1,12 @@
-<!-- category start -->
+`Core` <!-- category start -->
 `Service`
 <!-- category end -->
-`Core`
 
 The Locale service manages calls to the Region list API <sup>[[r2](#resources)]</sup> providing helpful methods to set and get the user’s current location for translation services.
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -17,20 +16,20 @@ The Locale service manages calls to the Region list API <sup>[[r2](#resources)]<
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[Translation]]
- - [[Footer]]
- - [[Locale modal]]
+ - [[ Translation ]]
+ - [[ Footer ]]
+ - [[ Locale modal ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

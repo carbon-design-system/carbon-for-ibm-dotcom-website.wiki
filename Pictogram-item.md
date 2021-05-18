@@ -6,7 +6,7 @@ The [[Pictogram item]] is a component which distinguishably includes a Carbon pi
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,24 +17,24 @@ The [[Pictogram item]] is a component which distinguishably includes a Carbon pi
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Content group pictograms]]
+ - [[ Content group pictograms ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Content group pictograms]]** (1)
-- <a href="Content-group-pictograms#:~:text=It%20includes%20%5B%5BContent%20group%5D%5D%20with%20any%20number%20of%20Pictogram%20items">...It includes Content group with any number of ***Pictogram item***s</a>
+**[[ Content group pictograms ]]** (1)
+- <a href="Content-group-pictograms#:~:text=It%20includes%20Content%20group%20with%20any%20number%20of%20Pictogram%20items">...It includes Content group with any number of ***Pictogram item***s</a>
 
 
 <br />

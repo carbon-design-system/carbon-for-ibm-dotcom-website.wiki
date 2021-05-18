@@ -6,7 +6,7 @@
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,24 +17,24 @@
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Tabs extended media]]
+ - [[ Tabs extended media ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Tabs extended media]]** (1)
-- <a href="Tabs-extended-media#:~:text=extended%20media%5D%5D%20depends%20on%20the%20Tabs%20extended%20component%20and%20structures%20its%20content%20using%20the">extended media depends on the ***Tabs extended*** component and structures its content using the...</a>
+**[[ Tabs extended media ]]** (1)
+- <a href="Tabs-extended-media#:~:text=extended%20media%20depends%20on%20the%20Tabs%20extended%20component%20and%20structures%20its%20content%20using%20the">extended media depends on the ***Tabs extended*** component and structures its content using the...</a>
 
 
 <br />

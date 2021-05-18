@@ -6,7 +6,7 @@ The [[Footer]] is a component that appears at the bottom of every page.
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->7<!-- dependencyCount end -->)</summary><br />
@@ -22,15 +22,15 @@ The [[Footer]] is a component that appears at the bottom of every page.
 <br />
 </details>
 
-<!-- usedby start --><!-- usedby end -->
+<!-- usedby start open="true" --><!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Translation]]** (1)
-- <a href="Translation#:~:text=library%20on%20things%20like%20the%20%5B%5BMasthead%5D%5D%20and%20Footer">...library on things like the Masthead and ***Footer***</a>
+**[[ Translation ]]** (1)
+- <a href="Translation#:~:text=library%20on%20things%20like%20the%20Masthead%20and%20Footer">...library on things like the Masthead and ***Footer***</a>
 
 
 <br />

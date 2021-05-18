@@ -6,7 +6,7 @@ This [[Quote]] is a block level component meant to share a snippet of something 
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -16,24 +16,24 @@ This [[Quote]] is a block level component meant to share a snippet of something 
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Callout quote]]
+ - [[ Callout quote ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Callout quote]]** (1)
-- <a href="Callout-quote#:~:text=person%20by%20decorating%20both%20the%20%5B%5BCallout%5D%5D%2C%20and%20Quote">...person by decorating both the Callout, and ***Quote***</a>
+**[[ Callout quote ]]** (1)
+- <a href="Callout-quote#:~:text=person%20by%20decorating%20both%20the%20Callout%2C%20and%20Quote">...person by decorating both the Callout, and ***Quote***</a>
 
 
 <br />

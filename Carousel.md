@@ -6,7 +6,7 @@ The [[Carousel]] component is a reusable component that can be used in various d
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -17,24 +17,24 @@ The [[Carousel]] component is a reusable component that can be used in various d
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Card section carousel]]
+ - [[ Card section carousel ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Card section carousel]]** (1)
-- <a href="Card-section-carousel#:~:text=carousel%5D%5D%20combines%20the%20%5B%5BContent%20section%5D%5D%2C%20Carousel%20components%2C%20and%20%5B%5BCTA%5D%5D%20%5B%5BCard%5D%5Ds%20into%20a%20single">...carousel combines the Content section, ***Carousel*** components, and CTA Cards into a single...</a>
+**[[ Card section carousel ]]** (1)
+- <a href="Card-section-carousel#:~:text=carousel%20combines%20the%20Content%20section%2C%20Carousel%20components%2C%20and%20CTA%20Cards%20into%20a%20single">...carousel combines the Content section, ***Carousel*** components, and CTA Cards into a single...</a>
 
 
 <br />

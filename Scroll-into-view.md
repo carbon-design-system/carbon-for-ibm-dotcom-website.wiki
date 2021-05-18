@@ -6,22 +6,22 @@ The scroll into view utility tracks the viewable area within the browser window 
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
-<details open="true">
+<details open="false">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
 
 <br />
 </details>
 
-<!-- usedby start --><!-- usedby end -->
+<!-- usedby start open="true" --><!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Scroll animations]]** (1)
+**[[ Scroll animations ]]** (1)
 - <a href="Scroll-animations#:~:text=Scroll%20into%20view">***Scroll into view***</a>
 
 

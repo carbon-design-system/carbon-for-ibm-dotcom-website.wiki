@@ -1,169 +1,170 @@
 # Welcome to the Carbon for IBM.com website wiki!
 
-This is a companion space for the official Carbon for IBM.com website. 
+This is a companion space for the official Carbon for IBM.com website.
 
-We currently have two sections here:
-
-##### 📑 Design guideline drafts
+## 📑 Design guideline drafts
 Some of the work-in-progress draft guidelines will be published here for early adopters, before officially being incorporated into the website.
 
-##### 📘 Publishing guidelines
+<!-- categories start title="Index" type="titleContent" open="false" group="Design guideline drafts" -->
+##### Index  (7)
+
+- [[ 2x Grid formula ]]
+- [[ Character count standards ]]
+- [[ Expressive Theme: research ]]
+- [[ General best practices ]]
+- [[ Glossary ]]
+- [[ Type sizes and spacing ]]
+- [[ [WIP] Content model ]]
+
+
+
+<!-- categories end -->
+
+## 📘 Publishing guidelines
 The Wiki will also host guidelines around how to publish content on the Carbon for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 
-<!-- categories start open="false" -->
-<details>
-  <summary><strong>Design guideline drafts</strong> (7)</summary>
+<!-- categories start title="Index" type="titleContent" open="false" group="Publishing guidelines" -->
+##### Index  (5)
 
-- [[2x Grid formula]]
-- [[Character count standards]]
-- [[Expressive Theme: research]]
-- [[General best practices]]
-- [[Glossary]]
-- [[Type sizes and spacing]]
-- [[[WIP] Content model]]
+- [[ 2020 website content publishing process ]]
+- [[ Carbon for IBM.com Production guidelines ]]
+- [[ Markdown cheatsheet ]]
+- [[ Publishing tips and tricks ]]
+- [[ fs template ]]
 
 
 
-</details><details>
-  <summary><strong>Design office hours</strong> (1)</summary>
+<!-- categories end -->
 
-- [[Design Office Hours]]
+## Design office hours
 
+<!-- categories start title="Index" type="titleContent" open="false" group="Design office hours" -->
+##### Index  (1)
 
-
-</details><details>
-  <summary><strong>Design only</strong> (9)</summary>
-
-- [[Accordion]]
-- [[Audio player]]
-- [[Cookies]]
-- [[FPO images]]
-- [[Footnotes]]
-- [[Horizontal rules]]
-- [[Landscape notification]]
-- [[Locale change banner]]
-- [[Site feedback]]
+- [[ Design Office Hours ]]
 
 
 
-</details><details>
-  <summary><strong>Feature flag</strong> (4)</summary>
+<!-- categories end -->
 
-- [[Callout data]]
-- [[Content block accordion]]
-- [[Content block card static]]
-- [[Content block headlines]]
+## Functional specs
+<!-- categories start open="true" type="titleContent" group="Layout component, Service, UI component, Utility" -->
+##### Layout component  (34)
 
-
-
-</details><details>
-  <summary><strong>Layout component</strong> (34)</summary>
-
-- [[CTA block]]
-- [[CTA section]]
-- [[Callout media]]
-- [[Callout quote]]
-- [[Callout]]
-- [[Card group]]
-- [[Card section carousel]]
-- [[Card section images]]
-- [[Card section simple]]
-- [[Card section]]
-- [[Content block cards]]
-- [[Content block horizontal]]
-- [[Content block media]]
-- [[Content block mixed groups]]
-- [[Content block segmented]]
-- [[Content block simple]]
-- [[Content block]]
-- [[Content group banner]]
-- [[Content group cards]]
-- [[Content group pictograms]]
-- [[Content group simple]]
-- [[Content group]]
-- [[Content item horizontal]]
-- [[Content item]]
-- [[Content section]]
-- [[Feature card block   large]]
-- [[Feature card block   medium]]
-- [[Layout]]
-- [[Lead space   block]]
-- [[Lead space]]
-- [[Link list   section]]
-- [[Logo grid]]
-- [[Table of contents]]
-- [[Tabs extended media]]
+- [[ CTA block ]]
+- [[ CTA section ]]
+- [[ Callout media ]]
+- [[ Callout quote ]]
+- [[ Callout ]]
+- [[ Card group ]]
+- [[ Card section carousel ]]
+- [[ Card section images ]]
+- [[ Card section simple ]]
+- [[ Card section ]]
+- [[ Content block cards ]]
+- [[ Content block horizontal ]]
+- [[ Content block media ]]
+- [[ Content block mixed groups ]]
+- [[ Content block segmented ]]
+- [[ Content block simple ]]
+- [[ Content block ]]
+- [[ Content group banner ]]
+- [[ Content group cards ]]
+- [[ Content group pictograms ]]
+- [[ Content group simple ]]
+- [[ Content group ]]
+- [[ Content item horizontal ]]
+- [[ Content item ]]
+- [[ Content section ]]
+- [[ Feature card block large ]]
+- [[ Feature card block medium ]]
+- [[ Layout ]]
+- [[ Lead space block ]]
+- [[ Lead space ]]
+- [[ Link list section ]]
+- [[ Logo grid ]]
+- [[ Table of contents ]]
+- [[ Tabs extended media ]]
 
 
+##### Service  (2)
 
-</details><details>
-  <summary><strong>Publishing guidelines</strong> (4)</summary>
-
-- [[2020 website content publishing process]]
-- [[Carbon for IBM]]
-- [[Markdown cheatsheet]]
-- [[Publishing tips and tricks]]
+- [[ Locale ]]
+- [[ Translation ]]
 
 
+##### UI component  (27)
 
-</details><details>
-  <summary><strong>Service</strong> (2)</summary>
+- [[ Back to top ]]
+- [[ Button group ]]
+- [[ CTA ]]
+- [[ Card in card ]]
+- [[ Card link ]]
+- [[ Card ]]
+- [[ Carousel ]]
+- [[ Expressive modal ]]
+- [[ Feature card ]]
+- [[ Footer ]]
+- [[ Image with caption ]]
+- [[ Image ]]
+- [[ Leaving ibm ]]
+- [[ Lightbox media viewer ]]
+- [[ Link list ]]
+- [[ Link with icon ]]
+- [[ Locale modal ]]
+- [[ Masthead L0 ]]
+- [[ Masthead L1 ]]
+- [[ Masthead ]]
+- [[ Mega menu ]]
+- [[ Pictogram item ]]
+- [[ Quote ]]
+- [[ Tabs extended ]]
+- [[ Tag group ]]
+- [[ Tag link ]]
+- [[ Video ]]
 
-- [[Locale]]
-- [[Translation]]
 
+##### Utility  (4)
 
-
-</details><details>
-  <summary><strong>UI component</strong> (27)</summary>
-
-- [[Back to top]]
-- [[Button group]]
-- [[CTA]]
-- [[Card in card]]
-- [[Card link]]
-- [[Card]]
-- [[Carousel]]
-- [[Expressive modal]]
-- [[Feature card]]
-- [[Footer]]
-- [[Image with caption]]
-- [[Image]]
-- [[Leaving ibm]]
-- [[Lightbox media viewer]]
-- [[Link list]]
-- [[Link with icon]]
-- [[Locale modal]]
-- [[Masthead L0]]
-- [[Masthead L1]]
-- [[Masthead]]
-- [[Mega menu]]
-- [[Pictogram item]]
-- [[Quote]]
-- [[Tabs extended]]
-- [[Tag group]]
-- [[Tag link]]
-- [[Video]]
+- [[ Markdown utility ]]
+- [[ Same height utility ]]
+- [[ Scroll animations ]]
+- [[ Scroll into view ]]
 
 
 
-</details><details>
-  <summary><strong>Under construction</strong> (2)</summary>
+<!-- categories end -->
 
-- [[Filter panel]]
-- [[Lead space   search]]
+## Additional components
+<!-- categories start open="true" type="titleContent" group="Design only, Feature flag, Under construction" -->
+##### Design only  (9)
+
+- [[ Accordion ]]
+- [[ Audio player ]]
+- [[ Cookies ]]
+- [[ FPO images ]]
+- [[ Footnotes ]]
+- [[ Horizontal rules ]]
+- [[ Landscape notification ]]
+- [[ Locale change banner ]]
+- [[ Site feedback ]]
+
+
+##### Feature flag  (4)
+
+- [[ Callout data ]]
+- [[ Content block accordion ]]
+- [[ Content block card static ]]
+- [[ Content block headlines ]]
+
+
+##### Under construction  (4)
+
+- [[ Filter group ]]
+- [[ Filter panel ]]
+- [[ Lead space search ]]
+- [[ Single select ]]
 
 
 
-</details><details>
-  <summary><strong>Utility</strong> (4)</summary>
-
-- [[Markdown utility]]
-- [[Same height utility]]
-- [[Scroll animations]]
-- [[Scroll into view]]
-
-
-
-</details>
 <!-- categories end -->

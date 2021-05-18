@@ -4,11 +4,8 @@
   <summary><strong>Table of contents</strong></summary><br />
 
 - [Heading & paragraph styles](#heading-&-paragraph-styles)
-- [This generates an H2 heading](#this-generates-an-h2-heading)
-- [This generates an H3 heading](#this-generates-an-h3-heading)
-  - [This generates an H4 heading.](#this-generates-an-h4-heading)
 - [Images](#images)
-- [Caption](#caption)
+  - [Caption](#caption)
 - [Lists](#lists)
 - [Tables](#tables)
 - [Code & syntax highlighting](#code-&-syntax-highlighting)
@@ -176,4 +173,4 @@ Blocks of code are fenced by lines with three back-ticks
 
 ---
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->

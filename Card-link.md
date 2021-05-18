@@ -6,7 +6,7 @@
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -16,25 +16,25 @@
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[CTA]]
- - [[Locale modal]]
+ - [[ CTA ]]
+ - [[ Locale modal ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Card]]** (1)
-- <a href="Card#:~:text=Most%20often%20it%20is%20used%20as%20a%20clickable%20tile%2C%20or%20Card%20link%20with%20or%20without%20an%20%5B%5BImage%5D%5D%20and%20just%20an%20icon">...Most often it is used as a clickable tile, or ***Card link*** with or without an Image and just an icon...</a>
+**[[ Card ]]** (1)
+- <a href="Card#:~:text=Most%20often%20it%20is%20used%20as%20a%20clickable%20tile%2C%20or%20Card%20link%20with%20or%20without%20an%20Image%20and%20just%20an%20icon">...Most often it is used as a clickable tile, or ***Card link*** with or without an Image and just an icon...</a>
 
 
 <br />

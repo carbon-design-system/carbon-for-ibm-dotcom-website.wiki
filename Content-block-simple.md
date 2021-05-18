@@ -6,7 +6,7 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
@@ -19,24 +19,24 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[Callout media]]
+ - [[ Callout media ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[Callout media]]** (1)
-- <a href="Callout-media#:~:text=%5B%5BCallout%20media%5D%5D%20decorates%20the%20%5B%5BCallout%5D%5D%20and%20Content%20block%20simple.%20It%20calls%20to%20attention%20the%20content%20within%20it">...Callout media decorates the Callout and ***Content block simple***. It calls to attention the content within it...</a>
+**[[ Callout media ]]** (1)
+- <a href="Callout-media#:~:text=Callout%20media%20decorates%20the%20Callout%20and%20Content%20block%20simple.%20It%20calls%20to%20attention%20the%20content%20within%20it">...Callout media decorates the Callout and ***Content block simple***. It calls to attention the content within it...</a>
 
 
 <br />

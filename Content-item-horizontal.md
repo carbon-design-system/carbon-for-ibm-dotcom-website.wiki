@@ -8,7 +8,7 @@
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -19,27 +19,27 @@
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[Content block horizontal]]
- - [[Tabs extended media]]
+ - [[ Content block horizontal ]]
+ - [[ Tabs extended media ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (2)</summary><br />
 
 
-**[[Content block horizontal]]** (1)
+**[[ Content block horizontal ]]** (1)
 - <a href="Content-block-horizontal#:~:text=is%20a%20decorator%20block%20component%20for%20displaying%20Content%20item%20horizontal%20components%20in%20the%20children%20container%20of%20the">...is a decorator block component for displaying ***Content item horizontal*** components in the children container of the...</a>
 
-**[[Tabs extended media]]** (1)
+**[[ Tabs extended media ]]** (1)
 - <a href="Tabs-extended-media#:~:text=component%20and%20structures%20its%20content%20using%20the%20Content%20item%20horizontal">...component and structures its content using the ***Content item horizontal***</a>
 
 

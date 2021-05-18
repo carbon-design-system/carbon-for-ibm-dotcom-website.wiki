@@ -3,32 +3,31 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [Index](#index)
 - [Writing content](#writing-content)
-- [Numerals versus words](#numerals-versus-words)
+  - [Numerals versus words](#numerals-versus-words)
 - [Creating images](#creating-images)
-- [Sizes](#sizes)
-- [Aspect ratio](#aspect-ratio)
-- [File type](#file-type)
-- [JPG/JPEG](#jpg/jpeg)
-- [PNG](#png)
-- [SVG](#svg)
-- [GIF](#gif)
-- [Exporting PNG and SVG](#exporting-png-and-svg)
-- [Creating GIFs](#creating-gifs)
-- [Naming conventions](#naming-conventions)
-- [Accessibility](#accessibility)
+  - [Sizes](#sizes)
+  - [Aspect ratio](#aspect-ratio)
+  - [File type](#file-type)
+    - [JPG/JPEG](#jpg/jpeg)
+    - [PNG](#png)
+    - [SVG](#svg)
+    - [GIF](#gif)
+  - [Exporting PNG and SVG](#exporting-png-and-svg)
+  - [Creating GIFs](#creating-gifs)
+  - [Naming conventions](#naming-conventions)
+  - [Accessibility](#accessibility)
 - [Creating content for component pages](#creating-content-for-component-pages)
-- [Code tab](#code-tab)
-- [Usage tab](#usage-tab)
-- [Style tab](#style-tab)
-- [Spec guidelines](#spec-guidelines)
-- [Spec color usage](#spec-color-usage)
-- [Tips and tricks](#tips-and-tricks)
-- [How to open a destination page in a new window](#how-to-open-a-destination-page-in-a-new-window)
-- [How to create em dash with markdown](#how-to-create-em-dash-with-markdown)
-- [How to apply grid to images and content](#how-to-apply-grid-to-images-and-content)
-- [How to add a horizontal rule](#how-to-add-a-horizontal-rule)
+  - [Code tab](#code-tab)
+  - [Usage tab](#usage-tab)
+  - [Style tab](#style-tab)
+    - [Spec guidelines](#spec-guidelines)
+    - [Spec color usage](#spec-color-usage)
+  - [Tips and tricks](#tips-and-tricks)
+    - [How to open a destination page in a new window](#how-to-open-a-destination-page-in-a-new-window)
+    - [How to create em dash with markdown](#how-to-create-em-dash-with-markdown)
+    - [How to apply grid to images and content](#how-to-apply-grid-to-images-and-content)
+    - [How to add a horizontal rule](#how-to-add-a-horizontal-rule)
 
 
 <br />
@@ -42,23 +41,6 @@ For anyone interested in contributing to the Carbon for IBM.com website, we foll
 2. Create your content, images, etc.
 3. Submit a PR to the `carbon-for-ibm-dotcom-website`.
 4. View the [Contribution overview page](https://www.ibm.com/standards/web/carbon-for-ibm-dotcom/contributions/overview) for contribution details.
-
-
-### Index
-* [Writing content](#writing-content)
-   * [Numerals versus words](#numerals-versus-words)
-* [Creating images](#creating-images)
-   * [Sizes](#sizes)
-   * [Aspect ratio](#aspect-ratio)
-   * [File types](#file-type)
-   * [Exporting images](#exporting-png-and-svg)
-   * [Naming conventions](#naming-conventions)
-   * [Accessibility](#accessibility)
-* [Creating content for component pages](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines/#creating-content-for-component-pages)
-   * [Code tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#code-tab)
-   * [Usage tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#usage-tab)
-   * [Style tab](https://github.com/carbon-design-system/carbon-website/wiki/Production-guidelines#style-tab)
-* [Tips and tricks](#tips-and-tricks)
 
 ----------------
 
@@ -265,4 +247,4 @@ Use the following element:
 
 ---
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->

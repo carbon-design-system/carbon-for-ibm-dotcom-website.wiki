@@ -9,11 +9,11 @@
 - [Expressive Theme](#expressive-theme)
 - [Digital Design System squad](#digital-design-system-squad)
 - [Elements](#elements)
-    - [Examples of elements](#examples-of-elements)
-    - [Examples of what are not elements](#examples-of-what-are-not-elements)
+  - [Examples of elements](#examples-of-elements)
+  - [Examples of what are not elements](#examples-of-what-are-not-elements)
 - [Components (also UI components)](#components-also-ui-components)
-    - [Examples of components](#examples-of-components)
-    - [Examples of what are not components](#examples-of-what-are-not-components)
+  - [Examples of components](#examples-of-components)
+  - [Examples of what are not components](#examples-of-what-are-not-components)
 - [Carbon components (also core components)](#carbon-components-also-core-components)
 - [IBM.com components](#ibmcom-components)
 - [Layout components (formerly layout patterns)](#layout-components-formerly-layout-patterns)
@@ -85,4 +85,4 @@ Patterns are best practice solutions for how a user achieves a goal. They show r
 
 ---
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->

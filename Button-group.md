@@ -6,7 +6,7 @@ The [[Button group]] is a component that is utilized within IBM.com for grouping
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -16,19 +16,19 @@ The [[Button group]] is a component that is utilized within IBM.com for grouping
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[Lead space]]
- - [[CTA]]
+ - [[ Lead space ]]
+ - [[ CTA ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

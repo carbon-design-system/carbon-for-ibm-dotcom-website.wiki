@@ -1,14 +1,5 @@
 
-<!-- toc start -->
-<details open="true">
-  <summary><strong>Table of contents</strong></summary><br />
-
-- [Browser tab set up for an internal and external link on the website](#browser-tab-set-up-for-an-internal-and-external-link-on-the-website)
-
-
-<br />
-</details>
-<!-- toc end -->
+<!-- toc start --><!-- toc end -->
 
 ## Browser tab set up for an internal and external link on the website
 
@@ -20,4 +11,4 @@
 
 ---
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->

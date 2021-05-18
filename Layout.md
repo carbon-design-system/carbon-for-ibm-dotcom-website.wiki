@@ -6,7 +6,7 @@ The Layout core component helps us to layout our different components with a mor
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -16,22 +16,21 @@ The Layout core component helps us to layout our different components with a mor
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
-  <summary><strong>Used by</strong> (5)</summary><br />
+  <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[Content block]]
- - [[Content group banner]]
- - [[Content section]]
- - [[Table of contents]]
- - [[Filter panel]]
+ - [[ Content block ]]
+ - [[ Content group banner ]]
+ - [[ Content section ]]
+ - [[ Table of contents ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

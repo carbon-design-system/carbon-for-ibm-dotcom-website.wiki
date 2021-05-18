@@ -1,14 +1,5 @@
 
-<!-- toc start -->
-<details open="true">
-  <summary><strong>Table of contents</strong></summary><br />
-
-- [Content field types](#content-field-types)
-
-
-<br />
-</details>
-<!-- toc end -->
+<!-- toc start --><!-- toc end -->
 
 ### Content field types
 
@@ -22,4 +13,4 @@
 
 ---
 
-<!-- backlinks start --><!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->

@@ -6,7 +6,7 @@ The [[Content item]] component is a commonly used structure and style of content
 
 <hr width="40%" />
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start open="true" --><!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
@@ -19,37 +19,37 @@ The [[Content item]] component is a commonly used structure and style of content
 <br />
 </details>
 
-<!-- usedby start -->
+<!-- usedby start open="true" -->
 <details>
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[Content block card static]]
- - [[CTA block]]
- - [[Content block segmented]]
- - [[Content block simple]]
- - [[Content group simple]]
- - [[Pictogram item]]
+ - [[ Content block card static ]]
+ - [[ CTA block ]]
+ - [[ Content block segmented ]]
+ - [[ Content block simple ]]
+ - [[ Content group simple ]]
+ - [[ Pictogram item ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start -->
+<!-- backlinks start open="true" -->
 <details>
   <summary><strong>Back links</strong> (4)</summary><br />
 
 
-**[[Content block simple]]** (1)
-- <a href="Content-block-simple#:~:text=the%20%5B%5BContent%20block%5D%5D%2C%20which%20includes%20a%20single%20Content%20item%2C%20optional%20media%20(%5B%5BImage%20with%20caption%5D%5D%20or">...the Content block, which includes a single ***Content item***, optional media (Image with caption or...</a>
+**[[ Content block simple ]]** (1)
+- <a href="Content-block-simple#:~:text=the%20Content%20block%2C%20which%20includes%20a%20single%20Content%20item%2C%20optional%20media%20(Image%20with%20caption%20or">...the Content block, which includes a single ***Content item***, optional media (Image with caption or...</a>
 
-**[[Content group simple]]** (1)
-- <a href="Content-group-simple#:~:text=item%20(%5B%5BImage%20with%20caption%5D%5D%20or%20%5B%5BVideo%5D%5D)%20and%20Content%20items%20within%20the%20children">...item (Image with caption or Video) and ***Content item***s within the children</a>
+**[[ Content group simple ]]** (1)
+- <a href="Content-group-simple#:~:text=item%20(Image%20with%20caption%20or%20Video)%20and%20Content%20items%20within%20the%20children">...item (Image with caption or Video) and ***Content item***s within the children</a>
 
-**[[Content item horizontal]]** (1)
+**[[ Content item horizontal ]]** (1)
 - <a href="Content-item-horizontal#:~:text=component%20is%20not%20technically%20related%20to%20the%20core%20Content%20item">...component is not technically related to the core ***Content item***</a>
 
-**[[Pictogram item]]** (1)
+**[[ Pictogram item ]]** (1)
 - <a href="Pictogram-item#:~:text=and%20a%20heading%2C%20copy%2C%20and%20link%20via%20the%20Content%20item">...and a heading, copy, and link via the ***Content item***</a>
 
 

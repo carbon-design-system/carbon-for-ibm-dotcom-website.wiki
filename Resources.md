@@ -9,15 +9,4 @@ https://github.ibm.com/webstandards/digital-design/wiki/Design-System-Glossary
 
 ---
 
-<!-- backlinks start -->
-<details>
-  <summary><strong>Back links</strong> (1)</summary><br />
-
-
-**[[_Sidebar]]** (1)
-- <a href="_Sidebar#:~:text=Resources">***Resources***</a>
-
-
-<br />
-</details>
-<!-- backlinks end -->
+<!-- backlinks start open="true" --><!-- backlinks end -->
