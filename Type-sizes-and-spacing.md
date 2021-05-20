@@ -3,9 +3,9 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [Type paring](#type-paring)
-- [Link pairing](#link-pairing)
-  - [The source file for the above specs is here.](#the-source-file-for-the-above-specs-is-here)
+- [Type paring](#user-content-type-paring)
+- [Link pairing](#user-content-link-pairing)
+  - [The source file for the above specs is here.](#user-content-the-source-file-for-the-above-specs-is-here)
 
 
 <br />

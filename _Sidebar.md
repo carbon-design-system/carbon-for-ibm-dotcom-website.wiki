@@ -166,7 +166,32 @@
 - [[ Filter group ]]
 - [[ Filter panel ]]
 - [[ Lead space search ]]
-- [[ Single select ]]
+- [[ input select ]]
+
+
+
+</details>
+<!-- categories end -->
+
+<!-- categories start open="false" group="Carbon component" -->
+<details>
+  <summary><strong>Carbon component</strong> (15)</summary>
+
+- [[ Carbon 2x grid ]]
+- [[ Carbon accordion ]]
+- [[ Carbon button ]]
+- [[ Carbon checkbox ]]
+- [[ Carbon form label ]]
+- [[ Carbon icons ]]
+- [[ Carbon link ]]
+- [[ Carbon modal ]]
+- [[ Carbon notification ]]
+- [[ Carbon pagination ]]
+- [[ Carbon pictograms ]]
+- [[ Carbon search ]]
+- [[ Carbon tabs ]]
+- [[ Carbon tag ]]
+- [[ Carbon tile ]]
 
 
 

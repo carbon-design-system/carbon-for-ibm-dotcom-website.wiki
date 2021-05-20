@@ -37,7 +37,6 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 <!-- categories end -->
 
 ## Design office hours
-
 <!-- categories start title="Index" type="titleContent" open="false" group="Design office hours" -->
 ##### Index  (1)
 
@@ -163,8 +162,33 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Filter group ]]
 - [[ Filter panel ]]
 - [[ Lead space search ]]
-- [[ Single select ]]
+- [[ input select ]]
 
 
 
+<!-- categories end -->
+
+<!-- categories start open="true" group="Carbon component" -->
+<details open="true">
+  <summary><strong>Carbon component</strong> (15)</summary>
+
+- [[ Carbon 2x grid ]]
+- [[ Carbon accordion ]]
+- [[ Carbon button ]]
+- [[ Carbon checkbox ]]
+- [[ Carbon form label ]]
+- [[ Carbon icons ]]
+- [[ Carbon link ]]
+- [[ Carbon modal ]]
+- [[ Carbon notification ]]
+- [[ Carbon pagination ]]
+- [[ Carbon pictograms ]]
+- [[ Carbon search ]]
+- [[ Carbon tabs ]]
+- [[ Carbon tag ]]
+- [[ Carbon tile ]]
+
+
+
+</details>
 <!-- categories end -->

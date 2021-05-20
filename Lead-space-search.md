@@ -10,14 +10,14 @@
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [1. Level 1](#1-level-1)
-  - [1.1 Level 2](#11-level-2)
-    - [Logic](#logic)
-    - [States](#states)
-    - [Data](#data)
-    - [Code](#code)
-    - [Visual example](#visual-example)
-  - [Callout examples](#callout-examples)
+- [1. Level 1](#user-content-1-level-1)
+  - [1.1 Level 2](#user-content-11-level-2)
+    - [Logic](#user-content-logic)
+    - [States](#user-content-states)
+    - [Data](#user-content-data)
+    - [Code](#user-content-code)
+    - [Visual example](#user-content-visual-example)
+  - [Callout examples](#user-content-callout-examples)
 
 
 <br />
@@ -28,7 +28,7 @@
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
 
 - [[Lead space block]]
-- Carbon search <sup>[[r2](#resources)]</sup>
+- [[Carbon search]]
 
 <br />
 </details>
@@ -42,7 +42,6 @@
   <summary><strong>Resources</strong></summary><br />
 
 - r1: [Box folder](https://ibm.ent.box.com/folder/137098284291)
-- r2: [Carbon search](https://www.carbondesignsystem.com/components/search/usage/)
 
 <br />
 </details>
