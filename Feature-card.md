@@ -20,7 +20,7 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 <details>
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[ Feature card block medium ]]
+ - [[ CTA ]]
 
 
 <br />
@@ -32,8 +32,8 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[ Feature card block medium ]]** (1)
-- <a href="Feature-card-block-medium#:~:text=the%20Content%20Group%20and%20includes%20a%20single%20Feature%20card.%20The%20design%20intent%20for%20this%20component%20is%20a%20way">...the Content Group and includes a single ***Feature card***. The design intent for this component is a way...</a>
+**[[ Content block media ]]** (1)
+- <a href="Content-block-media#:~:text=group%20simple%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20CTA">...group simple, and ends with an optional ***Feature card*** CTA</a>
 
 
 <br />

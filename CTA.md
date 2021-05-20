@@ -12,7 +12,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->8<!-- dependencyCount end -->)</summary><br />
 
 - [[Link with icon]]
-- [[Feature card block medium]]
+- [[Feature card]]
 - [[Card link]]
 - [[Button group]]
 - [[Card]]
@@ -25,7 +25,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- usedby start open="true" -->
 <details>
-  <summary><strong>Used by</strong> (11)</summary><br />
+  <summary><strong>Used by</strong> (10)</summary><br />
 
  - [[ Card group ]]
  - [[ Card section carousel ]]
@@ -33,7 +33,6 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Content group ]]
  - [[ Content item ]]
  - [[ Content section ]]
- - [[ Feature card block large ]]
  - [[ Card in card ]]
  - [[ Link list ]]
  - [[ Masthead L0 ]]
@@ -46,7 +45,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- backlinks start open="true" -->
 <details>
-  <summary><strong>Back links</strong> (8)</summary><br />
+  <summary><strong>Back links</strong> (7)</summary><br />
 
 
 **[[ CTA block ]]** (1)
@@ -59,7 +58,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 - <a href="Card-section-carousel#:~:text=section%2C%20Carousel%20components%2C%20and%20CTA%20Cards%20into%20a%20single%20section%20decorator%20that">...section, Carousel components, and ***CTA*** Cards into a single section decorator that...</a>
 
 **[[ Content block media ]]** (1)
-- <a href="Content-block-media#:~:text=with%20an%20optional%20Feature%20card%20block%20medium%20CTA">...with an optional Feature card block medium ***CTA***</a>
+- <a href="Content-block-media#:~:text=and%20ends%20with%20an%20optional%20Feature%20card%20CTA">...and ends with an optional Feature card ***CTA***</a>
 
 **[[ Content block simple ]]** (1)
 - <a href="Content-block-simple#:~:text=with%20caption%20or%20Video)%20and%20ends%20with%20a%20CTA">...with caption or Video) and ends with a ***CTA***</a>
@@ -69,9 +68,6 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 **[[ Content item ]]** (1)
 - <a href="Content-item#:~:text=consisting%20of%20a%20heading%2C%20media%2C%20copy%2C%20and%20CTA">...consisting of a heading, media, copy, and ***CTA***</a>
-
-**[[ Feature card block large ]]** (1)
-- <a href="Feature-card-block-large#:~:text=and%20consists%20of%20an%20image%2C%20heading%2C%20copy%2C%20and%20CTA">...and consists of an image, heading, copy, and ***CTA***</a>
 
 
 <br />

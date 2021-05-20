@@ -48,7 +48,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 ## Functional specs
 <!-- categories start open="true" type="titleContent" group="Layout component, Service, UI component, Utility" -->
-##### Layout component  (34)
+##### Layout component  (32)
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -75,8 +75,6 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Content item horizontal ]]
 - [[ Content item ]]
 - [[ Content section ]]
-- [[ Feature card block large ]]
-- [[ Feature card block medium ]]
 - [[ Layout ]]
 - [[ Lead space block ]]
 - [[ Lead space ]]

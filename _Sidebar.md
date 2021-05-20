@@ -40,7 +40,7 @@
 ## Functional specs
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (34)</summary>
+  <summary><strong>Layout component</strong> (32)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -67,8 +67,6 @@
 - [[ Content item horizontal ]]
 - [[ Content item ]]
 - [[ Content section ]]
-- [[ Feature card block large ]]
-- [[ Feature card block medium ]]
 - [[ Layout ]]
 - [[ Lead space block ]]
 - [[ Lead space ]]

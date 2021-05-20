@@ -37,7 +37,7 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 
 
 **[[ Content block media ]]** (1)
-- <a href="Content-block-media#:~:text=Content%20block%2C%20which%20includes%20a%20number%20of%20Content%20group%20simple%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20block">...Content block, which includes a number of ***Content group simple***, and ends with an optional Feature card block...</a>
+- <a href="Content-block-media#:~:text=Content%20block%2C%20which%20includes%20a%20number%20of%20Content%20group%20simple%2C%20and%20ends%20with%20an%20optional%20Feature%20card">...Content block, which includes a number of ***Content group simple***, and ends with an optional Feature card...</a>
 
 
 <br />
