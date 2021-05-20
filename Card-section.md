@@ -21,8 +21,8 @@ The [[Card section]] is a section level component that displays a list of [[Card
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Card section images ]]
  - [[ Card section simple ]]
+ - [[ Card section images ]]
 
 
 <br />
