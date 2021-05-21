@@ -4,6 +4,8 @@
 
 The [[Mega menu]] is a component that is used in tandem with the [[Masthead L0]] to help customers navigate throughout the IBM.com experience. The [[Mega menu]] is designed to handle large amounts of navigation items, and other various types of content to aid in the user’s journey.
 
+![image](https://user-images.githubusercontent.com/3793636/119056453-56587900-b990-11eb-8f48-c385877d09a3.png)
+
 <hr width="40%" />
 
 <!-- toc start open="true" --><!-- toc end -->
@@ -16,16 +18,7 @@ The [[Mega menu]] is a component that is used in tandem with the [[Masthead L0]]
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png) Re-evaluate dependency list
 
-<!-- usedby start open="true" -->
-<details>
-  <summary><strong>Used by</strong> (1)</summary><br />
-
- - [[ Masthead L0 ]]
-
-
-<br />
-</details>
-<!-- usedby end -->
+<!-- usedby start open="true" --><!-- usedby end -->
 
 <!-- backlinks start open="true" --><!-- backlinks end -->
 

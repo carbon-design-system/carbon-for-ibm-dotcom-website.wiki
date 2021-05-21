@@ -6,14 +6,24 @@
 
 <!-- usedby start open="true" -->
 <details>
-  <summary><strong>Used by</strong> (2)</summary><br />
+  <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Locale modal ]]
- - [[ Lead space search ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+<details>
+  <summary><strong>Back links</strong> (1)</summary><br />
+
+
+**[[ search typeahead ]]** (1)
+- <a href="search-typeahead#:~:text=Search%20typeahead%20%20brings%20together%20Carbon%20search%20and%20the%20%20Search%20typeahead%20service%20%20to">Search typeahead  brings together ***Carbon search*** and the  Search typeahead service  to...</a>
+
+
+<br />
+</details>
+<!-- backlinks end -->

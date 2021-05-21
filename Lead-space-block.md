@@ -4,6 +4,8 @@
 
 The [[Lead space block]] is a decorator component and consists of an H1 above a [[Content block]]. 
 
+![image](https://user-images.githubusercontent.com/3793636/119085117-b2d78a80-b9c8-11eb-80fe-c302f117c30f.png)
+
 <hr width="40%" />
 
 <!-- toc start open="true" --><!-- toc end -->
@@ -19,18 +21,20 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 <br />
 </details>
 
-<!-- usedby start open="true" -->
-<details>
-  <summary><strong>Used by</strong> (1)</summary><br />
+<!-- usedby start open="true" --><!-- usedby end -->
 
- - [[ Lead space search ]]
+<!-- backlinks start open="true" -->
+<details>
+  <summary><strong>Back links</strong> (1)</summary><br />
+
+
+**[[ Lead space search ]]** (1)
+- <a href="Lead-space-search#:~:text=our%20other%20Lead%20space%20components.%20It%20combines%20the%20Lead%20space%20block%2C%20and%20the%20%20search%20typeahead%20%20components%20to">...our other Lead space components. It combines the ***Lead space block***, and the  search typeahead  components to...</a>
 
 
 <br />
 </details>
-<!-- usedby end -->
-
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

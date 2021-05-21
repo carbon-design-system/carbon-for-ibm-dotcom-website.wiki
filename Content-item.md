@@ -4,6 +4,8 @@
 
 The [[Content item]] component is a commonly used structure and style of content that’s used across many patterns consisting of a heading, media, copy, and [[CTA]].
 
+![image](https://user-images.githubusercontent.com/3793636/119083345-69397080-b9c5-11eb-94e2-adf58a1f442b.png)
+
 <hr width="40%" />
 
 <!-- toc start open="true" --><!-- toc end -->
@@ -37,8 +39,11 @@ The [[Content item]] component is a commonly used structure and style of content
 
 <!-- backlinks start open="true" -->
 <details>
-  <summary><strong>Back links</strong> (4)</summary><br />
+  <summary><strong>Back links</strong> (5)</summary><br />
 
+
+**[[ CTA block ]]** (1)
+- <a href="CTA-block#:~:text=via%20a%20primary%20Carbon%20button%2C%20list%20of%20Content%20item%20or%20the%20Link%20list">...via a primary Carbon button, list of ***Content item*** or the Link list</a>
 
 **[[ Content block simple ]]** (1)
 - <a href="Content-block-simple#:~:text=the%20Content%20block%2C%20which%20includes%20a%20single%20Content%20item%2C%20optional%20media%20(Image%20with%20caption%20or">...the Content block, which includes a single ***Content item***, optional media (Image with caption or...</a>

@@ -48,7 +48,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 ## Functional specs
 <!-- categories start open="true" type="titleContent" group="Layout component, Service, UI component, Utility" -->
-##### Layout component  (32)
+##### Layout component  (33)
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -77,6 +77,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Content section ]]
 - [[ Layout ]]
 - [[ Lead space block ]]
+- [[ Lead space search ]]
 - [[ Lead space ]]
 - [[ Link list section ]]
 - [[ Logo grid ]]
@@ -90,7 +91,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Translation ]]
 
 
-##### UI component  (27)
+##### UI component  (32)
 
 - [[ Back to top ]]
 - [[ Button group ]]
@@ -101,6 +102,8 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Carousel ]]
 - [[ Expressive modal ]]
 - [[ Feature card ]]
+- [[ Filter group ]]
+- [[ Filter panel ]]
 - [[ Footer ]]
 - [[ Image with caption ]]
 - [[ Image ]]
@@ -119,6 +122,9 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Tag group ]]
 - [[ Tag link ]]
 - [[ Video ]]
+- [[ input select ]]
+- [[ lead space wrapper ]]
+- [[ search typeahead ]]
 
 
 ##### Utility  (4)
@@ -133,42 +139,8 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 <!-- categories end -->
 
 ## Additional components
-<!-- categories start open="true" type="titleContent" group="Design only, Feature flag, Under construction" -->
-##### Design only  (9)
-
-- [[ Accordion ]]
-- [[ Audio player ]]
-- [[ Cookies ]]
-- [[ FPO images ]]
-- [[ Footnotes ]]
-- [[ Horizontal rules ]]
-- [[ Landscape notification ]]
-- [[ Locale change banner ]]
-- [[ Site feedback ]]
-
-
-##### Feature flag  (4)
-
-- [[ Callout data ]]
-- [[ Content block accordion ]]
-- [[ Content block card static ]]
-- [[ Content block headlines ]]
-
-
-##### Under construction  (4)
-
-- [[ Filter group ]]
-- [[ Filter panel ]]
-- [[ Lead space search ]]
-- [[ input select ]]
-
-
-
-<!-- categories end -->
-
-<!-- categories start open="true" group="Carbon component" -->
-<details open="true">
-  <summary><strong>Carbon component</strong> (15)</summary>
+<!-- categories start open="true" type="titleContent" group="Design only, Feature flag, Under construction, Carbon component" -->
+##### Carbon component  (15)
 
 - [[ Carbon 2x grid ]]
 - [[ Carbon accordion ]]
@@ -187,6 +159,26 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Carbon tile ]]
 
 
+##### Design only  (10)
 
-</details>
+- [[ Accordion ]]
+- [[ Audio player ]]
+- [[ Content block accordion ]]
+- [[ Cookies ]]
+- [[ FPO images ]]
+- [[ Footnotes ]]
+- [[ Horizontal rules ]]
+- [[ Landscape notification ]]
+- [[ Locale change banner ]]
+- [[ Site feedback ]]
+
+
+##### Feature flag  (3)
+
+- [[ Callout data ]]
+- [[ Content block card static ]]
+- [[ Content block headlines ]]
+
+
+
 <!-- categories end -->

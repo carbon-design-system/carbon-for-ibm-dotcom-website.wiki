@@ -20,11 +20,10 @@ The translation service fetches and stores data in an efficient way, mutates it 
 
 <!-- usedby start open="true" -->
 <details>
-  <summary><strong>Used by</strong> (3)</summary><br />
+  <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ Footer ]]
  - [[ Leaving ibm ]]
- - [[ Masthead L0 ]]
 
 
 <br />

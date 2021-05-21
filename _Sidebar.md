@@ -40,7 +40,7 @@
 ## Functional specs
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (32)</summary>
+  <summary><strong>Layout component</strong> (33)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -69,6 +69,7 @@
 - [[ Content section ]]
 - [[ Layout ]]
 - [[ Lead space block ]]
+- [[ Lead space search ]]
 - [[ Lead space ]]
 - [[ Link list section ]]
 - [[ Logo grid ]]
@@ -86,7 +87,7 @@
 
 
 </details><details>
-  <summary><strong>UI component</strong> (27)</summary>
+  <summary><strong>UI component</strong> (32)</summary>
 
 - [[ Back to top ]]
 - [[ Button group ]]
@@ -97,6 +98,8 @@
 - [[ Carousel ]]
 - [[ Expressive modal ]]
 - [[ Feature card ]]
+- [[ Filter group ]]
+- [[ Filter panel ]]
 - [[ Footer ]]
 - [[ Image with caption ]]
 - [[ Image ]]
@@ -115,6 +118,9 @@
 - [[ Tag group ]]
 - [[ Tag link ]]
 - [[ Video ]]
+- [[ input select ]]
+- [[ lead space wrapper ]]
+- [[ search typeahead ]]
 
 
 
@@ -132,46 +138,7 @@
 <!-- categories end -->
 
 ## Additional components
-<!-- categories start open="false" group="Design only, Feature flag, Under construction" -->
-<details>
-  <summary><strong>Design only</strong> (9)</summary>
-
-- [[ Accordion ]]
-- [[ Audio player ]]
-- [[ Cookies ]]
-- [[ FPO images ]]
-- [[ Footnotes ]]
-- [[ Horizontal rules ]]
-- [[ Landscape notification ]]
-- [[ Locale change banner ]]
-- [[ Site feedback ]]
-
-
-
-</details><details>
-  <summary><strong>Feature flag</strong> (4)</summary>
-
-- [[ Callout data ]]
-- [[ Content block accordion ]]
-- [[ Content block card static ]]
-- [[ Content block headlines ]]
-
-
-
-</details><details>
-  <summary><strong>Under construction</strong> (4)</summary>
-
-- [[ Filter group ]]
-- [[ Filter panel ]]
-- [[ Lead space search ]]
-- [[ input select ]]
-
-
-
-</details>
-<!-- categories end -->
-
-<!-- categories start open="false" group="Carbon component" -->
+<!-- categories start open="false" group="Design only, Feature flag, Under construction, Carbon component" -->
 <details>
   <summary><strong>Carbon component</strong> (15)</summary>
 
@@ -190,6 +157,31 @@
 - [[ Carbon tabs ]]
 - [[ Carbon tag ]]
 - [[ Carbon tile ]]
+
+
+
+</details><details>
+  <summary><strong>Design only</strong> (10)</summary>
+
+- [[ Accordion ]]
+- [[ Audio player ]]
+- [[ Content block accordion ]]
+- [[ Cookies ]]
+- [[ FPO images ]]
+- [[ Footnotes ]]
+- [[ Horizontal rules ]]
+- [[ Landscape notification ]]
+- [[ Locale change banner ]]
+- [[ Site feedback ]]
+
+
+
+</details><details>
+  <summary><strong>Feature flag</strong> (3)</summary>
+
+- [[ Callout data ]]
+- [[ Content block card static ]]
+- [[ Content block headlines ]]
 
 
 

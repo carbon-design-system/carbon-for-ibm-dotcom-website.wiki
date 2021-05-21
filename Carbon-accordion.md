@@ -6,10 +6,9 @@
 
 <!-- usedby start open="true" -->
 <details>
-  <summary><strong>Used by</strong> (2)</summary><br />
+  <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Accordion ]]
- - [[ Filter group ]]
 
 
 <br />

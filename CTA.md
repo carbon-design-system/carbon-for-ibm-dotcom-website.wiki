@@ -1,4 +1,4 @@
-`Core` <!-- category start -->
+`Core` `Functional` <!-- category start -->
 `UI component`
 <!-- category end -->
 
@@ -25,7 +25,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- usedby start open="true" -->
 <details>
-  <summary><strong>Used by</strong> (10)</summary><br />
+  <summary><strong>Used by</strong> (9)</summary><br />
 
  - [[ Card group ]]
  - [[ Card section carousel ]]
@@ -35,7 +35,6 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Content section ]]
  - [[ Card in card ]]
  - [[ Link list ]]
- - [[ Masthead L0 ]]
  - [[ Quote ]]
 
 
