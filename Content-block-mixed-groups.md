@@ -8,7 +8,9 @@ The [[Content block mixed groups]] component leverages the [[Content block]] as 
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
@@ -23,7 +25,9 @@ The [[Content block mixed groups]] component leverages the [[Content block]] as 
 
 <!-- usedby start open="true" --><!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

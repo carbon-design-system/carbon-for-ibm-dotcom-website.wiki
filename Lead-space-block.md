@@ -8,7 +8,9 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
@@ -21,15 +23,24 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 <br />
 </details>
 
-<!-- usedby start open="true" --><!-- usedby end -->
+<!-- usedby start open="true" -->
+<details open="true">
+  <summary><strong>Used by</strong> (1)</summary><br />
+
+ - [[ Lead space search ]]
+
+
+<br />
+</details>
+<!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
 **[[ Lead space search ]]** (1)
-- <a href="Lead-space-search#:~:text=our%20other%20Lead%20space%20components.%20It%20combines%20the%20Lead%20space%20block%2C%20and%20the%20%20search%20typeahead%20%20components%20to">...our other Lead space components. It combines the ***Lead space block***, and the  search typeahead  components to...</a>
+- <a href="Lead-space-search#:~:text=our%20other%20Lead%20space%20components.%20It%20combines%20the%20Lead%20space%20block%2C%20and%20the%20search%20typeahead%20components%20to">...our other Lead space components. It combines the ***Lead space block***, and the search typeahead components to...</a>
 
 
 <br />

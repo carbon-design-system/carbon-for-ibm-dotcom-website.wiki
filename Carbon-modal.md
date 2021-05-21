@@ -5,10 +5,11 @@
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  [View on Carbon website](https://www.carbondesignsystem.com/components/modal/usage/)
 
 <!-- usedby start open="true" -->
-<details>
-  <summary><strong>Used by</strong> (2)</summary><br />
+<details open="true">
+  <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Expressive modal ]]
+ - [[ Filter panel ]]
  - [[ Leaving ibm ]]
 
 
@@ -17,7 +18,7 @@
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

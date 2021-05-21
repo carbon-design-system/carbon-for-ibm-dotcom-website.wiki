@@ -8,7 +8,9 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -20,7 +22,7 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (5)</summary><br />
 
  - [[ Content block segmented ]]
@@ -35,7 +37,7 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

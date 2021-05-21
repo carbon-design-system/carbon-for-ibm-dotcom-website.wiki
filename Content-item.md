@@ -8,7 +8,9 @@ The [[Content item]] component is a commonly used structure and style of content
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
@@ -22,7 +24,7 @@ The [[Content item]] component is a commonly used structure and style of content
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Content block card static ]]
@@ -38,7 +40,7 @@ The [[Content item]] component is a commonly used structure and style of content
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (5)</summary><br />
 
 

@@ -8,7 +8,9 @@ The [[Content group pictograms]] component can be used within a [[Content block]
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -20,7 +22,7 @@ The [[Content group pictograms]] component can be used within a [[Content block]
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Content block mixed groups ]]
@@ -30,7 +32,9 @@ The [[Content group pictograms]] component can be used within a [[Content block]
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

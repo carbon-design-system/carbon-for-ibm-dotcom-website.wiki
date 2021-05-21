@@ -8,7 +8,9 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -19,7 +21,7 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ CTA ]]
@@ -30,7 +32,7 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

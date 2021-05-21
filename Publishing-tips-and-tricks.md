@@ -72,4 +72,6 @@ Use the following element:
 
 ---
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->

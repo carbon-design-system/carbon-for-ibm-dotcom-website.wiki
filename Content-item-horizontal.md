@@ -10,7 +10,9 @@
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -22,7 +24,7 @@
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ Content block horizontal ]]
@@ -34,7 +36,7 @@
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

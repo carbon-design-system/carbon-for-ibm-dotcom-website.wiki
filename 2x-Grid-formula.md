@@ -1,5 +1,7 @@
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start -->
+
+<!-- toc end -->
 
 The 2X grid is a concept, rather than a set of pre-fixed breakpoints.
 
@@ -15,4 +17,6 @@ Try different values for `w` to find the artboard width that is a multiple of th
 
 ---
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->

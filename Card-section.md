@@ -8,7 +8,9 @@ The [[Card section]] is a section level component that displays a list of [[Card
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -20,7 +22,7 @@ The [[Card section]] is a section level component that displays a list of [[Card
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ Card section images ]]
@@ -31,7 +33,9 @@ The [[Card section]] is a section level component that displays a list of [[Card
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

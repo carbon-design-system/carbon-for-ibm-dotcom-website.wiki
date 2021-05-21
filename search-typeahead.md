@@ -2,32 +2,43 @@
 `UI component`
 <!-- category end -->
 
-[[ Search typeahead ]] brings together [[ Carbon search ]] and the [[ Search typeahead service ]] to provide this reusable search component with typeahead functionality.
+[[Search typeahead]] brings together [[Carbon search]] and the [[Search typeahead service]] to provide this reusable search component with typeahead functionality.
 
 ![image](https://user-images.githubusercontent.com/3793636/119173730-43e04d00-ba2d-11eb-8a8d-0c8e6e3aec39.png)
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
 
-- [[ Carbon search ]]
-- [[ Search typeahead service ]]
+- [[Carbon search]]
+- [[Search typeahead service]]
 
 <br />
 </details>
 
-<!-- usedby start open="true" --><!-- usedby end -->
+<!-- usedby start open="true" -->
+<details open="true">
+  <summary><strong>Used by</strong> (1)</summary><br />
+
+ - [[ Lead space search ]]
+
+
+<br />
+</details>
+<!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
 **[[ Lead space search ]]** (1)
-- <a href="Lead-space-search#:~:text=It%20combines%20the%20%20Lead%20space%20block%20%2C%20and%20the%20search%20typeahead%20components%20to%20embed%20search%20into%20the%20content%20of">...It combines the  Lead space block , and the ***search typeahead*** components to embed search into the content of...</a>
+- <a href="Lead-space-search#:~:text=It%20combines%20the%20Lead%20space%20block%2C%20and%20the%20search%20typeahead%20components%20to%20embed%20search%20into%20the%20content%20of">...It combines the Lead space block, and the ***search typeahead*** components to embed search into the content of...</a>
 
 
 <br />

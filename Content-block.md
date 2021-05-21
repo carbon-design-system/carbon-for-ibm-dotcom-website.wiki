@@ -8,7 +8,9 @@ The [[Content block]] is a core component used to help you build more complex pa
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->5<!-- dependencyCount end -->)</summary><br />
@@ -23,7 +25,7 @@ The [[Content block]] is a core component used to help you build more complex pa
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (10)</summary><br />
 
  - [[ Content block accordion ]]
@@ -43,7 +45,7 @@ The [[Content block]] is a core component used to help you build more complex pa
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (11)</summary><br />
 
 

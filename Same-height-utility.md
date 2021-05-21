@@ -6,16 +6,18 @@ The Same Height Utility is a DOM height detection utility that will determine th
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
 
-<details open="false">
+<!-- toc end -->
+
+<details>
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
 
 <br />
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Card group ]]
@@ -25,7 +27,9 @@ The Same Height Utility is a DOM height detection utility that will determine th
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

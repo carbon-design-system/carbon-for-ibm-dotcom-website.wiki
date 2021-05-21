@@ -8,7 +8,9 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->8<!-- dependencyCount end -->)</summary><br />
@@ -28,7 +30,7 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 > ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png) Re-evaluate [[Lightbox media viewer]] dependency
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ CTA ]]
@@ -41,7 +43,7 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (11)</summary><br />
 
 

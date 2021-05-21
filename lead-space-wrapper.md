@@ -2,25 +2,38 @@
 `UI component`
 <!-- category end -->
 
-The [[ Lead space wrapper ]] helps align our lead space components with a shared layout and behavioral options for its background and such.
+The [[Lead space wrapper]] helps align our lead space components with a shared layout and behavioral options for its background and such.
 
 ![image](https://user-images.githubusercontent.com/3793636/119161161-9c5c1e00-ba1e-11eb-91ba-096f553579f2.png)
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
 
-- [[ Image ]]
+- [[Image]]
 
 <br />
 </details>
 
-<!-- usedby start open="true" --><!-- usedby end -->
+<!-- usedby start open="true" -->
+<details open="true">
+  <summary><strong>Used by</strong> (1)</summary><br />
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+ - [[ Lead space search ]]
+
+
+<br />
+</details>
+<!-- usedby end -->
+
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

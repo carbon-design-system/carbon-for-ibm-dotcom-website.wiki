@@ -1,5 +1,7 @@
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start -->
+
+<!-- toc end -->
 
 ### Content field types
 
@@ -13,4 +15,6 @@
 
 ---
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->

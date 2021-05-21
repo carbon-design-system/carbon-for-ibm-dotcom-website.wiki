@@ -2,15 +2,17 @@
 `UI component`
 <!-- category end -->
 
-The [[ Input select ]] component is a button with two states to indicate whether it has been selected or not. When grouped together with other [[ Input select ]] components it is likened to an HTML radio button.
+The [[Input select]] component is a button with two states to indicate whether it has been selected or not. When grouped together with other [[Input select]] components it is likened to an HTML radio button.
 
 ![image](https://user-images.githubusercontent.com/3793636/119147033-d58d9180-ba10-11eb-890d-7c5817a37652.png)
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
 
-<details open="false">
+<!-- toc end -->
+
+<details>
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
 
 <br />
@@ -18,7 +20,9 @@ The [[ Input select ]] component is a button with two states to indicate whether
 
 <!-- usedby start open="true" --><!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

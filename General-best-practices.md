@@ -1,5 +1,7 @@
 
-<!-- toc start --><!-- toc end -->
+<!-- toc start -->
+
+<!-- toc end -->
 
 ## Browser tab set up for an internal and external link on the website
 
@@ -11,4 +13,6 @@
 
 ---
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->

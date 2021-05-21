@@ -8,7 +8,9 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -19,7 +21,7 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Content block accordion ]]
@@ -32,7 +34,7 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (3)</summary><br />
 
 

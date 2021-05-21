@@ -8,7 +8,9 @@ The [[Content block segmented]] component allows for a lot of content to be pres
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->5<!-- dependencyCount end -->)</summary><br />
@@ -26,7 +28,9 @@ The [[Content block segmented]] component allows for a lot of content to be pres
 
 <!-- usedby start open="true" --><!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

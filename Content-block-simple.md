@@ -8,7 +8,9 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
@@ -22,7 +24,7 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Callout media ]]
@@ -33,7 +35,7 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (1)</summary><br />
 
 

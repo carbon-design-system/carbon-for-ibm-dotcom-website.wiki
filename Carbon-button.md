@@ -5,13 +5,15 @@
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  [View on Carbon website](https://www.carbondesignsystem.com/components/button/usage/)
 
 <!-- usedby start open="true" -->
-<details>
-  <summary><strong>Used by</strong> (4)</summary><br />
+<details open="true">
+  <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Site feedback ]]
  - [[ Back to top ]]
  - [[ Button group ]]
  - [[ Carousel ]]
+ - [[ Filter group ]]
+ - [[ Filter panel ]]
 
 
 <br />
@@ -19,7 +21,7 @@
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

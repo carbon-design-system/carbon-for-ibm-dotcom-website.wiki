@@ -2,28 +2,32 @@
 `UI component`
 <!-- category end -->
 
-The [[ Filter panel ]] is a component made up of different types of [[ Filter group ]]s and allows the adopter to present and maintain a list and state of filter options.
+The [[Filter panel]] is a component made up of different types of [[Filter group]]s and allows the adopter to present and maintain a list and state of filter options.
 
 ![image](https://user-images.githubusercontent.com/3793636/119146818-a0813f00-ba10-11eb-8c2c-2f84f667f729.png)
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
 
-- [[ Filter group ]]
-- [[ Carbon button ]]
-- [[ Carbon modal ]]
-- [[ Carbon icons ]]
+- [[Filter group]]
+- [[Carbon button]]
+- [[Carbon modal]]
+- [[Carbon icons]]
 
 <br />
 </details>
 
 <!-- usedby start open="true" --><!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">

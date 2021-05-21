@@ -10,7 +10,9 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -22,7 +24,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ CTA block ]]
@@ -38,7 +40,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

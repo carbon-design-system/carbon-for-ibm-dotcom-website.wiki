@@ -8,7 +8,9 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
@@ -20,8 +22,8 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 </details>
 
 <!-- usedby start open="true" -->
-<details>
-  <summary><strong>Used by</strong> (6)</summary><br />
+<details open="true">
+  <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ CTA block ]]
  - [[ Content block segmented ]]
@@ -29,6 +31,7 @@ This component wraps the responsive [[Image]] component we’ve built and provid
  - [[ Content group simple ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
+ - [[ Lead space ]]
 
 
 <br />
@@ -36,7 +39,7 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Back links</strong> (2)</summary><br />
 
 

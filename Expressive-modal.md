@@ -8,7 +8,9 @@ The [[Expressive modal]] is more or less a theming of [[Carbon modal]] to increa
 
 <hr width="40%" />
 
-<!-- toc start open="true" --><!-- toc end -->
+<!-- toc start open="true" -->
+
+<!-- toc end -->
 
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
@@ -19,7 +21,7 @@ The [[Expressive modal]] is more or less a theming of [[Carbon modal]] to increa
 </details>
 
 <!-- usedby start open="true" -->
-<details>
+<details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Footnotes ]]
@@ -31,7 +33,9 @@ The [[Expressive modal]] is more or less a theming of [[Carbon modal]] to increa
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" --><!-- backlinks end -->
+<!-- backlinks start open="true" -->
+
+<!-- backlinks end -->
 
 <a name="resources"></a>
 <details open="true">
