@@ -103,6 +103,8 @@
 - [[ Footer ]]
 - [[ Image with caption ]]
 - [[ Image ]]
+- [[ Input select ]]
+- [[ Lead space wrapper ]]
 - [[ Leaving ibm ]]
 - [[ Lightbox media viewer ]]
 - [[ Link list ]]
@@ -114,13 +116,11 @@
 - [[ Mega menu ]]
 - [[ Pictogram item ]]
 - [[ Quote ]]
+- [[ Search typeahead ]]
 - [[ Tabs extended ]]
 - [[ Tag group ]]
 - [[ Tag link ]]
 - [[ Video ]]
-- [[ input select ]]
-- [[ lead space wrapper ]]
-- [[ search typeahead ]]
 
 
 

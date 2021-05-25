@@ -13,9 +13,8 @@ The [[Lead space]] is a top-level component section that appears at the beginnin
 <!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
 
-- [[Image with caption]]
 - [[Button group]]
 - [[Tag group]]
 - [[Lead space wrapper]]

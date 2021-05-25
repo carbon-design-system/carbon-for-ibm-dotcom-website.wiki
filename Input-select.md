@@ -2,9 +2,9 @@
 `UI component`
 <!-- category end -->
 
-The [[Lead space wrapper]] helps align our lead space components with a shared layout and behavioral options for its background and such.
+The [[Input select]] component is a button with two states to indicate whether it has been selected or not. When grouped together with other [[Input select]] components it is likened to an HTML radio button.
 
-![image](https://user-images.githubusercontent.com/3793636/119161161-9c5c1e00-ba1e-11eb-91ba-096f553579f2.png)
+![image](https://user-images.githubusercontent.com/3793636/119147033-d58d9180-ba10-11eb-890d-7c5817a37652.png)
 
 <hr width="40%" />
 
@@ -12,10 +12,8 @@ The [[Lead space wrapper]] helps align our lead space components with a shared l
 
 <!-- toc end -->
 
-<details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
-
-- [[Image]]
+<details>
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
 
 <br />
 </details>
@@ -24,7 +22,7 @@ The [[Lead space wrapper]] helps align our lead space components with a shared l
 <details open="true">
   <summary><strong>Used by</strong> (1)</summary><br />
 
- - [[ Lead space search ]]
+ - [[ Filter group ]]
 
 
 <br />
@@ -39,7 +37,7 @@ The [[Lead space wrapper]] helps align our lead space components with a shared l
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
-- r1: [Box folder](#)
+- r1: [Box folder](https://ibm.ent.box.com/folder/137327521624)
 
 <br />
 </details>

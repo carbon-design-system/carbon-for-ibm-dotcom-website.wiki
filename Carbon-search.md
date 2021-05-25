@@ -9,7 +9,7 @@
   <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ Locale modal ]]
- - [[ search typeahead ]]
+ - [[ Search typeahead ]]
 
 
 <br />
@@ -21,8 +21,8 @@
   <summary><strong>Back links</strong> (1)</summary><br />
 
 
-**[[ search typeahead ]]** (1)
-- <a href="search-typeahead#:~:text=typeahead%20brings%20together%20Carbon%20search%20and%20the%20Search%20typeahead%20service%20to%20provide">typeahead brings together ***Carbon search*** and the Search typeahead service to provide...</a>
+**[[ Search typeahead ]]** (1)
+- <a href="Search-typeahead#:~:text=typeahead%20brings%20together%20Carbon%20search%20and%20the%20Search%20typeahead%20service%20to%20provide">typeahead brings together ***Carbon search*** and the Search typeahead service to provide...</a>
 
 
 <br />

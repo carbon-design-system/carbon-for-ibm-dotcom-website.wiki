@@ -107,6 +107,8 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Footer ]]
 - [[ Image with caption ]]
 - [[ Image ]]
+- [[ Input select ]]
+- [[ Lead space wrapper ]]
 - [[ Leaving ibm ]]
 - [[ Lightbox media viewer ]]
 - [[ Link list ]]
@@ -118,13 +120,11 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Mega menu ]]
 - [[ Pictogram item ]]
 - [[ Quote ]]
+- [[ Search typeahead ]]
 - [[ Tabs extended ]]
 - [[ Tag group ]]
 - [[ Tag link ]]
 - [[ Video ]]
-- [[ input select ]]
-- [[ lead space wrapper ]]
-- [[ search typeahead ]]
 
 
 ##### Utility  (4)
