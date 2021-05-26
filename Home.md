@@ -167,7 +167,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Cookies ]]
 - [[ FPO images ]]
 - [[ Footnotes ]]
-- [[ Horizontal rules ]]
+- [[ Horizontal rule ]]
 - [[ Landscape notification ]]
 - [[ Locale change banner ]]
 - [[ Site feedback ]]

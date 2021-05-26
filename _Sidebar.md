@@ -169,7 +169,7 @@
 - [[ Cookies ]]
 - [[ FPO images ]]
 - [[ Footnotes ]]
-- [[ Horizontal rules ]]
+- [[ Horizontal rule ]]
 - [[ Landscape notification ]]
 - [[ Locale change banner ]]
 - [[ Site feedback ]]
