@@ -24,8 +24,8 @@ The [[Lead space wrapper]] helps align our lead space components with a shared l
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Lead space ]]
  - [[ Lead space search ]]
+ - [[ Lead space ]]
 
 
 <br />
