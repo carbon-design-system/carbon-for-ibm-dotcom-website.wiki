@@ -28,8 +28,8 @@ The [[Link list]] is a simple enough component where it lists out a collection o
  - [[ Content block ]]
  - [[ Content group banner ]]
  - [[ Content item horizontal ]]
- - [[ Lead space block ]]
  - [[ Link list section ]]
+ - [[ Lead space block ]]
 
 
 <br />

@@ -4,14 +4,13 @@
 ## Website guidelines
 <!-- categories start open="false" group="Design guideline drafts, Design office hours, Publishing guidelines" -->
 <details>
-  <summary><strong>Design guideline drafts</strong> (7)</summary>
+  <summary><strong>Design guideline drafts</strong> (6)</summary>
 
 - [[ 2x Grid formula ]]
 - [[ Character count standards ]]
 - [[ Expressive Theme: research ]]
 - [[ General best practices ]]
 - [[ Glossary ]]
-- [[ Type sizes and spacing ]]
 - [[ [WIP] Content model ]]
 
 
