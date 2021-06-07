@@ -39,7 +39,7 @@
 ## Functional specs
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (34)</summary>
+  <summary><strong>Layout component</strong> (35)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -67,6 +67,7 @@
 - [[ Content item horizontal ]]
 - [[ Content item ]]
 - [[ Content section ]]
+- [[ Feature section ]]
 - [[ Layout ]]
 - [[ Lead space block ]]
 - [[ Lead space search ]]
@@ -90,6 +91,7 @@
   <summary><strong>UI component</strong> (32)</summary>
 
 - [[ Back to top ]]
+- [[ Background media ]]
 - [[ Button group ]]
 - [[ CTA ]]
 - [[ Card in card ]]
@@ -104,7 +106,6 @@
 - [[ Image with caption ]]
 - [[ Image ]]
 - [[ Input select ]]
-- [[ Lead space wrapper ]]
 - [[ Leaving ibm ]]
 - [[ Lightbox media viewer ]]
 - [[ Link list ]]

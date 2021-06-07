@@ -13,13 +13,12 @@ The [[Lead space search]] is in the same family of our other Lead space componen
 <!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->5<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
 
 - [[Lead space block]]
 - [[Search typeahead]]
 - [[Tag group]]
 - [[Carbon breadcrumb]]
-- [[Lead space wrapper]]
 
 <br />
 </details>

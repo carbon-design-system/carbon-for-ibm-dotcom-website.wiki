@@ -22,8 +22,9 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (1)</summary><br />
+  <summary><strong>Used by</strong> (2)</summary><br />
 
+ - [[ Feature section ]]
  - [[ CTA ]]
 
 
@@ -33,11 +34,14 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (1)</summary><br />
+  <summary><strong>Back links</strong> (2)</summary><br />
 
 
 **[[ Content block media ]]** (1)
 - <a href="Content-block-media#:~:text=group%20simple%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20CTA">...group simple, and ends with an optional ***Feature card*** CTA</a>
+
+**[[ Feature section ]]** (1)
+- <a href="Feature-section#:~:text=presents%20content%20and%20a%20CTA%20using%20a%20static%20Feature%20card%20allowing%20for%20this%20component%20to%20stand%20out%20with">...presents content and a CTA using a static ***Feature card*** allowing for this component to stand out with...</a>
 
 
 <br />

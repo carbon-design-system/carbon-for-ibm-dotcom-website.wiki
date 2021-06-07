@@ -1,14 +1,14 @@
-`Core` <!-- category start -->
+`Core` `Functional` <!-- category start -->
 `UI component`
 <!-- category end -->
 
-The [[Lead space wrapper]] helps align our lead space components with a shared layout and behavioral options for its background and such.
+The [[Background media]] shares the same core functionality of background media across our different components.
 
-![image](https://user-images.githubusercontent.com/3793636/119161161-9c5c1e00-ba1e-11eb-91ba-096f553579f2.png)
+![image](https://user-images.githubusercontent.com/3793636/121023337-cde81f80-c768-11eb-9225-5f278c1269f8.png)
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start -->
 
 <!-- toc end -->
 
@@ -22,11 +22,9 @@ The [[Lead space wrapper]] helps align our lead space components with a shared l
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (3)</summary><br />
+  <summary><strong>Used by</strong> (1)</summary><br />
 
  - [[ Card section offset ]]
- - [[ Lead space search ]]
- - [[ Lead space ]]
 
 
 <br />

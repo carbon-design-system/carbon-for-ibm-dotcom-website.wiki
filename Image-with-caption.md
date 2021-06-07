@@ -23,12 +23,13 @@ This component wraps the responsive [[Image]] component we’ve built and provid
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (6)</summary><br />
+  <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
+ - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
 

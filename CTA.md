@@ -27,7 +27,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (10)</summary><br />
+  <summary><strong>Used by</strong> (11)</summary><br />
 
  - [[ Card group ]]
  - [[ Card section carousel ]]
@@ -35,6 +35,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Content group ]]
  - [[ Content item ]]
  - [[ Content section ]]
+ - [[ Feature section ]]
  - [[ Card in card ]]
  - [[ Link list ]]
  - [[ Masthead L0 ]]
@@ -47,7 +48,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (8)</summary><br />
+  <summary><strong>Back links</strong> (9)</summary><br />
 
 
 **[[ CTA block ]]** (1)
@@ -73,6 +74,9 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 **[[ Content item ]]** (1)
 - <a href="Content-item#:~:text=consisting%20of%20a%20heading%2C%20media%2C%20copy%2C%20and%20CTA">...consisting of a heading, media, copy, and ***CTA***</a>
+
+**[[ Feature section ]]** (1)
+- <a href="Feature-section#:~:text=columns%20of%20the%20grid%2C%20and%20presents%20content%20and%20a%20CTA%20using%20a%20static%20Feature%20card%20allowing%20for">...columns of the grid, and presents content and a ***CTA*** using a static Feature card allowing for...</a>
 
 
 <br />
