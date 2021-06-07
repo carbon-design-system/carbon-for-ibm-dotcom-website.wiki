@@ -22,8 +22,9 @@ The [[Lead space wrapper]] helps align our lead space components with a shared l
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (2)</summary><br />
+  <summary><strong>Used by</strong> (3)</summary><br />
 
+ - [[ Card section offset ]]
  - [[ Lead space search ]]
  - [[ Lead space ]]
 

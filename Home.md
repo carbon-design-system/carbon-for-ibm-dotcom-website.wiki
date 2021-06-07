@@ -47,7 +47,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 ## Functional specs
 <!-- categories start open="true" type="titleContent" group="Layout component, Service, UI component, Utility" -->
-##### Layout component  (33)
+##### Layout component  (34)
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -57,6 +57,7 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Card group ]]
 - [[ Card section carousel ]]
 - [[ Card section images ]]
+- [[ Card section offset ]]
 - [[ Card section simple ]]
 - [[ Card section ]]
 - [[ Content block cards ]]
@@ -139,10 +140,11 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 ## Additional components
 <!-- categories start open="true" type="titleContent" group="Design only, Feature flag, Under construction, Carbon component" -->
-##### Carbon component  (15)
+##### Carbon component  (16)
 
 - [[ Carbon 2x grid ]]
 - [[ Carbon accordion ]]
+- [[ Carbon breadcrumb ]]
 - [[ Carbon button ]]
 - [[ Carbon checkbox ]]
 - [[ Carbon form label ]]

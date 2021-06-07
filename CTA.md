@@ -47,7 +47,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (7)</summary><br />
+  <summary><strong>Back links</strong> (8)</summary><br />
 
 
 **[[ CTA block ]]** (1)
@@ -58,6 +58,9 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 **[[ Card section carousel ]]** (1)
 - <a href="Card-section-carousel#:~:text=section%2C%20Carousel%20components%2C%20and%20CTA%20Cards%20into%20a%20single%20section%20decorator%20that">...section, Carousel components, and ***CTA*** Cards into a single section decorator that...</a>
+
+**[[ Card section offset ]]** (1)
+- <a href="Card-section-offset#:~:text=space%20featuring%20additional%20resources%20via%20a%20CTA%2C%20and">...space featuring additional resources via a ***CTA***, and</a>
 
 **[[ Content block media ]]** (1)
 - <a href="Content-block-media#:~:text=and%20ends%20with%20an%20optional%20Feature%20card%20CTA">...and ends with an optional Feature card ***CTA***</a>

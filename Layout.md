@@ -22,8 +22,9 @@ The Layout core component helps us to layout our different components with a mor
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (4)</summary><br />
+  <summary><strong>Used by</strong> (5)</summary><br />
 
+ - [[ Card section offset ]]
  - [[ Content block ]]
  - [[ Content group banner ]]
  - [[ Content section ]]

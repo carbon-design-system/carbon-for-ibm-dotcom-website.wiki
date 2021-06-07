@@ -39,7 +39,7 @@
 ## Functional specs
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (33)</summary>
+  <summary><strong>Layout component</strong> (34)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -49,6 +49,7 @@
 - [[ Card group ]]
 - [[ Card section carousel ]]
 - [[ Card section images ]]
+- [[ Card section offset ]]
 - [[ Card section simple ]]
 - [[ Card section ]]
 - [[ Content block cards ]]
@@ -139,10 +140,11 @@
 ## Additional components
 <!-- categories start open="false" group="Design only, Feature flag, Under construction, Carbon component" -->
 <details>
-  <summary><strong>Carbon component</strong> (15)</summary>
+  <summary><strong>Carbon component</strong> (16)</summary>
 
 - [[ Carbon 2x grid ]]
 - [[ Carbon accordion ]]
+- [[ Carbon breadcrumb ]]
 - [[ Carbon button ]]
 - [[ Carbon checkbox ]]
 - [[ Carbon form label ]]

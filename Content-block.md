@@ -26,10 +26,11 @@ The [[Content block]] is a core component used to help you build more complex pa
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (10)</summary><br />
+  <summary><strong>Used by</strong> (11)</summary><br />
 
  - [[ Content block accordion ]]
  - [[ CTA block ]]
+ - [[ Card section offset ]]
  - [[ Content block cards ]]
  - [[ Content block horizontal ]]
  - [[ Content block media ]]

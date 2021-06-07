@@ -44,7 +44,7 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (11)</summary><br />
+  <summary><strong>Back links</strong> (12)</summary><br />
 
 
 **[[ Card group ]]** (1)
@@ -60,6 +60,9 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 **[[ Card section carousel ]]** (2)
 - <a href="Card-section-carousel#:~:text=section%2C%20Carousel%20components%2C%20and%20CTA%20Cards%20into%20a%20single%20section%20decorator%20that%20is%20made%20up">...section, Carousel components, and CTA ***Card***s into a single section decorator that is made up...</a>
 - <a href="Card-section-carousel#:~:text=a%20single%20section%20decorator%20that%20is%20made%20up%20of%20Cards%20for%20the%20user%20to%20page">...a single section decorator that is made up of ***Card***s for the user to page</a>
+
+**[[ Card section offset ]]** (1)
+- <a href="Card-section-offset#:~:text=additional%20resources%20via%20a%20CTA%2C%20and%20Card">...additional resources via a CTA, and ***Card***</a>
 
 **[[ Card section ]]** (2)
 - <a href="Card-section#:~:text=section%20level%20component%20that%20displays%20a%20list%20of%20Cards%20with%20or%20without%20images.%20The%20left%20side%20container">...section level component that displays a list of ***Card***s with or without images. The left side container...</a>
