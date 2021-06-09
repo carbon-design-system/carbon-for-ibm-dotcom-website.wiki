@@ -25,9 +25,9 @@ By default, this utility will use Carbon Classes and strips out extraneous HTML 
 
  - [[ Footnotes ]]
  - [[ Content block ]]
- - [[ Content group ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
+ - [[ Content group ]]
  - [[ Card ]]
 
 
