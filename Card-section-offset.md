@@ -1,4 +1,4 @@
-<!-- category start -->
+`Decorator` <!-- category start -->
 `Layout component`
 <!-- category end -->
 
