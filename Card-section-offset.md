@@ -1,4 +1,4 @@
-`Decorator` <!-- category start -->
+<!-- category start -->
 `Layout component`
 <!-- category end -->
 
@@ -13,12 +13,11 @@ This component provides a visual break in content similar to a [[Lead space]] fe
 <!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->4<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->3<!-- dependencyCount end -->)</summary><br />
 
 - [[Card group]]
 - [[Background media]]
 - [[Content block]]
-
 
 <br />
 </details>
