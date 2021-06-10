@@ -25,7 +25,7 @@
 </details><details>
   <summary><strong>Publishing guidelines</strong> (5)</summary>
 
-- [[ Website content publishing process ]]
+- [[ 2020 website content publishing process ]]
 - [[ Carbon for IBM.com Production guidelines ]]
 - [[ Markdown cheatsheet ]]
 - [[ Publishing tips and tricks ]]
