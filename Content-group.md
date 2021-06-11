@@ -27,8 +27,8 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 
  - [[ Content block segmented ]]
  - [[ Content group banner ]]
- - [[ Content group cards ]]
  - [[ Content group pictograms ]]
+ - [[ Content group cards ]]
  - [[ Content group simple ]]
 
 
