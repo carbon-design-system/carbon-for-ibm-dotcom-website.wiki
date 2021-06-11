@@ -27,8 +27,9 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (11)</summary><br />
+  <summary><strong>Used by</strong> (12)</summary><br />
 
+ - [[ Data model ]]
  - [[ Card group ]]
  - [[ Card section carousel ]]
  - [[ Content block ]]
@@ -48,7 +49,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (9)</summary><br />
+  <summary><strong>Back links</strong> (12)</summary><br />
 
 
 **[[ CTA block ]]** (1)
@@ -69,11 +70,18 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 **[[ Content block simple ]]** (1)
 - <a href="Content-block-simple#:~:text=with%20caption%20or%20Video)%20and%20ends%20with%20a%20CTA">...with caption or Video) and ends with a ***CTA***</a>
 
+**[[ Content block ]]** (2)
+- <a href="Content-block#:~:text=optional%20CTA%20that%20allows%20a%20user%20to%20navigate%20to%20related">optional ***CTA*** that allows a user to navigate to related...</a>
+- <a href="Content-block#:~:text=See%20CTA%20for%20more">...See ***CTA*** for more</a>
+
 **[[ Content item horizontal ]]** (1)
 - <a href="Content-item-horizontal#:~:text=component%20for%20displaying%20basic%20text%20elements%20and%20CTA">...component for displaying basic text elements and ***CTA***</a>
 
 **[[ Content item ]]** (1)
 - <a href="Content-item#:~:text=consisting%20of%20a%20heading%2C%20media%2C%20copy%2C%20and%20CTA">...consisting of a heading, media, copy, and ***CTA***</a>
+
+**[[ Data model ]]** (1)
+- <a href="Data model#:~:text=%60cta%60%20%7C%20CTA">`cta`           | ***CTA***</a>
 
 **[[ Feature section ]]** (1)
 - <a href="Feature-section#:~:text=columns%20of%20the%20grid%2C%20and%20presents%20content%20and%20a%20CTA%20using%20a%20static%20Feature%20card%20allowing%20for">...columns of the grid, and presents content and a ***CTA*** using a static Feature card allowing for...</a>

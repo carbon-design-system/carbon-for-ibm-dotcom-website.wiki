@@ -23,8 +23,9 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (4)</summary><br />
+  <summary><strong>Used by</strong> (5)</summary><br />
 
+ - [[ Data model ]]
  - [[ Logo grid ]]
  - [[ Background media ]]
  - [[ Card ]]
@@ -37,7 +38,7 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (3)</summary><br />
+  <summary><strong>Back links</strong> (4)</summary><br />
 
 
 **[[ Card in card ]]** (1)
@@ -45,6 +46,9 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 **[[ Card ]]** (1)
 - <a href="Card#:~:text=tile%2C%20or%20Card%20link%20with%20or%20without%20an%20Image%20and%20just%20an%20icon%20for%20its%20call%20to">...tile, or Card link with or without an ***Image*** and just an icon for its call to</a>
+
+**[[ Data model ]]** (1)
+- <a href="Data model#:~:text=%60image%60%20%7C%20Image">`image`         | ***Image***</a>
 
 **[[ Image with caption ]]** (1)
 - <a href="Image-with-caption#:~:text=component%20wraps%20the%20responsive%20Image%20component%20we%E2%80%99ve%20built%20and%20provides%20it%20with%20a">component wraps the responsive ***Image*** component we’ve built and provides it with a...</a>

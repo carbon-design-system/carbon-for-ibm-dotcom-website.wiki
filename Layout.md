@@ -24,8 +24,8 @@ The Layout core component helps us to layout our different components with a mor
 <details open="true">
   <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[ Content group banner ]]
  - [[ Content block ]]
+ - [[ Content group banner ]]
  - [[ Content section ]]
  - [[ Table of contents ]]
 
@@ -35,7 +35,19 @@ The Layout core component helps us to layout our different components with a mor
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
+<details open="true">
+  <summary><strong>Back links</strong> (4)</summary><br />
 
+
+**[[ Content block ]]** (4)
+- <a href="Content-block#:~:text=%7C%20If%20aside%20is%20true%20and%20contains%20children%20then%20Layout%20%3Csup%3E5.3%5D(%2353-layout)%5D%3C%2Fsup%3E%20is%20used%20to%20wrap">...| If aside is true and contains children then ***Layout*** <sup>5.3](#53-layout)]</sup> is used to wrap...</a>
+- <a href="Content-block#:~:text=aside%20is%20not%20provided%20or%20missing%20children%20than%20Layout%20%3Csup%3E5.3%5D(%2353-layout)%5D%3C%2Fsup%3E%20is%20NOT%20included.">...aside is not provided or missing children than ***Layout*** <sup>5.3](#53-layout)]</sup> is NOT included....</a>
+- <a href="Content-block#:~:text=rendered%20the%20Layout%20component%20helps%20lay%20the%20main%20content%20and%20the">rendered the ***Layout*** component helps lay the main content and the...</a>
+- <a href="Content-block#:~:text=See%20Layout%20for%20more">...See ***Layout*** for more</a>
+
+
+<br />
+</details>
 <!-- backlinks end -->
 
 <a name="resources"></a>

@@ -44,7 +44,7 @@ The [[Content section]] is a core component that can be used as a section level 
 - <a href="Card-section-carousel#:~:text=Card%20section%20carousel%20combines%20the%20Content%20section%2C%20Carousel%20components%2C%20and%20CTA%20Cards">Card section carousel combines the ***Content section***, Carousel components, and CTA Cards...</a>
 
 **[[ Content block ]]** (1)
-- <a href="Content-block#:~:text=more%20complex%20patterns%20by%20being%20placed%20within%20Content%20section">...more complex patterns by being placed within ***Content section***</a>
+- <a href="Content-block#:~:text=patterns%20by%20placing%20them%20within%20the%20grid%20or%20a%20Content%20section.%20Many%20of%20the%20options%20available%20at%20this%20level%20are">...patterns by placing them within the grid or a ***Content section***. Many of the options available at this level are...</a>
 
 
 <br />
