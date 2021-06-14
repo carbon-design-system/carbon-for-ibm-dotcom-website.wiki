@@ -20,8 +20,8 @@ The Layout core component helps us to layout our different components with a mor
 <br />
 </details>
 
-<!-- usedby start open="true" -->
-<details open="true">
+<!-- usedby start -->
+<details>
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ Content block ]]
@@ -34,9 +34,9 @@ The Layout core component helps us to layout our different components with a mor
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" -->
-<details open="true">
-  <summary><strong>Back links</strong> (4)</summary><br />
+<!-- backlinks start -->
+<details>
+  <summary><strong>Back links</strong> (7)</summary><br />
 
 
 **[[ Content block ]]** (4)
@@ -44,6 +44,11 @@ The Layout core component helps us to layout our different components with a mor
 - <a href="Content-block#:~:text=aside%20is%20not%20provided%20or%20missing%20children%20than%20Layout%20%3Csup%3E5.3%5D(%2353-layout)%5D%3C%2Fsup%3E%20is%20NOT%20included.">...aside is not provided or missing children than ***Layout*** <sup>5.3](#53-layout)]</sup> is NOT included....</a>
 - <a href="Content-block#:~:text=rendered%20the%20Layout%20component%20helps%20lay%20the%20main%20content%20and%20the">rendered the ***Layout*** component helps lay the main content and the...</a>
 - <a href="Content-block#:~:text=See%20Layout%20for%20more">...See ***Layout*** for more</a>
+
+**[[ Content section ]]** (3)
+- <a href="Content-section#:~:text=*When%20nesting%20children%20use%20with%20the%20Layout%20component's%20%608-4%60%20and%20nested%20option%20set%20to">*When nesting children use with the ***Layout*** component's `8-4` and nested option set to...</a>
+- <a href="Content-section#:~:text=Content%20Section%20uses%20the%20Layout%20core%20component%20to%20position%20itself%20and%20body">Content Section uses the ***Layout*** core component to position itself and body...</a>
+- <a href="Content-section#:~:text=content%20in%20the%20expected%20column%20layout.%20Refer%20to%20Layout%20functional%20specs%20for">...content in the expected column layout. Refer to ***Layout*** functional specs for</a>
 
 
 <br />

@@ -6,11 +6,12 @@
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (3)</summary><br />
+  <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ Footer ]]
  - [[ Leaving ibm ]]
  - [[ Link with icon ]]
+ - [[ Markdown utility ]]
 
 
 <br />
@@ -19,11 +20,14 @@
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (1)</summary><br />
+  <summary><strong>Back links</strong> (2)</summary><br />
 
 
 **[[ Link with icon ]]** (1)
 - <a href="Link-with-icon#:~:text=Link%20with%20icon%20is%20a%20Carbon%20link%20that%20includes%20an%20icon%2C%20available%20from%20Carbon">Link with icon is a ***Carbon link*** that includes an icon, available from Carbon...</a>
+
+**[[ Markdown utility ]]** (1)
+- <a href="Markdown-utility#:~:text=%7C%20Renders%20content%20as%20an%20inline%20Carbon%20link">...| Renders content as an inline ***Carbon link***</a>
 
 
 <br />

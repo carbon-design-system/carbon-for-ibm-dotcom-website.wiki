@@ -41,7 +41,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (2)</summary><br />
+  <summary><strong>Back links</strong> (5)</summary><br />
 
 
 **[[ Content block simple ]]** (1)
@@ -49,6 +49,13 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 **[[ Content group simple ]]** (1)
 - <a href="Content-group-simple#:~:text=optional%20media%20item%20(Image%20with%20caption%20or%20Video)%20and%20Content%20items%20within%20the%20children">...optional media item (Image with caption or ***Video***) and Content items within the children...</a>
+
+**[[ Content item ]]** (2)
+- <a href="Content-item#:~:text=option%20to%20use%20either%20Image%20with%20caption%20or%20Video">...option to use either Image with caption or ***Video***</a>
+- <a href="Content-item#:~:text=See%20Video%20for%20more">...See ***Video*** for more</a>
+
+**[[ Content section ]]** (1)
+- <a href="Content-section#:~:text=See%20Video%20for%20more">...See ***Video*** for more</a>
 
 
 <br />

@@ -49,7 +49,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (12)</summary><br />
+  <summary><strong>Back links</strong> (18)</summary><br />
 
 
 **[[ CTA block ]]** (1)
@@ -74,11 +74,21 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 - <a href="Content-block#:~:text=optional%20CTA%20that%20allows%20a%20user%20to%20navigate%20to%20related">optional ***CTA*** that allows a user to navigate to related...</a>
 - <a href="Content-block#:~:text=See%20CTA%20for%20more">...See ***CTA*** for more</a>
 
+**[[ Content group ]]** (2)
+- <a href="Content-group#:~:text=optional%20CTA%20that%20allows%20a%20user%20to%20navigate%20to%20related">optional ***CTA*** that allows a user to navigate to related...</a>
+- <a href="Content-group#:~:text=See%20CTA%20for%20more">...See ***CTA*** for more</a>
+
 **[[ Content item horizontal ]]** (1)
 - <a href="Content-item-horizontal#:~:text=component%20for%20displaying%20basic%20text%20elements%20and%20CTA">...component for displaying basic text elements and ***CTA***</a>
 
-**[[ Content item ]]** (1)
-- <a href="Content-item#:~:text=consisting%20of%20a%20heading%2C%20media%2C%20copy%2C%20and%20CTA">...consisting of a heading, media, copy, and ***CTA***</a>
+**[[ Content item ]]** (3)
+- <a href="Content-item#:~:text=consisting%20of%20a%20heading%2C%20media%2C%20copy%2C%20and%20CTA.%20Because%20of%20its%20type%20size%20and%20spacing%20it%20is">...consisting of a heading, media, copy, and ***CTA***. Because of its type size and spacing it is...</a>
+- <a href="Content-item#:~:text=optional%20CTA%20that%20allows%20a%20user%20to%20navigate%20to%20related">optional ***CTA*** that allows a user to navigate to related...</a>
+- <a href="Content-item#:~:text=See%20CTA%20for%20more">...See ***CTA*** for more</a>
+
+**[[ Content section ]]** (2)
+- <a href="Content-section#:~:text=optional%20section%20level%20CTA%20that%20allows%20a%20user%20to%20navigate%20to%20related">optional section level ***CTA*** that allows a user to navigate to related...</a>
+- <a href="Content-section#:~:text=See%20CTA%20for%20more">...See ***CTA*** for more</a>
 
 **[[ Data model ]]** (1)
 - <a href="Data model#:~:text=%60cta%60%20%7C%20CTA">`cta`           | ***CTA***</a>
