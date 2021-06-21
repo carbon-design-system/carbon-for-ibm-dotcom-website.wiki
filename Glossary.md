@@ -17,7 +17,7 @@
 - [Carbon components (also core components)](#user-content-carbon-components-also-core-components)
 - [IBM.com components](#user-content-ibmcom-components)
 - [Layout components (formerly layout patterns)](#user-content-layout-components-formerly-layout-patterns)
-- [Functional compoments](#user-content-functional-compoments)
+- [Functional components](#user-content-functional-components)
 - [Patterns](#user-content-patterns)
 - [Layout patterns](#user-content-layout-patterns)
 - [Services](#user-content-services)
