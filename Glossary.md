@@ -71,7 +71,7 @@ Components that are built and maintained by the Digital Design System team. Thes
 ## Layout components (formerly layout patterns)
 Layout components are more complex building blocks of pages. These incorporate the concept of layout and address well defined user intents or goals.
 
-## Functional compoments
+## Functional components
 Functional components are non-UI components that usually perform actions behind the scenes.
 
 ## Patterns
