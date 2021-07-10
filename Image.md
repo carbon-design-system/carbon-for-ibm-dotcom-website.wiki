@@ -23,10 +23,11 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (5)</summary><br />
+  <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Data model ]]
  - [[ Logo grid ]]
+ - [[ Video ]]
  - [[ Background media ]]
  - [[ Card ]]
  - [[ Image with caption ]]
@@ -38,7 +39,7 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (4)</summary><br />
+  <summary><strong>Back links</strong> (7)</summary><br />
 
 
 **[[ Card in card ]]** (1)
@@ -52,6 +53,11 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 **[[ Image with caption ]]** (1)
 - <a href="Image-with-caption#:~:text=component%20wraps%20the%20responsive%20Image%20component%20we%E2%80%99ve%20built%20and%20provides%20it%20with%20a">component wraps the responsive ***Image*** component we’ve built and provides it with a...</a>
+
+**[[ Video ]]** (3)
+- <a href="Video#:~:text=%602.1%60%20%7C%20%60undefined%20(default)%60%20%7C%20Poster%20Image%20%3Csup%3E2%5D(%232-poster-image)%5D%3C%2Fsup%3E%20prefilled%20by">`2.1` | `undefined (default)` | Poster ***Image*** <sup>2](#2-poster-image)]</sup> prefilled by...</a>
+- <a href="Video#:~:text=%7C%20%60Inline%20(default)%60%20replaces%20Poster%20Image%20%3Csup%3E2%5D(%232-poster-image)%5D%3C%2Fsup%3E.%3Cbr%20%2F%3E">...| `Inline (default)` replaces Poster ***Image*** <sup>2](#2-poster-image)]</sup>.<br />...</a>
+- <a href="Video#:~:text=See%20Image%20for%20more">...See ***Image*** for more</a>
 
 
 <br />

@@ -24,10 +24,10 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 <details open="true">
   <summary><strong>Used by</strong> (4)</summary><br />
 
+ - [[ Video ]]
  - [[ CTA ]]
  - [[ Card ]]
  - [[ Image with caption ]]
- - [[ Video ]]
 
 
 <br />
@@ -36,14 +36,18 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (2)</summary><br />
+  <summary><strong>Back links</strong> (6)</summary><br />
 
 
 **[[ Card ]]** (1)
 - <a href="Card#:~:text=Re-evaluate%20Lightbox%20media%20viewer">...Re-evaluate ***Lightbox media viewer***</a>
 
-**[[ Video ]]** (1)
-- <a href="Video#:~:text=meta%20data%20where%20the%20user%20clicks%20and%20will%20open%20a%20Lightbox%20media%20viewer%20with%20the%20embedded%20Kaltura%20player">...meta data where the user clicks and will open a ***Lightbox media viewer*** with the embedded Kaltura player...</a>
+**[[ Video ]]** (5)
+- <a href="Video#:~:text=to%20play%20video%20either%20on%20page%20or%20in%20Lightbox%20media%20viewer.%20Video%20allows%20custom%20override%20of%20all%20content">...to play video either on page or in ***Lightbox media viewer***. Video allows custom override of all content...</a>
+- <a href="Video#:~:text=%2F%3E%20%60Lightbox%60%20opens%20Lightbox%20media%20viewer%20%3Csup%3E3%5D(%233-lightbox-media-viewer)%5D%3C%2Fsup%3E.">.../> `Lightbox` opens ***Lightbox media viewer*** <sup>3](#3-lightbox-media-viewer)]</sup>.</a>
+- <a href="Video#:~:text=%603.A.1%60%20%7C%20%60undefined%20(default)%60%20%7C%20Lightbox%20media%20viewer's%20heading%20is%20prefilled%20by%20Video%20service's">`3.A.1` | `undefined (default)` | ***Lightbox media viewer***'s heading is prefilled by Video service's...</a>
+- <a href="Video#:~:text=%603.B.1%60%20%7C%20%60undefined%20(default)%60%20%7C%20Lightbox%20media%20viewer's%20copy%20is%20prefilled%20by%20Video%20service's">`3.B.1` | `undefined (default)` | ***Lightbox media viewer***'s copy is prefilled by Video service's...</a>
+- <a href="Video#:~:text=See%20Lightbox%20media%20viewer%20for%20more">...See ***Lightbox media viewer*** for more</a>
 
 
 <br />
