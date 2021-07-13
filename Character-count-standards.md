@@ -18,20 +18,16 @@ All patterns should use the following character count sizes when setting text co
 
 | Name | Size (English) | Size (translated) |
 |:--|:--|:--|
-| Nano  | 8  | 10 |
 | Micro | 20 | 32 |
-| Mini  | 25 | 35 |
-| XXXS  | 30 | 45 |
-| XXS   | 40 | 55 |
-| XS    | 65 | 85 |
-| S     | 75 | 100|
-| M     | 120| 150|
-| L     | 150| 200|
-| LL    | 200| 260|
-| XL    | 250| 325|
-| XXL   | 350| 450|
-| XXXL  | 800|1050|
-| XXXXL | 1600|2100|
+| Mini | 25 | 35|
+| XXS|40| 55|
+|XS| 65|85|
+|S| 75|100|
+|M|120|150|
+|L|150|200|
+|LL|200|260|
+|XL|250|325|
+|XXL|350|450|
 
 ### Translation conversion table
 
