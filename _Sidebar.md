@@ -80,10 +80,11 @@
 
 
 </details><details>
-  <summary><strong>Service</strong> (2)</summary>
+  <summary><strong>Service</strong> (3)</summary>
 
 - [[ Locale ]]
 - [[ Translation ]]
+- [[ Video service ]]
 
 
 

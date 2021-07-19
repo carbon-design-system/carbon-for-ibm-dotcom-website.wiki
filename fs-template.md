@@ -14,6 +14,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 - [1. Level 1](#user-content-1-level-1)
   - [1.1 Level 2](#user-content-11-level-2)
+    - [Events](#user-content-events)
     - [Logic](#user-content-logic)
     - [States](#user-content-states)
     - [Data](#user-content-data)
@@ -68,6 +69,14 @@ Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipisc
 Brief description might go here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc pulvinar non felis non rutrum.
 
 {{Scoped image | resize}}
+
+###### Events
+
+|        | event  | description  |
+|:-------|:-----------|:-------------|
+| `1.1`  |            |              |
+|        |            |              |
+|        |            |              |
 
 ###### Logic
 

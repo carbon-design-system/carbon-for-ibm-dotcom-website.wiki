@@ -86,10 +86,11 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Tabs extended media ]]
 
 
-##### Service  (2)
+##### Service  (3)
 
 - [[ Locale ]]
 - [[ Translation ]]
+- [[ Video service ]]
 
 
 ##### UI component  (32)

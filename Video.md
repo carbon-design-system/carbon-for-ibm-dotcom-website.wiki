@@ -43,7 +43,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (6)</summary><br />
+  <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ CTA block ]]
  - [[ Content block segmented ]]
@@ -51,6 +51,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
  - [[ Content group simple ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
+ - [[ Lightbox media viewer ]]
 
 
 <br />
@@ -59,7 +60,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (5)</summary><br />
+  <summary><strong>Back links</strong> (9)</summary><br />
 
 
 **[[ Content block simple ]]** (1)
@@ -74,6 +75,12 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 **[[ Content section ]]** (1)
 - <a href="Content-section#:~:text=See%20Video%20for%20more">...See ***Video*** for more</a>
+
+**[[ Lightbox media viewer ]]** (4)
+- <a href="Lightbox-media-viewer#:~:text=an%20Image%20or%20Video%20depending%20on%20what%20the%20adopters">an Image or ***Video*** depending on what the adopters</a>
+- <a href="Lightbox-media-viewer#:~:text=%602.1.2%60%20%7C%20Video%20%60ID%60%20%7C%20If%20a">`2.1.2` | ***Video*** `ID` | If a</a>
+- <a href="Lightbox-media-viewer#:~:text=%60ID%60%20%7C%20If%20a%20Video%20%60ID%60%20is%20provided%20use%20the%20Video%20service%20to">`ID` | If a ***Video*** `ID` is provided use the Video service to...</a>
+- <a href="Lightbox-media-viewer#:~:text=is%20provided%20use%20the%20Video%20service%20to%20get%20Video%20data%20and%20render">...is provided use the Video service to get ***Video*** data and render</a>
 
 
 <br />
@@ -143,22 +150,24 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 #### 3.A Heading
 
+`optional` `string`
+
 ##### Logic
 
 | | Condition | Description |
 |:-- |:--------- |:----------- |
-| `3.A.1` | `undefined (default)` | [[Lightbox media viewer]]'s heading is prefilled by [[Video service]]'s provided name. |
-| `3.A.2` | `String` provided | Adding a custom caption overrides the API call. |
+| `3.A.2` | if `string` provided | Pass the `string` to [[Lightbox media viewer]] to override `heading` |
 
 
 #### 3.B Copy
 
+`optional` `string`
+
 ##### Logic
 
-|   | Condition | Description |
-|-- | --------- | ----------- |
-| `3.B.1` | `undefined (default)` | [[Lightbox media viewer]]'s copy is prefilled by [[Video service]]'s provided description. |
-| `3.B.2` | `String` provided | Adding custom copy overrides the API call. |
+| | Condition | Description |
+|:-- |:--------- |:----------- |
+| `3.A.2` | if `string` provided | Pass the `string` to [[Lightbox media viewer]] to override `copy` |
 
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See [[Lightbox media viewer]] for more information.

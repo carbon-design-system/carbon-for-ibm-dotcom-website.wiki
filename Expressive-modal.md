@@ -34,7 +34,17 @@ The [[Expressive modal]] is more or less a theming of [[Carbon modal]] to increa
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
+<details open="true">
+  <summary><strong>Back links</strong> (2)</summary><br />
 
+
+**[[ Lightbox media viewer ]]** (2)
+- <a href="Lightbox-media-viewer#:~:text=Expressive%20modal%20wraps%20the%20Viewer%20%3Csup%3E2%5D(%232-viewer)%5D%3C%2Fsup%3E%20or">***Expressive modal*** wraps the Viewer <sup>2](#2-viewer)]</sup> or...</a>
+- <a href="Lightbox-media-viewer#:~:text=See%20Expressive%20modal%20for%20more">...See ***Expressive modal*** for more</a>
+
+
+<br />
+</details>
 <!-- backlinks end -->
 
 <a name="resources"></a>
