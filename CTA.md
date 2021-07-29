@@ -166,7 +166,7 @@ The [[CTA]] is made up of various types that add a consistent functionality/beha
 
 The local link is mainly used to navigate a user to another destination within IBM.com.
 
-####### Logic
+###### Logic
 
 |   | condition | description | |
 |:--|:------|:------|:--|
