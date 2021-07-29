@@ -33,8 +33,8 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 <details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ CTA ]]
  - [[ Card link ]]
+ - [[ CTA ]]
  - [[ Feature card ]]
 
 
@@ -44,8 +44,15 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (12)</summary><br />
+  <summary><strong>Back links</strong> (17)</summary><br />
 
+
+**[[ CTA ]]** (5)
+- <a href="CTA#:~:text=card%20CTA%20style%20is%20our%20generic%20Card%20that%20take%20various%20forms%20and%20content%20models%20for">card CTA style is our generic ***Card*** that take various forms and content models for...</a>
+- <a href="CTA#:~:text=various%20forms%20and%20content%20models%20for%20flexible%20Card">...various forms and content models for flexible ***Card***</a>
+- <a href="CTA#:~:text=%7C%20Set%20the%20data%20model%20and%20component%20to%20use%3A%20Card">...| Set the data model and component to use: ***Card***</a>
+- <a href="CTA#:~:text=See%20Card">...See ***Card***</a>
+- <a href="CTA#:~:text=feature%20CTA%20style%20is%20a%20larger%20version%20of%20Card%20with%20an%20image%20to%20really%20emphasize%20a%20specific">feature CTA style is a larger version of ***Card*** with an image to really emphasize a specific...</a>
 
 **[[ Card group ]]** (1)
 - <a href="Card-group#:~:text=that%20allows%20adopters%20to%20display%20multiple%20Card%20components%20together%20in%20a%20grid">...that allows adopters to display multiple ***Card*** components together in a grid</a>

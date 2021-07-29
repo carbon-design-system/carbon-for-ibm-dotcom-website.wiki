@@ -4,7 +4,7 @@
 
 The [[Lightbox media viewer]] opens up a piece/series of content over the current page for a closer/detailed look. The background is dimmed to give focus to the content being interacted with. It's great for slideshows and galleries, or anywhere you might not have a lot of room to see the piece of media content in detail.
 
-![image](https://user-images.githubusercontent.com/3793636/119056034-a08d2a80-b98f-11eb-8140-c6a057d69152.png)
+![annotated-lightbox-media-viewer](https://user-images.githubusercontent.com/3793636/127394547-ab241756-45c8-496d-846e-c69fcc1725ea.png)
 
 <hr width="40%" />
 
@@ -21,10 +21,11 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 - [Logic](#user-content-logic)
 - [2.3 Copy](#user-content-23-copy)
 - [Logic](#user-content-logic)
-- [2.4 Content](#user-content-24-content)
+- [2.4 Heading and copy](#user-content-24-heading-and-copy)
 - [Logic](#user-content-logic)
 - [3. Carousel](#user-content-3-carousel)
 - [Logic](#user-content-logic)
+- [Example](#user-content-example)
 
 
 <br />
@@ -59,8 +60,15 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (6)</summary><br />
+  <summary><strong>Back links</strong> (11)</summary><br />
 
+
+**[[ CTA ]]** (5)
+- <a href="CTA#:~:text=Video%20service%20to%20populate%20the%20CTA%20and%20Lightbox%20media%20viewer's%20content%20if%20not%20provided%2C%20and%20launches%20within">...Video service to populate the CTA and ***Lightbox media viewer***'s content if not provided, and launches within...</a>
+- <a href="CTA#:~:text=content%20if%20not%20provided%2C%20and%20launches%20within%20the%20Lightbox%20media%20viewer%20to%20play%20the">...content if not provided, and launches within the ***Lightbox media viewer*** to play the</a>
+- <a href="CTA#:~:text=link%20type%20is%20clicked%2C%20it%20should%20launch%20the%20Lightbox%20media%20viewer%20and%20begin%20playing%20the%20video.">...link type is clicked, it should launch the ***Lightbox media viewer*** and begin playing the video.</a>
+- <a href="CTA#:~:text=The%20Lightbox%20media%20viewer's%20data%20model%20and%20component%20should%20be%20used%20in">...The ***Lightbox media viewer***'s data model and component should be used in...</a>
+- <a href="CTA#:~:text=in%20addition%20to%20the%20style%20chosen%20from%20below.%20See%20Lightbox%20media%20viewer">...in addition to the style chosen from below. See ***Lightbox media viewer***</a>
 
 **[[ Card ]]** (1)
 - <a href="Card#:~:text=Re-evaluate%20Lightbox%20media%20viewer">...Re-evaluate ***Lightbox media viewer***</a>
@@ -88,7 +96,7 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 
 <hr width="40%" />
 
-
+<br />
 
 ###### Events
 
@@ -98,7 +106,7 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 | onClose | Reset state of Media Viewer. (e.g. stop playing videos) |
 
 
-
+<br /><br /><br />
 
 
 ### 1. Expressive Modal 
@@ -114,12 +122,17 @@ The [[Expressive modal]] wraps the Viewer <sup>[[2](#2-viewer)]</sup> or [[Caro
 
 
 
-
 ### 2. Viewer
 
 The viewer contains all the details for a given media object being viewed. It presents a large piece of media to be viewed with supporting `heading` and `copy` to provide the user with more information about what they are looking at.
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See design specs <sup>[[r1](#resources)]</sup> for more information
+
+<br />
+
+<img src="https://user-images.githubusercontent.com/3793636/127394541-5e5aebd5-200e-40c5-ba74-dcd2a6cde8f9.png" />
+
+<br /><br />
 
 #### 2.1 Media
 
@@ -160,7 +173,7 @@ Renders an [[Image]] or [[Video]] depending on what the adopters passes.
 
 
 
-#### 2.4 Content
+#### 2.4 Heading and copy
 
 `optional` `string`
 
@@ -193,5 +206,9 @@ The [[Carousel]] component can be included to help view, and navigate between on
 |:--- |:--------- |:----------- |
 | `3.1` | `2` or more `media` <sup>[[2.1](#21-media)]</sup> | Carousel renders wrapping multiple `viewer` <sup>[[2](#2-viewer)]</sup> to navigate through. |
 | `3.2` | `1` or less `media` <sup>[[2.1](#21-media)]</sup> | Carousel does not render. |
+
+###### Example
+
+![lightbox-media-viewer](https://user-images.githubusercontent.com/3793636/127399627-d851f48a-6555-4e01-8bb4-c5b05a0cb7e3.gif)
 
 <br />[Back to top](#wiki-wrapper)<br /><br /><br />

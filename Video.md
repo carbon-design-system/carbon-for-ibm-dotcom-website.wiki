@@ -60,8 +60,11 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (9)</summary><br />
+  <summary><strong>Back links</strong> (10)</summary><br />
 
+
+**[[ CTA ]]** (1)
+- <a href="CTA#:~:text=within%20the%20Lightbox%20media%20viewer%20to%20play%20the%20Video">...within the Lightbox media viewer to play the ***Video***</a>
 
 **[[ Content block simple ]]** (1)
 - <a href="Content-block-simple#:~:text=optional%20media%20(Image%20with%20caption%20or%20Video)%20and%20ends%20with%20a">...optional media (Image with caption or ***Video***) and ends with a</a>

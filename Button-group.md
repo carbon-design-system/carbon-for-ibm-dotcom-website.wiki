@@ -33,7 +33,17 @@ The [[Button group]] is a component that is utilized within IBM.com for grouping
 <!-- usedby end -->
 
 <!-- backlinks start open="true" -->
+<details open="true">
+  <summary><strong>Back links</strong> (2)</summary><br />
 
+
+**[[ CTA ]]** (2)
+- <a href="CTA#:~:text=%7C%20Set%20the%20data%20model%20and%20component%20to%20use%3A%20Button%20group">...| Set the data model and component to use: ***Button group***</a>
+- <a href="CTA#:~:text=See%20Button%20group">...See ***Button group***</a>
+
+
+<br />
+</details>
 <!-- backlinks end -->
 
 <a name="resources"></a>
