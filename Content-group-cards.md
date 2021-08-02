@@ -8,7 +8,7 @@ The [[Content group cards]] is a group level component that can be used multiple
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

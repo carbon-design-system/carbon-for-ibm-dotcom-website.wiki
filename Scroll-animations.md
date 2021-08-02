@@ -6,7 +6,7 @@ The scroll animations utility can be attached to any HTML element on the page. I
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

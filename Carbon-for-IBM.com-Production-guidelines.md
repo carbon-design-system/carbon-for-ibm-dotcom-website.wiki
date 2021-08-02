@@ -130,9 +130,7 @@ For images to render properly, export them from Sketch or Illustrator by:
 * Background should be transparent
 
 ## Creating GIFs
-Some of the free tools for making gifs: 
-- [GIF Brewery](http://gifbrewery.com/) for creating animated GIFs by recording from your desktop or open browser window
-- [GIPHY Capture](https://giphy.com/apps/giphycapture) also allows annotation and show/hide clicks
+We recommend using the image sizes above and a tool called [GIF Brewery](http://gifbrewery.com/) for creating animated GIFs by recording from your desktop or open browser window. 
 
 ## Naming conventions
 Images are named using the format: `page name - section name - usage.file format`

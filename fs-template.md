@@ -8,7 +8,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 <hr width="40%" />
 
-<!-- toc start -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
@@ -37,9 +37,9 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 <br />
 </details>
 
-<!-- usedby start open="true" --><!-- usedby end -->
+<!-- usedby start --><!-- usedby end -->
 
-<!-- backlinks start open="true" -->
+<!-- backlinks start -->
 
 <!-- backlinks end -->
 

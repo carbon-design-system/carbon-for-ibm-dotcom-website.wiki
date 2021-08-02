@@ -8,7 +8,7 @@ The [[Carousel]] component is a reusable component that can be used in various d
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

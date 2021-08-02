@@ -8,7 +8,7 @@ The [[Background media]] shares the same core functionality of background media 
 
 <hr width="40%" />
 
-<!-- toc start -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

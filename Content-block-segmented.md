@@ -8,7 +8,7 @@ The [[Content block segmented]] component allows for a lot of content to be pres
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

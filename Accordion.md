@@ -8,7 +8,7 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 
@@ -22,11 +22,10 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (3)</summary><br />
+  <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ Content block accordion ]]
  - [[ Footer ]]
- - [[ Tabs extended ]]
 
 
 <br />

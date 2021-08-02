@@ -8,7 +8,7 @@ The [[Expressive modal]] is more or less a theming of [[Carbon modal]] to increa
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

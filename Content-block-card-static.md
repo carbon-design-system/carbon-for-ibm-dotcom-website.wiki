@@ -8,7 +8,7 @@ The [[Content block card static]] is an experimental component extending [[Conte
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

@@ -8,7 +8,7 @@
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 
@@ -24,7 +24,16 @@
 <!-- usedby start open="true" --><!-- usedby end -->
 
 <!-- backlinks start open="true" -->
+<details open="true">
+  <summary><strong>Back links</strong> (1)</summary><br />
 
+
+**[[ Tabs extended ]]** (1)
+- <a href="Tabs-extended#:~:text=it%20from%20content%20to%20another%20component%20as%20seen%20in%20Tabs%20extended%20media.%20The%20children%20are%20shared%20across%20the%20Carbon">...it from content to another component as seen in ***Tabs extended media***. The children are shared across the Carbon...</a>
+
+
+<br />
+</details>
 <!-- backlinks end -->
 
 <a name="resources"></a>

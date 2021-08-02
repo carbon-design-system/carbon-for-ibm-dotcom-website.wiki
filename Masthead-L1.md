@@ -10,7 +10,7 @@ The [[Masthead L1]] component is an optional navigational pattern for IBM.com th
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

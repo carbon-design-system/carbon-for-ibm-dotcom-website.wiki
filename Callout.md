@@ -8,7 +8,7 @@ The [[Callout]] component is a core component meant to offset and call attention
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

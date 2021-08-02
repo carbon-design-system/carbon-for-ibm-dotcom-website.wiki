@@ -2,14 +2,24 @@
 `UI component`
 <!-- category end -->
 
-[[Card link]] is a decorates [[Card]] by prescribing a specific data content and visual pattern.
+[[Card link]] is a decorated [[Card]] by prescribing a specific data content and visual pattern. This component is typically intended to be used by the [[CTA]] component to give it its functionality and icon.
 
-![image](https://user-images.githubusercontent.com/3793636/119054629-936f3c00-b98d-11eb-9bf4-655cda81584f.png)
+![card-link](https://user-images.githubusercontent.com/3793636/127712386-ed585110-8f52-4cda-9d19-5383719507df.png)
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
+<details open="true">
+  <summary><strong>Table of contents</strong></summary><br />
 
+- [1. Card](#user-content-1-card)
+  - [1.1 Heading](#user-content-11-heading)
+  - [1.2 Copy](#user-content-12-copy)
+  - [1.3 CTA](#user-content-13-cta)
+
+
+<br />
+</details>
 <!-- toc end -->
 
 <details open="true">
@@ -20,8 +30,8 @@
 <br />
 </details>
 
-<!-- usedby start open="true" -->
-<details open="true">
+<!-- usedby start -->
+<details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ CTA ]]
@@ -32,8 +42,8 @@
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" -->
-<details open="true">
+<!-- backlinks start -->
+<details>
   <summary><strong>Back links</strong> (4)</summary><br />
 
 
@@ -63,4 +73,25 @@
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+### 1. Card
+`required` `component`
+
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See [[Card]] for more information
+
+<br />
+
+#### 1.1 Heading 
+`required` `string`
+
+<br />
+
+#### 1.2 Copy
+`optional` `string`
+
+<br />
+
+#### 1.3 CTA
+`required` `icon only`
+
+
+<br />[Back to top](#wiki-wrapper)<br /><br /><br />

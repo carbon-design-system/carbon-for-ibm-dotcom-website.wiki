@@ -8,7 +8,7 @@ The [[Mega menu]] is a component that is used in tandem with the [[Masthead L0]]
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

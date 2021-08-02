@@ -39,7 +39,7 @@
 ## Functional specs
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (35)</summary>
+  <summary><strong>Layout component</strong> (36)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -76,6 +76,7 @@
 - [[ Logo grid ]]
 - [[ Table of contents ]]
 - [[ Tabs extended media ]]
+- [[ Tabs extended ]]
 
 
 
@@ -89,7 +90,7 @@
 
 
 </details><details>
-  <summary><strong>UI component</strong> (32)</summary>
+  <summary><strong>UI component</strong> (31)</summary>
 
 - [[ Back to top ]]
 - [[ Background media ]]
@@ -119,7 +120,6 @@
 - [[ Pictogram item ]]
 - [[ Quote ]]
 - [[ Search typeahead ]]
-- [[ Tabs extended ]]
 - [[ Tag group ]]
 - [[ Tag link ]]
 - [[ Video ]]

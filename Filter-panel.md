@@ -8,7 +8,7 @@ The [[Filter panel]] is a component made up of different types of [[Filter group
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

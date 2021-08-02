@@ -8,7 +8,7 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

@@ -8,7 +8,7 @@ A collection of For Position Only (FPO) images to be used throughout our example
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

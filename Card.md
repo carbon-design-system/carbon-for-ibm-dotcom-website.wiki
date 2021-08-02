@@ -8,7 +8,7 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 
@@ -44,7 +44,7 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (17)</summary><br />
+  <summary><strong>Back links</strong> (18)</summary><br />
 
 
 **[[ CTA ]]** (5)
@@ -61,8 +61,9 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
 - <a href="Card-in-card#:~:text=Card%20in%20card%20component%20decorates%20our%20Card%20component%2C%20and%20provides%20CTA%20functionality%20to">Card in card component decorates our ***Card*** component, and provides CTA functionality to...</a>
 - <a href="Card-in-card#:~:text=The%20Image%20expands%20to%20full%20width%20while%20the%20Card%E2%80%99s%20content%20lays%20on%20the%20grid%20over%20the%20image.%20This">...The Image expands to full width while the ***Card***’s content lays on the grid over the image. This...</a>
 
-**[[ Card link ]]** (1)
-- <a href="Card-link#:~:text=link%20is%20a%20decorates%20Card%20by%20prescribing%20a%20specific%20data%20content%20and">link is a decorates ***Card*** by prescribing a specific data content and...</a>
+**[[ Card link ]]** (2)
+- <a href="Card-link#:~:text=link%20is%20a%20decorated%20Card%20by%20prescribing%20a%20specific%20data%20content%20and">link is a decorated ***Card*** by prescribing a specific data content and...</a>
+- <a href="Card-link#:~:text=See%20Card%20for%20more">...See ***Card*** for more</a>
 
 **[[ Card section carousel ]]** (2)
 - <a href="Card-section-carousel#:~:text=section%2C%20Carousel%20components%2C%20and%20CTA%20Cards%20into%20a%20single%20section%20decorator%20that%20is%20made%20up">...section, Carousel components, and CTA ***Card***s into a single section decorator that is made up...</a>

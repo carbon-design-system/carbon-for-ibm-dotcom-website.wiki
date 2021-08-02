@@ -10,7 +10,7 @@ The [[Masthead L0]] component is a required navigational pattern for IBM.com tha
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 
@@ -31,8 +31,8 @@ The [[Masthead L0]] component is a required navigational pattern for IBM.com tha
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Masthead L1 ]]
  - [[ Masthead ]]
+ - [[ Masthead L1 ]]
 
 
 <br />

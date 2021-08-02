@@ -8,7 +8,7 @@ This component provides an opportunity to highlight a quote from a given person 
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

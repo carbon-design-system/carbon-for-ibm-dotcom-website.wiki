@@ -8,7 +8,7 @@ The [[Content group pictograms]] component can be used within a [[Content block]
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

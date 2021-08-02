@@ -8,7 +8,7 @@ The cookies component is present on every page of IBM.com and allows the user to
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

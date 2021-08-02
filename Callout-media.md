@@ -8,7 +8,7 @@ The [[Callout media]] decorates the [[Callout]] and [[Content block simple]]. It
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 
 <!-- toc end -->
 

@@ -6,7 +6,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <hr width="40%" />
 
-<!-- toc start open="true" -->
+<!-- toc start open="true" depthStart="3" depthEnd="5" -->
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
@@ -67,8 +67,8 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 <br />
 </details>
 
-<!-- usedby start open="true" -->
-<details open="true">
+<!-- usedby start -->
+<details>
   <summary><strong>Used by</strong> (12)</summary><br />
 
  - [[ Data model ]]
@@ -81,17 +81,17 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Feature section ]]
  - [[ Card in card ]]
  - [[ Link list ]]
- - [[ Masthead L0 ]]
  - [[ Quote ]]
+ - [[ Masthead L0 ]]
 
 
 <br />
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" -->
-<details open="true">
-  <summary><strong>Back links</strong> (18)</summary><br />
+<!-- backlinks start -->
+<details>
+  <summary><strong>Back links</strong> (19)</summary><br />
 
 
 **[[ CTA block ]]** (1)
@@ -99,6 +99,9 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 **[[ Card in card ]]** (1)
 - <a href="Card-in-card#:~:text=decorates%20our%20Card%20component%2C%20and%20provides%20CTA%20functionality%20to%20it.%20The%20Image%20expands%20to">...decorates our Card component, and provides ***CTA*** functionality to it. The Image expands to...</a>
+
+**[[ Card link ]]** (1)
+- <a href="Card-link#:~:text=is%20typically%20intended%20to%20be%20used%20by%20the%20CTA%20component%20to%20give%20it%20its%20functionality%20and">...is typically intended to be used by the ***CTA*** component to give it its functionality and</a>
 
 **[[ Card section carousel ]]** (1)
 - <a href="Card-section-carousel#:~:text=section%2C%20Carousel%20components%2C%20and%20CTA%20Cards%20into%20a%20single%20section%20decorator%20that">...section, Carousel components, and ***CTA*** Cards into a single section decorator that...</a>
