@@ -7,15 +7,7 @@ The [[Markdown utility]] is a light text formatting utility that will convert a 
 <hr width="40%" />
 
 <!-- toc start open="true" depthStart="3" depthEnd="5" -->
-<details open="true">
-  <summary><strong>Table of contents</strong></summary><br />
 
-- [1. Markdown allowed](#user-content-1-markdown-allowed)
-  - [logic](#user-content-logic)
-
-
-<br />
-</details>
 <!-- toc end -->
 
 <details open="true">

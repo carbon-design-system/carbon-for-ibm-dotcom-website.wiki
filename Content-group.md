@@ -14,11 +14,8 @@ The [[Content group]] is a component that can be used inside of [[Content block]
 
 - [1. Heading](#user-content-1-heading)
 - [2. Copy](#user-content-2-copy)
-  - [Ignored properties](#user-content-ignored-properties)
 - [3. Children](#user-content-3-children)
-  - [Example](#user-content-example)
 - [3. CTA](#user-content-3-cta)
-  - [Properties and values](#user-content-properties-and-values)
 
 
 <br />

@@ -16,16 +16,10 @@ The [[Content block]] is a reusable core component used to help you build more c
 
 - [1. Heading](#user-content-1-heading)
 - [2. Copy](#user-content-2-copy)
-  - [Only include](#user-content-only-include)
 - [3. Children](#user-content-3-children)
-  - [Example](#user-content-example)
 - [4. CTA](#user-content-4-cta)
-  - [Properties and values](#user-content-properties-and-values)
 - [5. Aside](#user-content-5-aside)
-  - [Logic](#user-content-logic)
-  - [Example](#user-content-example)
   - [5.3 Layout](#user-content-53-layout)
-  - [Properties and values](#user-content-properties-and-values)
 
 
 <br />

@@ -23,7 +23,7 @@
   - [Style tab](#user-content-style-tab)
     - [Spec guidelines](#user-content-spec-guidelines)
     - [Spec color usage](#user-content-spec-color-usage)
-  - [Tips and tricks](#user-content-tips-and-tricks)
+- [Tips and tricks](#user-content-tips-and-tricks)
     - [How to open a destination page in a new window](#user-content-how-to-open-a-destination-page-in-a-new-window)
     - [How to create em dash with markdown](#user-content-how-to-create-em-dash-with-markdown)
     - [How to apply grid to images and content](#user-content-how-to-apply-grid-to-images-and-content)

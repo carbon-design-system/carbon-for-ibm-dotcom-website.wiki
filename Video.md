@@ -14,11 +14,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
   <summary><strong>Table of contents</strong></summary><br />
 
 - [1. Caption](#user-content-1-caption)
-  - [Logic](#user-content-logic)
 - [2. Poster image](#user-content-2-poster-image)
-  - [Logic](#user-content-logic)
-  - [Events](#user-content-events)
-  - [Properties & values](#user-content-properties-values)
 - [3. Lightbox media viewer](#user-content-3-lightbox-media-viewer)
   - [3.A Heading](#user-content-3a-heading)
     - [Logic](#user-content-logic)

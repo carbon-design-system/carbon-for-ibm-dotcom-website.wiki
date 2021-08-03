@@ -14,13 +14,7 @@ Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 - [1. Level 1](#user-content-1-level-1)
   - [1.1 Level 2](#user-content-11-level-2)
-    - [Events](#user-content-events)
-    - [Logic](#user-content-logic)
-    - [States](#user-content-states)
-    - [Data](#user-content-data)
-    - [Code](#user-content-code)
-    - [Visual example](#user-content-visual-example)
-  - [Callout examples](#user-content-callout-examples)
+- [Callout examples](#user-content-callout-examples)
 
 
 <br />

@@ -15,11 +15,8 @@ The [[Content section]] is a core component that can be used as a section level 
 - [1. Heading](#user-content-1-heading)
 - [2. Copy](#user-content-2-copy)
 - [3. CTA](#user-content-3-cta)
-  - [Properties and values](#user-content-properties-and-values)
 - [4. Children](#user-content-4-children)
-  - [Example](#user-content-example)
 - [5. Layout](#user-content-5-layout)
-  - [Properties and values](#user-content-properties-and-values)
 
 
 <br />

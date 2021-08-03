@@ -12,20 +12,13 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 <details open="true">
   <summary><strong>Table of contents</strong></summary><br />
 
-- [Events](#user-content-events)
 - [1. Expressive Modal](#user-content-1-expressive-modal)
 - [2. Viewer](#user-content-2-viewer)
-- [2.1 Media](#user-content-21-media)
-- [Logic](#user-content-logic)
-- [2.2 Heading](#user-content-22-heading)
-- [Logic](#user-content-logic)
-- [2.3 Copy](#user-content-23-copy)
-- [Logic](#user-content-logic)
-- [2.4 Heading and copy](#user-content-24-heading-and-copy)
-- [Logic](#user-content-logic)
+  - [2.1 Media](#user-content-21-media)
+  - [2.2 Heading](#user-content-22-heading)
+  - [2.3 Copy](#user-content-23-copy)
+  - [2.4 Heading and copy](#user-content-24-heading-and-copy)
 - [3. Carousel](#user-content-3-carousel)
-- [Logic](#user-content-logic)
-- [Example](#user-content-example)
 
 
 <br />

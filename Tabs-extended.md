@@ -14,15 +14,10 @@
 
 - [1. Children](#user-content-1-children)
 - [2. Tabs](#user-content-2-tabs)
-  - [Logic](#user-content-logic)
   - [2.1 Item](#user-content-21-item)
-  - [Logic](#user-content-logic)
   - [2.2 Orientation](#user-content-22-orientation)
-  - [Logic](#user-content-logic)
 - [3. Accordion](#user-content-3-accordion)
-  - [Logic](#user-content-logic)
   - [3.1 Item](#user-content-31-item)
-  - [Logic](#user-content-logic)
 
 
 <br />

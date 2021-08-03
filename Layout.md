@@ -12,16 +12,9 @@ The Layout core component helps us to layout our different components with a mor
 
 - [1. Type](#user-content-1-type)
 - [2. Children](#user-content-2-children)
-  - [Examples](#user-content-examples)
 - [3. Nested](#user-content-3-nested)
-  - [Logic](#user-content-logic)
-  - [Example](#user-content-example)
 - [4. Border](#user-content-4-border)
-  - [Logic](#user-content-logic)
-  - [Example](#user-content-example)
 - [5. Sticky](#user-content-5-sticky)
-  - [Logic](#user-content-logic)
-  - [Example](#user-content-example)
 
 
 <br />
