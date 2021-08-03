@@ -45,26 +45,19 @@ Setting up Mac for Github website edits
 
 ## Every day useful things: 
 
-To make a new branch: 
-`git checkout -b branch-name`
+`git checkout -b branch-name` to make a new branch
 
-To checkout an existing branch: 
-`git checkout branch-name` 
+`git checkout branch-name` to checkout an existing branch
 
-To see list of branches
-`git branch`
+`git branch` to see list of branches
 
-To see status of current branch compared against upstream
-`git status`
+`git status` to see status of current branch compared against upstream
 
-Add all current branch's changes to staging
-`git add .`
+`git add .` Add all current branch's changes to staging
 
-Commit to staging changes with a descriptive message
-`git commit -m "..."`
+`git commit -m "..."` commit to staging changes with a descriptive message
 
-Upload staging to git 
-`git push`
+`git push` upload staging to git 
 
 After `git push`, your local changes will be uploaded to server, and you can go to Github web interface to make a PR.
 
