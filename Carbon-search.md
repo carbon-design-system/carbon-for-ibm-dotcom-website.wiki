@@ -8,8 +8,8 @@
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Search typeahead ]]
  - [[ Locale modal ]]
+ - [[ Search typeahead ]]
 
 
 <br />
