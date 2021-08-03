@@ -24,9 +24,13 @@ Setting up Mac for Github website edits
 ## Commend line common commands
 
 `ls` list
+
 `cd **` change directory 
+
 `cd ../` for going back up 1 level
+
 `cd` sends back to root (user folder) 
+
 `control+C` to cancel running
 
 ## Working with repo 
