@@ -3,22 +3,22 @@ Setting up Mac for Github website edits
 ## Stuff that only needs to happen once:
 
 #### Install Git
-		- Recommended: download Xcode
-		- Get binary installer: https://git-scm.com/downloads
-		- https://www.atlassian.com/git/tutorials/install-git\
-		- Check `git --version` 
-		- `git config --global user.name "username"`
-		- `git config --global user.email "user@email.com"`
-		- Setup SSH key:
-		- https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+- Recommended: download Xcode
+- Get binary installer: https://git-scm.com/downloads
+- https://www.atlassian.com/git/tutorials/install-git\
+- Check `git --version` 
+- `git config --global user.name "username"`
+- `git config --global user.email "user@email.com"`
+- Setup SSH key:
+- https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
 #### Install Node 
-		- https://nodejs.org/en/
-		- Check `npm -v`
+- https://nodejs.org/en/
+- Check `npm -v`
 
 #### Install Yarn
-		- https://classic.yarnpkg.com/en/docs/install/#mac-stable
-		- Check `yarn --version`
+- https://classic.yarnpkg.com/en/docs/install/#mac-stable
+- Check `yarn --version`
 
 
 ## Commend line common commands
