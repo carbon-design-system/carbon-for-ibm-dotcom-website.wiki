@@ -13,16 +13,16 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 <!-- toc end -->
 
 <details open="true">
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->2<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
 
 - `<picture>` <sup>[[r2](#resources)]</sup>
-- [[Carbon 2x grid]]
+
 
 <br />
 </details>
 
-<!-- usedby start open="true" -->
-<details open="true">
+<!-- usedby start -->
+<details>
   <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ Data model ]]
@@ -38,9 +38,9 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 </details>
 <!-- usedby end -->
 
-<!-- backlinks start open="true" -->
-<details open="true">
-  <summary><strong>Back links</strong> (10)</summary><br />
+<!-- backlinks start -->
+<details>
+  <summary><strong>Back links</strong> (13)</summary><br />
 
 
 **[[ Card in card ]]** (1)
@@ -52,8 +52,11 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 **[[ Data model ]]** (1)
 - <a href="Data model#:~:text=%60image%60%20%7C%20Image">`image`         | ***Image***</a>
 
-**[[ Image with caption ]]** (1)
+**[[ Image with caption ]]** (4)
 - <a href="Image-with-caption#:~:text=component%20wraps%20the%20responsive%20Image%20component%20we%E2%80%99ve%20built%20and%20provides%20it%20with%20a">component wraps the responsive ***Image*** component we’ve built and provides it with a...</a>
+- <a href="Image-with-caption#:~:text=See%20Image%20for%20more">...See ***Image*** for more</a>
+- <a href="Image-with-caption#:~:text=Image%20here%20mirrors%20the">***Image*** here mirrors the</a>
+- <a href="Image-with-caption#:~:text=here%20mirrors%20the%20Image%20%3Csup%3E1%5D(%231-image)%5D%3C%2Fsup%3E%20component%20from">here mirrors the ***Image*** <sup>1](#1-image)]</sup> component from</a>
 
 **[[ Lightbox media viewer ]]** (3)
 - <a href="Lightbox-media-viewer#:~:text=an%20Image%20or%20Video%20depending%20on%20what%20the%20adopters">an ***Image*** or Video depending on what the adopters...</a>
@@ -76,6 +79,7 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 - r1: [Box folder](https://ibm.ent.box.com/folder/94834513317)
 - r2: [`<picture>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture)
+- r3: [[Carbon 2x grid]]
 
 <br />
 </details>
@@ -84,4 +88,16 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+### 1. Data model
+
+|   | name              | type      | description  |
+|:--|:------------------|:----------|:-------------|
+| `required`  | `defaultSrc`      | `String`  | Default image URL (usually image for largest breakpoint)  |
+|   | `sources[]`       | `Array`   | `Array` of image `Objects` |
+|   | `sources[].src`   | `Array`   | Image URL for given breakpoint  |
+|   | `sources[].breakpoint`  | `Number`   | min-width breakpoint to render the image.     |
+| `required`  | `alt`             | `String`  | Alternative text  |
+|   | `longDescription` | `String`  | Additional long form text visible to screen readers, hidden from users.  |
+|   | `border`          | `Boolean` | Optional border             |
+
+<br />[Back to top](#wiki-wrapper)<br /><br /><br />

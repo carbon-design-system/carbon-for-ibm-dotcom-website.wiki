@@ -53,7 +53,7 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (11)</summary><br />
+  <summary><strong>Back links</strong> (16)</summary><br />
 
 
 **[[ CTA ]]** (5)
@@ -65,6 +65,13 @@ The [[Lightbox media viewer]] opens up a piece/series of content over the curren
 
 **[[ Card ]]** (1)
 - <a href="Card#:~:text=Re-evaluate%20Lightbox%20media%20viewer">...Re-evaluate ***Lightbox media viewer***</a>
+
+**[[ Image with caption ]]** (5)
+- <a href="Image-with-caption#:~:text=%601.0.1%60%20%7C%20%60onClick%20%26%26%204.0.2%60%20%7C%20Launches%20the%20Lightbox%20media%20viewer%20%3Csup%3E4%5D(%234-lightbox-media-viewer)%5D%3C%2Fsup%3E%20if">`1.0.1`  | `onClick && 4.0.2`  | Launches the ***Lightbox media viewer*** <sup>4](#4-lightbox-media-viewer)]</sup> if...</a>
+- <a href="Image-with-caption#:~:text=%602.0.1%60%20%7C%20%604.0.2%60%20%7C%20String%20of%20text%20is%20passed%20to%20Lightbox%20media%20viewer's'%20%3Csup%3E4%5D(%234-lightbox-media-viewer)%5D%3C%2Fsup%3E">...`2.0.1`  | `4.0.2` | String of text is passed to ***Lightbox media viewer***'s' <sup>4](#4-lightbox-media-viewer)]</sup>...</a>
+- <a href="Image-with-caption#:~:text=button%20icon%20is%20displayed%20only%20if%20the%20Lightbox%20media%20viewer%20%3Csup%3E4%5D(%234-lightbox-media-viewer)%5D%3C%2Fsup%3E%20is">button icon is displayed only if the ***Lightbox media viewer*** <sup>4](#4-lightbox-media-viewer)]</sup> is...</a>
+- <a href="Image-with-caption#:~:text=%7C%20%60false%60%20%7C%20%60default%60%20disables%20the%20the%20use%20of%20Lightbox%20media%20viewer">...| `false` | `default` disables the the use of ***Lightbox media viewer***</a>
+- <a href="Image-with-caption#:~:text=See%20Lightbox%20media%20viewer%20for%20more">...See ***Lightbox media viewer*** for more</a>
 
 **[[ Video ]]** (5)
 - <a href="Video#:~:text=to%20play%20video%20either%20on%20page%20or%20in%20Lightbox%20media%20viewer.%20Video%20allows%20custom%20override%20of%20all%20content">...to play video either on page or in ***Lightbox media viewer***. Video allows custom override of all content...</a>

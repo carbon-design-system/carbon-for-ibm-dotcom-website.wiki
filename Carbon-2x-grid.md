@@ -6,11 +6,10 @@
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (3)</summary><br />
+  <summary><strong>Used by</strong> (2)</summary><br />
 
  - [[ Callout ]]
  - [[ Layout ]]
- - [[ Image ]]
 
 
 <br />
@@ -19,7 +18,7 @@
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (3)</summary><br />
+  <summary><strong>Back links</strong> (4)</summary><br />
 
 
 **[[ Content block ]]** (2)
@@ -28,6 +27,9 @@
 
 **[[ Content section ]]** (1)
 - <a href="Content-section#:~:text=option%20set%20to%20%60true%60%20for%20proper%20alignment%20to%20the%20Carbon%202x%20grid">...option set to `true` for proper alignment to the ***Carbon 2x grid***</a>
+
+**[[ Image ]]** (1)
+- <a href="Image#:~:text=r3%3A%20Carbon%202x%20grid">r3: ***Carbon 2x grid***</a>
 
 
 <br />
