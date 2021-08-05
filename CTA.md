@@ -16,7 +16,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
   - [1.3 External](#user-content-13-external)
   - [1.4 Video](#user-content-14-video)
   - [1.5 Download](#user-content-15-download)
-- [1. Style](#user-content-1-style)
+- [2. Style](#user-content-2-style)
   - [2.1 Text](#user-content-21-text)
   - [2.2 Button](#user-content-22-button)
   - [2.3 Card](#user-content-23-card)
@@ -227,7 +227,7 @@ The download [[CTA]] type should be used when you have a file that needs to be d
 
 
 
-### 1. Style
+### 2. Style
 
 The [[CTA]] component wraps a number of our components to allow for different looks and hierarchy depending on the scenario and context. Each style gets the above types <sup>[[1](#1-type)]</sup> that allows them to share functionality.
 
