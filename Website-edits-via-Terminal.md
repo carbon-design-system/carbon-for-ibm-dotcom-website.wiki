@@ -9,7 +9,8 @@ Setting up Mac for Github website edits
 - Check `git --version` 
 - `git config --global user.name "username"`
 - `git config --global user.email "user@email.com"`
-- Setup SSH key:
+
+#### Setup SSH key:
 - https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
 #### Install Node 
