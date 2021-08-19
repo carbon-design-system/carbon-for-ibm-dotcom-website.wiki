@@ -31,8 +31,8 @@ The [[Masthead L0]] component is a required navigational pattern for IBM.com tha
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Masthead ]]
  - [[ Masthead L1 ]]
+ - [[ Masthead ]]
 
 
 <br />
