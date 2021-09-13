@@ -8,8 +8,8 @@
 <details open="true">
   <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[ Footer ]]
  - [[ Leaving ibm ]]
+ - [[ Footer ]]
  - [[ Link with icon ]]
  - [[ Markdown utility ]]
 
