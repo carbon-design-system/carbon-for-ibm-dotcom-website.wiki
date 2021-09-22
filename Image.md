@@ -29,8 +29,8 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
  - [[ Logo grid ]]
  - [[ Background media ]]
  - [[ Card ]]
- - [[ Image with caption ]]
  - [[ Lightbox media viewer ]]
+ - [[ Image with caption ]]
  - [[ Video ]]
 
 
