@@ -26,8 +26,8 @@ The [[Markdown utility]] is a light text formatting utility that will convert a 
  - [[ Data model ]]
  - [[ Footnotes ]]
  - [[ Content block ]]
- - [[ Content item horizontal ]]
  - [[ Content group ]]
+ - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Card ]]
 
