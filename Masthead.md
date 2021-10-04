@@ -21,12 +21,24 @@
 <br />
 </details>
 
-<!-- usedby start open="true" --><!-- usedby end -->
+<!-- usedby start open="true" -->
+<details open="true">
+  <summary><strong>Used by</strong> (1)</summary><br />
+
+ - [[ Dotcom shell ]]
+
+
+<br />
+</details>
+<!-- usedby end -->
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (1)</summary><br />
+  <summary><strong>Back links</strong> (2)</summary><br />
 
+
+**[[ Dotcom shell ]]** (1)
+- <a href="Dotcom-shell#:~:text=This%20component%20is%20used%20as%20is%2C%20so%20check%20out%20Masthead%20for%20how%20to%20use">...This component is used as is, so check out ***Masthead*** for how to use</a>
 
 **[[ Translation ]]** (1)
 - <a href="Translation#:~:text=used%20in%20the%20IBM.com%20library%20on%20things%20like%20the%20Masthead%20and">...used in the IBM.com library on things like the ***Masthead*** and</a>

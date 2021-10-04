@@ -36,11 +36,13 @@ The [[Content block simple]] is a decorator of the [[Content block]], which incl
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (1)</summary><br />
+  <summary><strong>Back links</strong> (3)</summary><br />
 
 
-**[[ Callout media ]]** (1)
+**[[ Callout media ]]** (3)
 - <a href="Callout-media#:~:text=Callout%20media%20decorates%20the%20Callout%20and%20Content%20block%20simple.%20It%20calls%20to%20attention%20the%20content%20within%20it">...Callout media decorates the Callout and ***Content block simple***. It calls to attention the content within it...</a>
+- <a href="Callout-media#:~:text=Content%20block%20simple%20is%20used%20in%20high%20%60highContrast%60%20state%20and%20without">***Content block simple*** is used in high `highContrast` state and without...</a>
+- <a href="Callout-media#:~:text=See%20Content%20block%20simple%20for%20more">...See ***Content block simple*** for more</a>
 
 
 <br />

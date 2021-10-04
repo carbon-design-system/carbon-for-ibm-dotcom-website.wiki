@@ -6,9 +6,10 @@
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (2)</summary><br />
+  <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Callout ]]
+ - [[ Dotcom shell ]]
  - [[ Layout ]]
 
 
@@ -18,7 +19,7 @@
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (4)</summary><br />
+  <summary><strong>Back links</strong> (6)</summary><br />
 
 
 **[[ Content block ]]** (2)
@@ -27,6 +28,10 @@
 
 **[[ Content section ]]** (1)
 - <a href="Content-section#:~:text=option%20set%20to%20%60true%60%20for%20proper%20alignment%20to%20the%20Carbon%202x%20grid">...option set to `true` for proper alignment to the ***Carbon 2x grid***</a>
+
+**[[ Dotcom shell ]]** (2)
+- <a href="Dotcom-shell#:~:text=This%20section%20already%20wraps%20its%20children%20with%20a%20Carbon%202x%20grid%20%60.bx--grid%60">...This section already wraps its children with a ***Carbon 2x grid*** `.bx--grid`</a>
+- <a href="Dotcom-shell#:~:text=of%20this%20component's%20dependency%20on%20the%20Carbon%202x%20grid%20limits%20its%20ability%20to%20provide%20full%20width%20%2F">...of this component's dependency on the ***Carbon 2x grid*** limits its ability to provide full width /...</a>
 
 **[[ Image ]]** (1)
 - <a href="Image#:~:text=r3%3A%20Carbon%202x%20grid">r3: ***Carbon 2x grid***</a>

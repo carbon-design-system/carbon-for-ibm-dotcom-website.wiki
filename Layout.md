@@ -45,8 +45,11 @@ The Layout core component helps us to layout our different components with a mor
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (7)</summary><br />
+  <summary><strong>Back links</strong> (8)</summary><br />
 
+
+**[[ Callout ]]** (1)
+- <a href="Callout#:~:text=Should%20there%20be%20a%20dependency%20added%20for%20Layout%20with%20new">...Should there be a dependency added for ***Layout*** with new</a>
 
 **[[ Content block ]]** (4)
 - <a href="Content-block#:~:text=%7C%20If%20aside%20is%20true%20and%20contains%20children%20then%20Layout%20%3Csup%3E5.3%5D(%2353-layout)%5D%3C%2Fsup%3E%20is%20used%20to%20wrap">...| If aside is true and contains children then ***Layout*** <sup>5.3](#53-layout)]</sup> is used to wrap...</a>
