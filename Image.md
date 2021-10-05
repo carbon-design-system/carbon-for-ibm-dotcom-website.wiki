@@ -25,13 +25,13 @@ The [[Image]] component is a wrapper that at its base adds an image to the page.
 <details>
   <summary><strong>Used by</strong> (7)</summary><br />
 
- - [[ Data model ]]
  - [[ Logo grid ]]
  - [[ Background media ]]
  - [[ Card ]]
  - [[ Image with caption ]]
  - [[ Lightbox media viewer ]]
  - [[ Video ]]
+ - [[ Data model ]]
 
 
 <br />
