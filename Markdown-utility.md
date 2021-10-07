@@ -23,13 +23,13 @@ The [[Markdown utility]] is a light text formatting utility that will convert a 
 <details>
   <summary><strong>Used by</strong> (7)</summary><br />
 
+ - [[ Data model ]]
  - [[ Footnotes ]]
  - [[ Content block ]]
  - [[ Content group ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Card ]]
- - [[ Data model ]]
 
 
 <br />

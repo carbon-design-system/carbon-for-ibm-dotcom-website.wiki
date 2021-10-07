@@ -48,6 +48,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 <details>
   <summary><strong>Used by</strong> (12)</summary><br />
 
+ - [[ Data model ]]
  - [[ Card group ]]
  - [[ Card section carousel ]]
  - [[ Content block ]]
@@ -58,7 +59,6 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Card in card ]]
  - [[ Link list ]]
  - [[ Quote ]]
- - [[ Data model ]]
  - [[ Masthead L0 ]]
 
 
