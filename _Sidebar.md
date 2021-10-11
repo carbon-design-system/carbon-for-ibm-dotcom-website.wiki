@@ -23,13 +23,14 @@
 
 
 </details><details>
-  <summary><strong>Publishing guidelines</strong> (5)</summary>
+  <summary><strong>Publishing guidelines</strong> (6)</summary>
 
 - [[ 2020 website content publishing process ]]
 - [[ Carbon for IBM.com Production guidelines ]]
+- [[ Functional spec template ]]
 - [[ Markdown cheatsheet ]]
 - [[ Publishing tips and tricks ]]
-- [[ fs template ]]
+- [[ Writing functional specs ]]
 
 
 

@@ -48,8 +48,8 @@ The [[Content block]] is a reusable core component used to help you build more c
  - [[ Content block cards ]]
  - [[ Content block horizontal ]]
  - [[ Content block media ]]
- - [[ Content block mixed groups ]]
  - [[ Content block segmented ]]
+ - [[ Content block mixed groups ]]
  - [[ Content block simple ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
@@ -61,7 +61,7 @@ The [[Content block]] is a reusable core component used to help you build more c
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (13)</summary><br />
+  <summary><strong>Back links</strong> (16)</summary><br />
 
 
 **[[ CTA ]]** (1)
@@ -100,6 +100,11 @@ The [[Content block]] is a reusable core component used to help you build more c
 
 **[[ Link list ]]** (1)
 - <a href="Link-list#:~:text=meant%20to%20be%20used%20off%20to%20the%20side%20of%20a%20main%20Content%20block">...meant to be used off to the side of a main ***Content block***</a>
+
+**[[ Writing functional specs ]]** (3)
+- <a href="Writing-functional-specs#:~:text=Check%20out%20Content%20block%20to%20see%20how%20it%20leverages%20the%20anatomy">...Check out ***Content block*** to see how it leverages the anatomy</a>
+- <a href="Writing-functional-specs#:~:text=See%20the%20example%20below%20to%20see%20how%20Content%20block%20was%20abstracted">...See the example below to see how ***Content block*** was abstracted</a>
+- <a href="Writing-functional-specs#:~:text=*An%20example%20using%20Content%20block">*An example using ***Content block***</a>
 
 
 <br />

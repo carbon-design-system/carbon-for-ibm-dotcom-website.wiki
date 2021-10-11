@@ -26,11 +26,14 @@ The [[Lead space]] is a top-level component section that appears at the beginnin
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (1)</summary><br />
+  <summary><strong>Back links</strong> (2)</summary><br />
 
 
 **[[ Card section offset ]]** (1)
 - <a href="Card-section-offset#:~:text=provides%20a%20visual%20break%20in%20content%20similar%20to%20a%20Lead%20space%20featuring%20additional%20resources%20via%20a%20CTA%2C">...provides a visual break in content similar to a ***Lead space*** featuring additional resources via a CTA,...</a>
+
+**[[ Writing functional specs ]]** (1)
+- <a href="Writing-functional-specs#:~:text=using%20different%20sizing%20options%20in%20something%20like%20Lead%20space">...using different sizing options in something like ***Lead space***</a>
 
 
 <br />

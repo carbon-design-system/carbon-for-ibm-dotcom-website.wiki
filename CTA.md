@@ -57,9 +57,9 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Content section ]]
  - [[ Feature section ]]
  - [[ Card in card ]]
- - [[ Link list ]]
  - [[ Quote ]]
  - [[ Masthead L0 ]]
+ - [[ Link list ]]
 
 
 <br />
@@ -68,7 +68,7 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (21)</summary><br />
+  <summary><strong>Back links</strong> (22)</summary><br />
 
 
 **[[ CTA block ]]** (1)
@@ -121,6 +121,9 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
 
 **[[ Feature section ]]** (1)
 - <a href="Feature-section#:~:text=columns%20of%20the%20grid%2C%20and%20presents%20content%20and%20a%20CTA%20using%20a%20static%20Feature%20card%20allowing%20for">...columns of the grid, and presents content and a ***CTA*** using a static Feature card allowing for...</a>
+
+**[[ Writing functional specs ]]** (1)
+- <a href="Writing-functional-specs#:~:text=%601.0.2%60%20%7C%20%60present%60%20%7C%20Enable%20component's%20CTA%2C%20and%20adjusts%20visuals">`1.0.2` | `present`   | Enable component's ***CTA***, and adjusts visuals</a>
 
 
 <br />

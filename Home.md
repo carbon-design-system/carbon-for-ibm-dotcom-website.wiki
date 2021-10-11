@@ -23,13 +23,14 @@ Some of the work-in-progress draft guidelines will be published here for early a
 The Wiki will also host guidelines around how to publish content on the Carbon for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 
 <!-- categories start title="Index" type="titleContent" open="false" group="Publishing guidelines" -->
-##### Index  (5)
+##### Index  (6)
 
 - [[ 2020 website content publishing process ]]
 - [[ Carbon for IBM.com Production guidelines ]]
+- [[ Functional spec template ]]
 - [[ Markdown cheatsheet ]]
 - [[ Publishing tips and tricks ]]
-- [[ fs template ]]
+- [[ Writing functional specs ]]
 
 
 

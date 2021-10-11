@@ -31,7 +31,16 @@ This ContentModel is a standard content structure to be used across the IBM.com 
 <!-- usedby start --><!-- usedby end -->
 
 <!-- backlinks start -->
+<details>
+  <summary><strong>Back links</strong> (1)</summary><br />
 
+
+**[[ Writing functional specs ]]** (1)
+- <a href="Writing-functional-specs#:~:text=Data%20model%20is%20a%20shared%20architecture%20of%20content%20across%20all">***Data model*** is a shared architecture of content across all...</a>
+
+
+<br />
+</details>
 <!-- backlinks end -->
 
 <a name="resources"></a>

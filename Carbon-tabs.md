@@ -17,7 +17,7 @@
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (5)</summary><br />
+  <summary><strong>Back links</strong> (6)</summary><br />
 
 
 **[[ Tabs extended ]]** (5)
@@ -26,6 +26,9 @@
 - <a href="Tabs-extended#:~:text=tabs%20leverages%20Carbon%20tabs%20as%20is%20for%20the%20most%20part%20as%20a%20dependency%2C%20and">tabs leverages ***Carbon tabs*** as is for the most part as a dependency, and...</a>
 - <a href="Tabs-extended#:~:text=%7C%20Any%20breakpoint%20%60lg%60%20and%20larger%20renders%20the%20Carbon%20tabs">...| Any breakpoint `lg` and larger renders the ***Carbon tabs***</a>
 - <a href="Tabs-extended#:~:text=See%20Carbon%20tabs%20for%20more">...See ***Carbon tabs*** for more</a>
+
+**[[ Writing functional specs ]]** (1)
+- <a href="Writing-functional-specs#:~:text=%601.0.2%60%20%7C%20%60%40lg%60%20%60%40xlg%60%20%60%40max%60%20%7C%20Switches%20to%20Carbon%20tabs%20layout">`1.0.2` | `@lg` `@xlg` `@max` | Switches to ***Carbon tabs*** layout</a>
 
 
 <br />

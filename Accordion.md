@@ -34,7 +34,7 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (3)</summary><br />
+  <summary><strong>Back links</strong> (4)</summary><br />
 
 
 **[[ Content block accordion ]]** (2)
@@ -43,6 +43,9 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 
 **[[ Cookies ]]** (1)
 - <a href="Cookies#:~:text=Accordion">***Accordion***</a>
+
+**[[ Writing functional specs ]]** (1)
+- <a href="Writing-functional-specs#:~:text=%601.0.1%60%20%7C%20%60%40sm%60%20%60%40md%60%20%7C%20Switches%20to%20Accordion%20layout">`1.0.1` | `@sm` `@md` | Switches to ***Accordion*** layout</a>
 
 
 <br />
