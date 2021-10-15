@@ -9,8 +9,8 @@
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Site feedback ]]
- - [[ Back to top ]]
  - [[ Button group ]]
+ - [[ Back to top ]]
  - [[ Carousel ]]
  - [[ Filter group ]]
  - [[ Filter panel ]]
