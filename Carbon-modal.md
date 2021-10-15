@@ -8,8 +8,8 @@
 <details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Filter panel ]]
  - [[ Expressive modal ]]
+ - [[ Filter panel ]]
  - [[ Leaving ibm ]]
 
 

@@ -10,8 +10,8 @@
 
  - [[ Footer ]]
  - [[ Leaving ibm ]]
- - [[ Markdown utility ]]
  - [[ Link with icon ]]
+ - [[ Markdown utility ]]
 
 
 <br />
