@@ -57,9 +57,9 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Content section ]]
  - [[ Feature section ]]
  - [[ Card in card ]]
- - [[ Masthead L0 ]]
  - [[ Link list ]]
  - [[ Quote ]]
+ - [[ Masthead L0 ]]
 
 
 <br />

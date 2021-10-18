@@ -48,9 +48,9 @@ The [[Content block]] is a reusable core component used to help you build more c
  - [[ Content block cards ]]
  - [[ Content block horizontal ]]
  - [[ Content block media ]]
- - [[ Content block mixed groups ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
+ - [[ Content block mixed groups ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
 
