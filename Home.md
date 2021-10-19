@@ -6,16 +6,6 @@ This is a companion space for the official Carbon for IBM.com website.
 Some of the work-in-progress draft guidelines will be published here for early adopters, before officially being incorporated into the website.
 
 <!-- categories start title="Index" type="titleContent" open="false" group="Design guideline drafts" -->
-##### Index  (6)
-
-- [[ 2x Grid formula ]]
-- [[ Character count standards ]]
-- [[ Expressive Theme: research ]]
-- [[ General best practices ]]
-- [[ Glossary ]]
-- [[ [WIP] Content model ]]
-
-
 
 <!-- categories end -->
 
@@ -38,11 +28,6 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 
 ## Design office hours
 <!-- categories start title="Index" type="titleContent" open="false" group="Design office hours" -->
-##### Index  (1)
-
-- [[ Design Office Hours ]]
-
-
 
 <!-- categories end -->
 

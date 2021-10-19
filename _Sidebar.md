@@ -4,25 +4,6 @@
 ## Website guidelines
 <!-- categories start open="false" group="Design guideline drafts, Design office hours, Publishing guidelines" -->
 <details>
-  <summary><strong>Design guideline drafts</strong> (6)</summary>
-
-- [[ 2x Grid formula ]]
-- [[ Character count standards ]]
-- [[ Expressive Theme: research ]]
-- [[ General best practices ]]
-- [[ Glossary ]]
-- [[ [WIP] Content model ]]
-
-
-
-</details><details>
-  <summary><strong>Design office hours</strong> (1)</summary>
-
-- [[ Design Office Hours ]]
-
-
-
-</details><details>
   <summary><strong>Publishing guidelines</strong> (6)</summary>
 
 - [[ 2020 website content publishing process ]]
