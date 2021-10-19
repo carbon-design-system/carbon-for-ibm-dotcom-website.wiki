@@ -54,12 +54,12 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
  - [[ Content block ]]
  - [[ Content group ]]
  - [[ Content item ]]
- - [[ Content section ]]
  - [[ Feature section ]]
+ - [[ Content section ]]
  - [[ Card in card ]]
  - [[ Link list ]]
- - [[ Quote ]]
  - [[ Masthead L0 ]]
+ - [[ Quote ]]
 
 
 <br />
