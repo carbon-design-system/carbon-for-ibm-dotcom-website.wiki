@@ -28,8 +28,8 @@ The [[CTA block]] generally is used as a navigational component to help guide th
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Content block headlines ]]
  - [[ CTA section ]]
+ - [[ Content block headlines ]]
 
 
 <br />
