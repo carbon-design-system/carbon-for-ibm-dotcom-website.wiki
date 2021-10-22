@@ -45,8 +45,8 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
- - [[ Lead space block ]]
  - [[ Content item ]]
+ - [[ Lead space block ]]
  - [[ Lightbox media viewer ]]
 
 

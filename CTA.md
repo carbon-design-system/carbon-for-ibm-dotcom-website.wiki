@@ -49,13 +49,13 @@ This [[CTA]] (call to action) component allows one to quickly switch between a c
   <summary><strong>Used by</strong> (12)</summary><br />
 
  - [[ Data model ]]
- - [[ Card group ]]
  - [[ Card section carousel ]]
+ - [[ Card group ]]
  - [[ Content block ]]
  - [[ Content group ]]
+ - [[ Content item ]]
  - [[ Content section ]]
  - [[ Feature section ]]
- - [[ Content item ]]
  - [[ Card in card ]]
  - [[ Link list ]]
  - [[ Masthead L0 ]]
