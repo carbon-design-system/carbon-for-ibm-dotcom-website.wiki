@@ -24,8 +24,8 @@ The IBM Dotcom Accordion is a temporary wrapper for Carbon’s Accordion <sup>[[
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Footer ]]
  - [[ Content block accordion ]]
+ - [[ Footer ]]
 
 
 <br />

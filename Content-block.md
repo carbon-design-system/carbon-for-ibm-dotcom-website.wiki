@@ -42,6 +42,7 @@ The [[Content block]] is a reusable core component used to help you build more c
 <details>
   <summary><strong>Used by</strong> (11)</summary><br />
 
+ - [[ Content block accordion ]]
  - [[ CTA block ]]
  - [[ Card section offset ]]
  - [[ Content block cards ]]
@@ -52,7 +53,6 @@ The [[Content block]] is a reusable core component used to help you build more c
  - [[ Content block simple ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
- - [[ Content block accordion ]]
 
 
 <br />
