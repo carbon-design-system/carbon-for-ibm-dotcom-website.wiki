@@ -11,8 +11,8 @@
  - [[ CTA ]]
  - [[ Card ]]
  - [[ Filter panel ]]
- - [[ Link with icon ]]
  - [[ Locale modal ]]
+ - [[ Link with icon ]]
 
 
 <br />
