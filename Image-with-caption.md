@@ -41,10 +41,10 @@ This component wraps the responsive [[Image]] component we’ve built and provid
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
+ - [[ Content group simple ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
- - [[ Content group simple ]]
 
 
 <br />
