@@ -163,9 +163,8 @@ The Wiki will also host guidelines around how to publish content on the Carbon f
 - [[ Site feedback ]]
 
 
-##### Feature flag  (3)
+##### Feature flag  (2)
 
-- [[ Callout data ]]
 - [[ Content block card static ]]
 - [[ Content block headlines ]]
 

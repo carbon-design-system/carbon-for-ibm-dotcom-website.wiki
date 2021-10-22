@@ -163,9 +163,8 @@
 
 
 </details><details>
-  <summary><strong>Feature flag</strong> (3)</summary>
+  <summary><strong>Feature flag</strong> (2)</summary>
 
-- [[ Callout data ]]
 - [[ Content block card static ]]
 - [[ Content block headlines ]]
 

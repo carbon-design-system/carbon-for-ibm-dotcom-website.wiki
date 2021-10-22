@@ -39,7 +39,7 @@ The [[Callout]] component is a core component meant to offset and call attention
 
 
 **[[ Callout data ]]** (1)
-- <a href="Callout-data#:~:text=data%20depends%20on%20the%20Callout%20component%20to%20emphasize%20a%20data%20point%20in%20a%20big">data depends on the ***Callout*** component to emphasize a data point in a big...</a>
+- <a href="Callout-data#:~:text=data%20depends%20on%20the%20Callout%20component%20to%20emphasize%20a%20data">data depends on the ***Callout*** component to emphasize a data</a>
 
 **[[ Callout media ]]** (4)
 - <a href="Callout-media#:~:text=Callout%20media%20decorates%20the%20Callout%20and%20Content%20block%20simple.%20It%20calls%20to">Callout media decorates the ***Callout*** and Content block simple. It calls to...</a>
