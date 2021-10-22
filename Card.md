@@ -34,8 +34,8 @@ The [[Card]] component takes [[Carbon tile]] component and adds an opinionated h
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ CTA ]]
- - [[ Card link ]]
  - [[ Feature card ]]
+ - [[ Card link ]]
 
 
 <br />
