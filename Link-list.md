@@ -2,7 +2,9 @@
 `UI component`
 <!-- category end -->
 
-The [[Link list]] is a simple enough component where it lists out a collection of links with a descriptive heading. It is typically meant to be used off to the side of a main [[Content block]].
+The [[Link list]] is a simple enough component where it lists out a collection
+of links with a descriptive heading. It is typically meant to be used off to the
+side of a main [[Content block]].
 
 ![image](https://user-images.githubusercontent.com/3793636/119056084-b6025480-b98f-11eb-8391-c14a00e64d38.png)
 
@@ -42,10 +44,10 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 
 
 **[[ CTA block ]]** (1)
-- <a href="CTA-block#:~:text=button%2C%20list%20of%20Content%20item%20or%20the%20Link%20list">...button, list of Content item or the ***Link list***</a>
+- <a href="CTA-block#:~:text=item%20or%20the%20Link%20list">item or the ***Link list***</a>
 
 **[[ Link list section ]]** (1)
-- <a href="Link-list-section#:~:text=provides%20additional%20resources%20based%20on%20the%20Link%20list%20component%2C%20but%20expands%20its%20emphasis%20to%20the">...provides additional resources based on the ***Link list*** component, but expands its emphasis to the...</a>
+- <a href="Link-list-section#:~:text=Link%20list%20component%2C%20but%20expands%20its%20emphasis%20to%20the">***Link list*** component, but expands its emphasis to the...</a>
 
 
 <br />
@@ -53,6 +55,7 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -65,4 +68,5 @@ The [[Link list]] is a simple enough component where it lists out a collection o
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

@@ -2,7 +2,11 @@
 `Utility`
 <!-- category end -->
 
-The scroll animations utility can be attached to any HTML element on the page. If used gingerly throughout a user experience it can provide delight, tell a story, or focus the user in on a particular moment. A scroll animation will trigger some animation like fade in, or slide over depending on whether the element is in view to the user or not.
+The scroll animations utility can be attached to any HTML element on the page.
+If used gingerly throughout a user experience it can provide delight, tell a
+story, or focus the user in on a particular moment. A scroll animation will
+trigger some animation like fade in, or slide over depending on whether the
+element is in view to the user or not.
 
 <hr width="40%" />
 
@@ -26,7 +30,7 @@ The scroll animations utility can be attached to any HTML element on the page. I
 
 
 **[[ Dotcom shell ]]** (1)
-- <a href="Dotcom-shell#:~:text=we%20should%20consider%20adding%3A%20Back%20to%20top%2C%20Scroll%20animations%2C%20Site%20feedback%2C%20Let's">...we should consider adding: Back to top, ***Scroll animations***, Site feedback, Let's</a>
+- <a href="Dotcom-shell#:~:text=Back%20to%20top%2C%20Scroll%20animations%2C%20Site%20feedback%2C%20Let's">Back to top, ***Scroll animations***, Site feedback, Let's</a>
 
 
 <br />
@@ -34,6 +38,7 @@ The scroll animations utility can be attached to any HTML element on the page. I
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -46,4 +51,5 @@ The scroll animations utility can be attached to any HTML element on the page. I
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

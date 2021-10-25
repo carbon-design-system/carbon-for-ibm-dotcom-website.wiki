@@ -2,7 +2,8 @@
 `UI component`
 <!-- category end -->
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png) Need to break this work down
+> ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png)
+> Need to break this work down
 
 ![image](https://user-images.githubusercontent.com/3793636/119056373-36c15080-b990-11eb-8212-129488785554.png)
 
@@ -34,14 +35,15 @@
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (2)</summary><br />
+  <summary><strong>Back links</strong> (3)</summary><br />
 
 
-**[[ Dotcom shell ]]** (1)
-- <a href="Dotcom-shell#:~:text=This%20component%20is%20used%20as%20is%2C%20so%20check%20out%20Masthead%20for%20how%20to%20use">...This component is used as is, so check out ***Masthead*** for how to use</a>
+**[[ Dotcom shell ]]** (2)
+- <a href="Dotcom-shell#:~:text=Masthead%20for%20how%20to%20use">***Masthead*** for how to use</a>
+- <a href="Dotcom-shell#:~:text=See%20Masthead%20for%20more">See ***Masthead*** for more</a>
 
 **[[ Translation ]]** (1)
-- <a href="Translation#:~:text=used%20in%20the%20IBM.com%20library%20on%20things%20like%20the%20Masthead%20and">...used in the IBM.com library on things like the ***Masthead*** and</a>
+- <a href="Translation#:~:text=on%20things%20like%20the%20Masthead%20and">on things like the ***Masthead*** and</a>
 
 
 <br />
@@ -49,6 +51,7 @@
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -61,4 +64,5 @@
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

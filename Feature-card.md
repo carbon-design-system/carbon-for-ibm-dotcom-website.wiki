@@ -2,7 +2,9 @@
 `UI component`
 <!-- category end -->
 
-The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is slightly larger in nature, and is designed to stand out and to emphasize a particular call to action.
+The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is
+slightly larger in nature, and is designed to stand out and to emphasize a
+particular call to action.
 
 ![image](https://user-images.githubusercontent.com/3793636/119055741-2e1c4a80-b98f-11eb-8a72-120b915e9dfd.png)
 
@@ -39,13 +41,13 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 
 **[[ CTA ]]** (2)
 - <a href="CTA#:~:text=%7C%20Set%20the%20data%20model%20and%20component%20to%20use%3A%20Feature%20card">...| Set the data model and component to use: ***Feature card***</a>
-- <a href="CTA#:~:text=See%20Feature%20card">...See ***Feature card***</a>
+- <a href="CTA#:~:text=See%20Feature%20card">See ***Feature card***</a>
 
 **[[ Content block media ]]** (1)
-- <a href="Content-block-media#:~:text=group%20simple%2C%20and%20ends%20with%20an%20optional%20Feature%20card%20CTA">...group simple, and ends with an optional ***Feature card*** CTA</a>
+- <a href="Content-block-media#:~:text=Feature%20card%20CTA">***Feature card*** CTA</a>
 
 **[[ Feature section ]]** (1)
-- <a href="Feature-section#:~:text=presents%20content%20and%20a%20CTA%20using%20a%20static%20Feature%20card%20allowing%20for%20this%20component%20to%20stand%20out%20with">...presents content and a CTA using a static ***Feature card*** allowing for this component to stand out with...</a>
+- <a href="Feature-section#:~:text=and%20a%20CTA%20using%20a%20static%20Feature%20card%20allowing%20for">and a CTA using a static ***Feature card*** allowing for</a>
 
 
 <br />
@@ -53,6 +55,7 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -65,4 +68,5 @@ The [[Feature card]] component decorates [[Card]]. This [[Card]] variation is sl
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

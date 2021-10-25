@@ -2,7 +2,8 @@
 `Layout component`
 <!-- category end -->
 
-[[Tabs extended media]] depends on the [[Tabs extended]] component and structures its content using the [[Content item horizontal]] component.
+[[Tabs extended media]] depends on the [[Tabs extended]] component and
+structures its content using the [[Content item horizontal]] component.
 
 ![image](https://user-images.githubusercontent.com/3793636/119085569-9b4cd180-b9c9-11eb-90bc-0edac990d8a5.png)
 
@@ -29,7 +30,7 @@
 
 
 **[[ Tabs extended ]]** (1)
-- <a href="Tabs-extended#:~:text=it%20from%20content%20to%20another%20component%20as%20seen%20in%20Tabs%20extended%20media.%20The%20children%20are%20shared%20across%20the%20Carbon">...it from content to another component as seen in ***Tabs extended media***. The children are shared across the Carbon...</a>
+- <a href="Tabs-extended#:~:text=as%20seen%20in%20Tabs%20extended%20media.%20The%20children%20are%20shared%20across">as seen in ***Tabs extended media***. The children are shared across</a>
 
 
 <br />
@@ -37,6 +38,7 @@
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -49,4 +51,5 @@
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

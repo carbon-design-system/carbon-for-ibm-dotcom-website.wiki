@@ -2,7 +2,8 @@
 `Layout component`
 <!-- category end -->
 
-The [[Lead space]] is a top-level component section that appears at the beginning of a page. 
+The [[Lead space]] is a top-level component section that appears at the
+beginning of a page.
 
 ![image](https://user-images.githubusercontent.com/3793636/119085174-da2e5780-b9c8-11eb-83f4-556226ebf683.png)
 
@@ -30,7 +31,7 @@ The [[Lead space]] is a top-level component section that appears at the beginnin
 
 
 **[[ Card section offset ]]** (1)
-- <a href="Card-section-offset#:~:text=provides%20a%20visual%20break%20in%20content%20similar%20to%20a%20Lead%20space%20featuring%20additional%20resources%20via%20a%20CTA%2C">...provides a visual break in content similar to a ***Lead space*** featuring additional resources via a CTA,...</a>
+- <a href="Card-section-offset#:~:text=provides%20a%20visual%20break%20in%20content%20similar%20to%20a%20Lead%20space">...provides a visual break in content similar to a ***Lead space***</a>
 
 **[[ Writing functional specs ]]** (1)
 - <a href="Writing-functional-specs#:~:text=using%20different%20sizing%20options%20in%20something%20like%20Lead%20space">...using different sizing options in something like ***Lead space***</a>
@@ -41,6 +42,7 @@ The [[Lead space]] is a top-level component section that appears at the beginnin
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -53,4 +55,5 @@ The [[Lead space]] is a top-level component section that appears at the beginnin
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

@@ -2,7 +2,9 @@
 `Layout component`
 <!-- category end -->
 
-The [[Content group simple]] is a decorator of the [[Content group]], which includes an optional media item ([[Image with caption]] or [[Video]]) and [[Content item]]s within the children container. 
+The [[Content group simple]] is a decorator of the [[Content group]], which
+includes an optional media item ([[Image with caption]] or [[Video]]) and
+[[Content item]]s within the children container.
 
 ![image](https://user-images.githubusercontent.com/3793636/119083135-034ce900-b9c5-11eb-9903-b6459e52e037.png)
 
@@ -41,7 +43,7 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 
 
 **[[ Content block media ]]** (1)
-- <a href="Content-block-media#:~:text=Content%20block%2C%20which%20includes%20a%20number%20of%20Content%20group%20simple%2C%20and%20ends%20with%20an%20optional%20Feature%20card">...Content block, which includes a number of ***Content group simple***, and ends with an optional Feature card...</a>
+- <a href="Content-block-media#:~:text=a%20number%20of%20Content%20group%20simple%2C%20and%20ends%20with%20an">a number of ***Content group simple***, and ends with an</a>
 
 
 <br />
@@ -49,6 +51,7 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -61,4 +64,5 @@ The [[Content group simple]] is a decorator of the [[Content group]], which incl
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

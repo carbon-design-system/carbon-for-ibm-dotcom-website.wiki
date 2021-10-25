@@ -2,7 +2,8 @@
 `UI component`
 <!-- category end -->
 
-The [[Tag group]] is a component that is utilized within IBM.com for grouping two or more tag components together within a wrapping list.
+The [[Tag group]] is a component that is utilized within IBM.com for grouping
+two or more tag components together within a wrapping list.
 
 ![image](https://user-images.githubusercontent.com/3793636/119056953-370e1b80-b991-11eb-8abb-e5d4dab413e8.png)
 
@@ -39,6 +40,7 @@ The [[Tag group]] is a component that is utilized within IBM.com for grouping tw
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -51,4 +53,5 @@ The [[Tag group]] is a component that is utilized within IBM.com for grouping tw
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

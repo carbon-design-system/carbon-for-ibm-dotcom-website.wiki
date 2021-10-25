@@ -2,7 +2,9 @@
 `Layout component`
 <!-- category end -->
 
-The content group banners works as a subtle break for an announcement or callout, or it also can be used to sprinkle additional related call to actions throughout the page.
+The content group banners works as a subtle break for an announcement or
+callout, or it also can be used to sprinkle additional related call to actions
+throughout the page.
 
 ![image](https://user-images.githubusercontent.com/3793636/119082943-aea96e00-b9c4-11eb-8605-19e2237d9e2e.png)
 
@@ -29,6 +31,7 @@ The content group banners works as a subtle break for an announcement or callout
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -41,4 +44,5 @@ The content group banners works as a subtle break for an announcement or callout
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

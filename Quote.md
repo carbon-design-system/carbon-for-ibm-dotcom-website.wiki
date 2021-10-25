@@ -2,7 +2,9 @@
 `UI component`
 <!-- category end -->
 
-This [[Quote]] is a block level component meant to share a snippet of something someone said. This format is a freestanding quote. It hangs the quotations marks, and has different options to handle translations.
+This [[Quote]] is a block level component meant to share a snippet of something
+someone said. This format is a freestanding quote. It hangs the quotations
+marks, and has different options to handle translations.
 
 ![image](https://user-images.githubusercontent.com/3793636/119056706-c49d3b80-b990-11eb-8bb0-d899a93f5ca9.png)
 
@@ -37,9 +39,9 @@ This [[Quote]] is a block level component meant to share a snippet of something 
 
 
 **[[ Callout quote ]]** (3)
-- <a href="Callout-quote#:~:text=person%20by%20decorating%20both%20the%20Callout%2C%20and%20Quote">...person by decorating both the Callout, and ***Quote***</a>
+- <a href="Callout-quote#:~:text=decorating%20both%20the%20Callout%2C%20and%20Quote">decorating both the Callout, and ***Quote***</a>
 - <a href="Callout-quote#:~:text=Quote%20is%20used%20in%20an%20un-limiting%20fashion.%20The%20only">***Quote*** is used in an un-limiting fashion. The only...</a>
-- <a href="Callout-quote#:~:text=See%20Quote%20for%20more">...See ***Quote*** for more</a>
+- <a href="Callout-quote#:~:text=See%20Quote%20for%20more">See ***Quote*** for more</a>
 
 
 <br />
@@ -47,6 +49,7 @@ This [[Quote]] is a block level component meant to share a snippet of something 
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -59,4 +62,5 @@ This [[Quote]] is a block level component meant to share a snippet of something 
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

@@ -2,7 +2,8 @@
 `Layout component`
 <!-- category end -->
 
-The [[Lead space block]] is a decorator component and consists of an H1 above a [[Content block]]. 
+The [[Lead space block]] is a decorator component and consists of an H1 above a
+[[Content block]].
 
 ![image](https://user-images.githubusercontent.com/3793636/119085117-b2d78a80-b9c8-11eb-80fe-c302f117c30f.png)
 
@@ -40,7 +41,7 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 
 
 **[[ Lead space search ]]** (1)
-- <a href="Lead-space-search#:~:text=our%20other%20Lead%20space%20components.%20It%20combines%20the%20Lead%20space%20block%2C%20and%20the%20search%20typeahead%20components%20to">...our other Lead space components. It combines the ***Lead space block***, and the search typeahead components to...</a>
+- <a href="Lead-space-search#:~:text=It%20combines%20the%20Lead%20space%20block%2C%20and%20the%20search">It combines the ***Lead space block***, and the search</a>
 
 
 <br />
@@ -48,6 +49,7 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -60,4 +62,5 @@ The [[Lead space block]] is a decorator component and consists of an H1 above a 
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

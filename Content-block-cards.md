@@ -2,7 +2,8 @@
 `Layout component`
 <!-- category end -->
 
-[[Content block cards]] is a decorator block component that allows adopters to display the [[Card group]] inside the [[Content block]] children container.
+[[Content block cards]] is a decorator block component that allows adopters to
+display the [[Card group]] inside the [[Content block]] children container.
 
 ![image](https://user-images.githubusercontent.com/3793636/119081429-8b30f400-b9c1-11eb-8db0-33de8299b1e9.png)
 
@@ -38,7 +39,7 @@
 
 
 **[[ Content block card static ]]** (1)
-- <a href="Content-block-card-static#:~:text=static%20is%20an%20experimental%20component%20extending%20Content%20block%20cards%20and%20adding%20to">...static is an experimental component extending ***Content block cards*** and adding to</a>
+- <a href="Content-block-card-static#:~:text=Content%20block%20cards%20and%20adding%20to">***Content block cards*** and adding to</a>
 
 
 <br />
@@ -46,6 +47,7 @@
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -58,4 +60,5 @@
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

@@ -2,8 +2,10 @@
 `UI component`
 <!-- category end -->
 
-The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resources)]</sup> to play video either on page or in [[Lightbox media viewer]]. Video allows custom override of all content returned by the [[Video service]] except video duration.
-
+The [[Video]] component utilizes the embeddable Kaltura player
+<sup>[[r2](#resources)]</sup> to play video either on page or in [[Lightbox media viewer]].
+Video allows custom override of all content returned by the [[Video service]]
+except video duration.
 
 ![video-inline](https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/f12785fc-4133-4ac0-a959-4c5fb2fdfa0b)
 
@@ -60,20 +62,20 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 
 **[[ CTA ]]** (1)
-- <a href="CTA#:~:text=within%20the%20Lightbox%20media%20viewer%20to%20play%20the%20Video">...within the Lightbox media viewer to play the ***Video***</a>
+- <a href="CTA#:~:text=media%20viewer%20to%20play%20the%20Video">media viewer to play the ***Video***</a>
 
 **[[ Content block simple ]]** (1)
-- <a href="Content-block-simple#:~:text=optional%20media%20(Image%20with%20caption%20or%20Video)%20and%20ends%20with%20a">...optional media (Image with caption or ***Video***) and ends with a</a>
+- <a href="Content-block-simple#:~:text=Video)%20and%20ends%20with%20a">***Video***) and ends with a</a>
 
 **[[ Content group simple ]]** (1)
-- <a href="Content-group-simple#:~:text=optional%20media%20item%20(Image%20with%20caption%20or%20Video)%20and%20Content%20items%20within%20the%20children">...optional media item (Image with caption or ***Video***) and Content items within the children...</a>
+- <a href="Content-group-simple#:~:text=optional%20media%20item%20(Image%20with%20caption%20or%20Video)">...optional media item (Image with caption or ***Video***)</a>
 
 **[[ Content item ]]** (2)
-- <a href="Content-item#:~:text=option%20to%20use%20either%20Image%20with%20caption%20or%20Video">...option to use either Image with caption or ***Video***</a>
-- <a href="Content-item#:~:text=See%20Video%20for%20more">...See ***Video*** for more</a>
+- <a href="Content-item#:~:text=Video">***Video***</a>
+- <a href="Content-item#:~:text=See%20Video%20for%20more">See ***Video*** for more</a>
 
 **[[ Content section ]]** (1)
-- <a href="Content-section#:~:text=See%20Video%20for%20more">...See ***Video*** for more</a>
+- <a href="Content-section#:~:text=See%20Video%20for%20more">See ***Video*** for more</a>
 
 **[[ Lightbox media viewer ]]** (4)
 - <a href="Lightbox-media-viewer#:~:text=an%20Image%20or%20Video%20depending%20on%20what%20the%20adopters">an Image or ***Video*** depending on what the adopters</a>
@@ -87,6 +89,7 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -98,51 +101,53 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 <hr width="40%" />
 
-
 ### 1. Caption
+
 `optional` `string`
 
 ###### Logic
 
-| | Condition | Description |
-|:--- |:--------- |:----------- |
-| `1.1` | `undefined (default)` |Caption prefilled by [[Video service]]'s provided name. |
-| `1.2` | `String` provided | Adding a custom caption overrides the API call. |
+|       | Condition             | Description                                             |
+| :---- | :-------------------- | :------------------------------------------------------ |
+| `1.1` | `undefined (default)` | Caption prefilled by [[Video service]]'s provided name. |
+| `1.2` | `String` provided     | Adding a custom caption overrides the API call.         |
 
-> Duration is appended after string of text in parenthesis. (e.g. `caption string (duration)`)
+> Duration is appended after string of text in parenthesis. (e.g.
+> `caption string (duration)`)
 
 <br />[Back to top](#wiki-wrapper)<br /><br /><br />
 
 ### 2. Poster image
+
 `required` `component`
 
 ###### Logic
 
-| | Condition | Description |
-|:--- |:--------- |:----------- |
+|       | Condition             | Description                                                                                         |
+| :---- | :-------------------- | :-------------------------------------------------------------------------------------------------- |
 | `2.1` | `undefined (default)` | Poster [[Image]] <sup>[[2](#2-poster-image)]</sup> prefilled by [[Video service]]'s provided image. |
-| `2.1` | [[Image]] | Adding a custom Poster [[Image]] <sup>[[2](#2-poster-image)]</sup> overrides the API call. |
+| `2.1` | [[Image]]             | Adding a custom Poster [[Image]] <sup>[[2](#2-poster-image)]</sup> overrides the API call.          |
 
 ###### Events
 
-| | Events | Description |
-|:--- |:------ |:----------- |
-| `2.3` | `onClick` | Plays video when clicked |  
-
+|       | Events    | Description              |
+| :---- | :-------- | :----------------------- |
+| `2.3` | `onClick` | Plays video when clicked |
 
 ###### Properties & values
 
-| | Name | Description |
-|:-- |:----- |:----- |
-| `2.4` | `playing-mode` | `Inline (default)` replaces Poster [[Image]] <sup>[[2](#2-poster-image)]</sup>.<br /> `Lightbox` opens [[Lightbox media viewer]] <sup>[[3](#3-lightbox-media-viewer)]</sup>. |  
-| `2.5` | `aspect-ratio` | `16x9 (default)`, `9x16`, `2x1`, `1x2`, `4x3`, `3x4`, `1x1` |
+|       | Name           | Description                                                                                                                                                                  |
+| :---- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `2.4` | `playing-mode` | `Inline (default)` replaces Poster [[Image]] <sup>[[2](#2-poster-image)]</sup>.<br /> `Lightbox` opens [[Lightbox media viewer]] <sup>[[3](#3-lightbox-media-viewer)]</sup>. |
+| `2.5` | `aspect-ratio` | `16x9 (default)`, `9x16`, `2x1`, `1x2`, `4x3`, `3x4`, `1x1`                                                                                                                  |
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See [[Image]] for more information.
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See [[Image]] for more information.
 
 <br />[Back to top](#wiki-wrapper)<br /><br /><br />
 
-
 ### 3. Lightbox media viewer
+
 `optional` `component`
 
 <img src="https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/34415287-2c8a-486e-98e5-a2d26cc47f12" width="400px" />
@@ -153,10 +158,9 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 ##### Logic
 
-| | Condition | Description |
-|:-- |:--------- |:----------- |
+|         | Condition            | Description                                                          |
+| :------ | :------------------- | :------------------------------------------------------------------- |
 | `3.A.2` | if `string` provided | Pass the `string` to [[Lightbox media viewer]] to override `heading` |
-
 
 #### 3.B Copy
 
@@ -164,11 +168,11 @@ The [[Video]] component utilizes the embeddable Kaltura player <sup>[[r2](#resou
 
 ##### Logic
 
-| | Condition | Description |
-|:-- |:--------- |:----------- |
+|         | Condition            | Description                                                       |
+| :------ | :------------------- | :---------------------------------------------------------------- |
 | `3.A.2` | if `string` provided | Pass the `string` to [[Lightbox media viewer]] to override `copy` |
 
-
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See [[Lightbox media viewer]] for more information.
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See [[Lightbox media viewer]] for more information.
 
 <br />[Back to top](#wiki-wrapper)<br /><br /><br />

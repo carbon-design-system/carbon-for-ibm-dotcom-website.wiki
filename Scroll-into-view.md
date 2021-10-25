@@ -2,7 +2,8 @@
 `Utility`
 <!-- category end -->
 
-The scroll into view utility tracks the viewable area within the browser window and knows when a given element on the page is within view..
+The scroll into view utility tracks the viewable area within the browser window
+and knows when a given element on the page is within view..
 
 <hr width="40%" />
 
@@ -32,6 +33,7 @@ The scroll into view utility tracks the viewable area within the browser window 
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -44,4 +46,5 @@ The scroll into view utility tracks the viewable area within the browser window 
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

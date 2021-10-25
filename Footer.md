@@ -2,7 +2,7 @@
 `UI component`
 <!-- category end -->
 
-The [[Footer]] is a component that appears at the bottom of every page. 
+The [[Footer]] is a component that appears at the bottom of every page.
 
 ![image](https://user-images.githubusercontent.com/3793636/119055799-44c2a180-b98f-11eb-8862-1a5f81050c15.png)
 
@@ -39,14 +39,15 @@ The [[Footer]] is a component that appears at the bottom of every page.
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (2)</summary><br />
+  <summary><strong>Back links</strong> (3)</summary><br />
 
 
-**[[ Dotcom shell ]]** (1)
-- <a href="Dotcom-shell#:~:text=This%20component%20is%20used%20as%20is%2C%20so%20check%20out%20Footer%20for%20how%20to%20use">...This component is used as is, so check out ***Footer*** for how to use</a>
+**[[ Dotcom shell ]]** (2)
+- <a href="Dotcom-shell#:~:text=is%2C%20so%20check%20out%20Footer%20for%20how%20to%20use">is, so check out ***Footer*** for how to use</a>
+- <a href="Dotcom-shell#:~:text=See%20Footer%20for%20more">See ***Footer*** for more</a>
 
 **[[ Translation ]]** (1)
-- <a href="Translation#:~:text=library%20on%20things%20like%20the%20Masthead%20and%20Footer">...library on things like the Masthead and ***Footer***</a>
+- <a href="Translation#:~:text=on%20things%20like%20the%20Masthead%20and%20Footer">on things like the Masthead and ***Footer***</a>
 
 
 <br />
@@ -54,11 +55,13 @@ The [[Footer]] is a component that appears at the bottom of every page.
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
 - r1: [Box folder](https://ibm.ent.box.com/folder/101562989787)
-- r2: [IBM logo](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/tree/master/packages/styles/icons/svg)
+- r2:
+  [IBM logo](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/tree/master/packages/styles/icons/svg)
 
 <br />
 </details>
@@ -67,4 +70,5 @@ The [[Footer]] is a component that appears at the bottom of every page.
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

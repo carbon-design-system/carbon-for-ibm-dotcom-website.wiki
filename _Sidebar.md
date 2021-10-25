@@ -1,7 +1,8 @@
-- [[Home]]  
+- [[Home]]
 - [[Resources]]
 
 ## Website guidelines
+
 <!-- categories start open="false" group="Design guideline drafts, Design office hours, Publishing guidelines" -->
 <details>
   <summary><strong>Publishing guidelines</strong> (6)</summary>
@@ -19,6 +20,7 @@
 <!-- categories end -->
 
 ## Functional specs
+
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
   <summary><strong>Layout component</strong> (37)</summary>
@@ -123,6 +125,7 @@
 <!-- categories end -->
 
 ## Additional components
+
 <!-- categories start open="false" group="Design only, Feature flag, Under construction, Carbon component" -->
 <details>
   <summary><strong>Carbon component</strong> (16)</summary>

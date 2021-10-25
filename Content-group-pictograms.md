@@ -2,7 +2,9 @@
 `Layout component`
 <!-- category end -->
 
-The [[Content group pictograms]] component can be used within a [[Content block]]. It includes [[Content group]] with any number of [[Pictogram item]]s nested.
+The [[Content group pictograms]] component can be used within a
+[[Content block]]. It includes [[Content group]] with any number of
+[[Pictogram item]]s nested.
 
 ![image](https://user-images.githubusercontent.com/3793636/119083061-e57f8400-b9c4-11eb-9dd5-7623e844a395.png)
 
@@ -37,6 +39,7 @@ The [[Content group pictograms]] component can be used within a [[Content block]
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -49,4 +52,5 @@ The [[Content group pictograms]] component can be used within a [[Content block]
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

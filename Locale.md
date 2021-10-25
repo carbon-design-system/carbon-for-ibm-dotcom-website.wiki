@@ -2,7 +2,9 @@
 `Service`
 <!-- category end -->
 
-The Locale service manages calls to the Region list API <sup>[[r2](#resources)]</sup> providing helpful methods to set and get the user’s current location for translation services.
+The Locale service manages calls to the Region list API
+<sup>[[r2](#resources)]</sup> providing helpful methods to set and get the
+user’s current location for translation services.
 
 <hr width="40%" />
 
@@ -36,6 +38,7 @@ The Locale service manages calls to the Region list API <sup>[[r2](#resources)]<
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -49,4 +52,5 @@ The Locale service manages calls to the Region list API <sup>[[r2](#resources)]<
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

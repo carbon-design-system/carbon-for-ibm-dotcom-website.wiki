@@ -2,9 +2,12 @@
 `UI component`
 <!-- category end -->
 
-The [[Masthead L0]] component is a required navigational pattern for IBM.com that displays consistently at the top of each page. It also includes search and profile services for IBM.com.
+The [[Masthead L0]] component is a required navigational pattern for IBM.com
+that displays consistently at the top of each page. It also includes search and
+profile services for IBM.com.
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png) Need to break this work down (e.g. [[navigation]], [[mobile menu]])
+> ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png)
+> Need to break this work down (e.g. [[navigation]], [[mobile menu]])
 
 ![image](https://user-images.githubusercontent.com/3793636/119056205-ec3fd400-b98f-11eb-90c0-b1bd558acf0d.png)
 
@@ -45,7 +48,7 @@ The [[Masthead L0]] component is a required navigational pattern for IBM.com tha
 
 
 **[[ Mega menu ]]** (1)
-- <a href="Mega-menu#:~:text=is%20a%20component%20that%20is%20used%20in%20tandem%20with%20the%20Masthead%20L0%20to%20help%20customers%20navigate%20throughout%20the">...is a component that is used in tandem with the ***Masthead L0*** to help customers navigate throughout the...</a>
+- <a href="Mega-menu#:~:text=is%20a%20component%20that%20is%20used%20in%20tandem%20with%20the%20Masthead%20L0">...is a component that is used in tandem with the ***Masthead L0***</a>
 
 
 <br />
@@ -53,6 +56,7 @@ The [[Masthead L0]] component is a required navigational pattern for IBM.com tha
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -65,4 +69,5 @@ The [[Masthead L0]] component is a required navigational pattern for IBM.com tha
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

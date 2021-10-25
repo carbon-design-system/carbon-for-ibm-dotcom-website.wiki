@@ -2,7 +2,9 @@
 `Layout component`
 <!-- category end -->
 
-The [[Content block mixed groups]] component leverages the [[Content block]] as the overall container, and allows only a few opinionated group level components to be included.
+The [[Content block mixed groups]] component leverages the [[Content block]] as
+the overall container, and allows only a few opinionated group level components
+to be included.
 
 ![image](https://user-images.githubusercontent.com/3793636/119081943-ae0fd800-b9c2-11eb-9d24-05ad185cc2b9.png)
 
@@ -30,6 +32,7 @@ The [[Content block mixed groups]] component leverages the [[Content block]] as 
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -42,4 +45,5 @@ The [[Content block mixed groups]] component leverages the [[Content block]] as 
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details

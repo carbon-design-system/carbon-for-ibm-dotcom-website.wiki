@@ -2,7 +2,8 @@
 `UI component`
 <!-- category end -->
 
-The [[Pictogram item]] is a component which distinguishably includes a [[Carbon pictograms]], and a heading, copy, and link via the [[Content item]].
+The [[Pictogram item]] is a component which distinguishably includes a
+[[Carbon pictograms]], and a heading, copy, and link via the [[Content item]].
 
 ![image](https://user-images.githubusercontent.com/3793636/119056505-6a03df80-b990-11eb-8323-9c26616afd91.png)
 
@@ -38,7 +39,7 @@ The [[Pictogram item]] is a component which distinguishably includes a [[Carbon 
 
 
 **[[ Content group pictograms ]]** (1)
-- <a href="Content-group-pictograms#:~:text=It%20includes%20Content%20group%20with%20any%20number%20of%20Pictogram%20items">...It includes Content group with any number of ***Pictogram item***s</a>
+- <a href="Content-group-pictograms#:~:text=Pictogram%20items">***Pictogram item***s</a>
 
 
 <br />
@@ -46,6 +47,7 @@ The [[Pictogram item]] is a component which distinguishably includes a [[Carbon 
 <!-- backlinks end -->
 
 <a name="resources"></a>
+
 <details open="true">
   <summary><strong>Resources</strong></summary><br />
 
@@ -58,4 +60,5 @@ The [[Pictogram item]] is a component which distinguishably includes a [[Carbon 
 
 <br />
 
-> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)  See box folder <sup>[[r1](#resources)]</sup> for more details
+> ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
+> See box folder <sup>[[r1](#resources)]</sup> for more details
