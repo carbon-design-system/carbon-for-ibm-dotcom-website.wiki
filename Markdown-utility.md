@@ -41,7 +41,7 @@ strips out extraneous `HTML` tags.
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (7)</summary><br />
+  <summary><strong>Back links</strong> (8)</summary><br />
 
 
 **[[ Content block ]]** (2)
@@ -51,6 +51,9 @@ strips out extraneous `HTML` tags.
 **[[ Content group ]]** (2)
 - <a href="Content-group#:~:text=optional%20%60String%60%20of%20text%20formatted%20using%20the%20Markdown%20utility.">optional `String` of text formatted using the ***Markdown utility***.</a>
 - <a href="Content-group#:~:text=See%20Markdown%20utility%20for%20more">See ***Markdown utility*** for more</a>
+
+**[[ Content item horizontal ]]** (1)
+- <a href="Content-item-horizontal#:~:text=See%20Markdown%20utility%20for%20more">See ***Markdown utility*** for more</a>
 
 **[[ Content item ]]** (2)
 - <a href="Content-item#:~:text=optional%20%60String%60%20of%20text%20formatted%20using%20the%20Markdown%20utility.">optional `String` of text formatted using the ***Markdown utility***.</a>

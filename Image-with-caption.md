@@ -55,7 +55,7 @@ the image.
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (4)</summary><br />
+  <summary><strong>Back links</strong> (5)</summary><br />
 
 
 **[[ Content block simple ]]** (1)
@@ -63,6 +63,9 @@ the image.
 
 **[[ Content group simple ]]** (1)
 - <a href="Content-group-simple#:~:text=an%20optional%20media%20item%20(Image%20with%20caption%20or%20Video)">an optional media item (***Image with caption*** or Video)</a>
+
+**[[ Content item horizontal ]]** (1)
+- <a href="Content-item-horizontal#:~:text=media%20here%20is%20can%20be%20an%20Image%20with%20caption%20or%20a">media here is can be an ***Image with caption*** or a</a>
 
 **[[ Content item ]]** (2)
 - <a href="Content-item#:~:text=the%20adopter%20with%20option%20to%20use%20either%20Image%20with%20caption">the adopter with option to use either ***Image with caption***</a>

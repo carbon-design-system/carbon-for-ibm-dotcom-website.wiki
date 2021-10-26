@@ -67,7 +67,7 @@ page's hierarchy.
 - <a href="Content-group-simple#:~:text=Content%20items%20within%20the%20children">***Content item***s within the children</a>
 
 **[[ Content item horizontal ]]** (1)
-- <a href="Content-item-horizontal#:~:text=component%20is%20not%20technically%20related%20to%20the%20core%20Content%20item">...component is not technically related to the core ***Content item***</a>
+- <a href="Content-item-horizontal#:~:text=component%20is%20technically%20not%20related%20to%20the%20core%20Content%20item">...component is technically not related to the core ***Content item***</a>
 
 **[[ Content section ]]** (1)
 - <a href="Content-section#:~:text=consider%20replacing%20heading%2C%20copy%2C%20and%20CTA%20with%20a%20Content%20item">...consider replacing heading, copy, and CTA with a ***Content item***</a>

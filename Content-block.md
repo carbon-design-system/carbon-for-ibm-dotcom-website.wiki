@@ -64,7 +64,7 @@ providing you with more flexibility.
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (15)</summary><br />
+  <summary><strong>Back links</strong> (18)</summary><br />
 
 
 **[[ CTA ]]** (1)
@@ -75,6 +75,11 @@ providing you with more flexibility.
 
 **[[ Content block cards ]]** (1)
 - <a href="Content-block-cards#:~:text=the%20Card%20group%20inside%20the%20Content%20block%20children">the Card group inside the ***Content block*** children</a>
+
+**[[ Content block horizontal ]]** (3)
+- <a href="Content-block-horizontal#:~:text=Content%20block%20provides%20us%20the%20visual%20consistency%20of%20our%20other">***Content block*** provides us the visual consistency of our other...</a>
+- <a href="Content-block-horizontal#:~:text=See%20Content%20block%20for%20more">See ***Content block*** for more</a>
+- <a href="Content-block-horizontal#:~:text=or%20more_**%20within%20the%20Content%20block">or more_** within the ***Content block***</a>
 
 **[[ Content block media ]]** (1)
 - <a href="Content-block-media#:~:text=Content%20block%20media%20is%20a%20decorator%20of%20the%20Content%20block%2C">...Content block media is a decorator of the ***Content block***,</a>

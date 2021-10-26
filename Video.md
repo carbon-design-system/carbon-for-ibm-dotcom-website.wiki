@@ -41,12 +41,13 @@ except video duration.
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (7)</summary><br />
+  <summary><strong>Used by</strong> (8)</summary><br />
 
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
+ - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
  - [[ Lightbox media viewer ]]
@@ -58,7 +59,7 @@ except video duration.
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (10)</summary><br />
+  <summary><strong>Back links</strong> (12)</summary><br />
 
 
 **[[ CTA ]]** (1)
@@ -69,6 +70,10 @@ except video duration.
 
 **[[ Content group simple ]]** (1)
 - <a href="Content-group-simple#:~:text=optional%20media%20item%20(Image%20with%20caption%20or%20Video)">...optional media item (Image with caption or ***Video***)</a>
+
+**[[ Content item horizontal ]]** (2)
+- <a href="Content-item-horizontal#:~:text=here%20is%20can%20be%20an%20Image%20with%20caption%20or%20a%20Video">...here is can be an Image with caption or a ***Video***</a>
+- <a href="Content-item-horizontal#:~:text=See%20Image%20with%20media%20and%20Video%20for%20more">See Image with media and ***Video*** for more</a>
 
 **[[ Content item ]]** (2)
 - <a href="Content-item#:~:text=Video">***Video***</a>

@@ -108,7 +108,7 @@ limit the number of options for a specific pattern.
 - <a href="Content-group#:~:text=See%20CTA%20for%20more">See ***CTA*** for more</a>
 
 **[[ Content item horizontal ]]** (1)
-- <a href="Content-item-horizontal#:~:text=CTA">***CTA***</a>
+- <a href="Content-item-horizontal#:~:text=CTAs%20in%20a%20horizontally-distributed%20column">***CTA***s in a horizontally-distributed column</a>
 
 **[[ Content item ]]** (3)
 - <a href="Content-item#:~:text=CTA.%20Because%20of%20its%20type%20size%20and%20spacing%20it%20is">***CTA***. Because of its type size and spacing it is...</a>

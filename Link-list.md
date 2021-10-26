@@ -40,11 +40,15 @@ side of a main [[Content block]].
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (2)</summary><br />
+  <summary><strong>Back links</strong> (4)</summary><br />
 
 
 **[[ CTA block ]]** (1)
 - <a href="CTA-block#:~:text=item%20or%20the%20Link%20list">item or the ***Link list***</a>
+
+**[[ Content item horizontal ]]** (2)
+- <a href="Content-item-horizontal#:~:text=Link%20list%20is%20used%20here%20to%20display">***Link list*** is used here to display</a>
+- <a href="Content-item-horizontal#:~:text=See%20Link%20list%20for%20more">See ***Link list*** for more</a>
 
 **[[ Link list section ]]** (1)
 - <a href="Link-list-section#:~:text=Link%20list%20component%2C%20but%20expands%20its%20emphasis%20to%20the">***Link list*** component, but expands its emphasis to the...</a>
