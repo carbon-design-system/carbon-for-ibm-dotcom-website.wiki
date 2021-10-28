@@ -31,8 +31,8 @@ to show these actions including via a primary [[Carbon button]], list of
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ CTA section ]]
  - [[ Content block headlines ]]
+ - [[ CTA section ]]
 
 
 <br />

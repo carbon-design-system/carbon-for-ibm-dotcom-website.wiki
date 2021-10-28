@@ -44,8 +44,8 @@ except video duration.
   <summary><strong>Used by</strong> (8)</summary><br />
 
  - [[ CTA block ]]
- - [[ Content block segmented ]]
  - [[ Content block simple ]]
+ - [[ Content block segmented ]]
  - [[ Content group simple ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
