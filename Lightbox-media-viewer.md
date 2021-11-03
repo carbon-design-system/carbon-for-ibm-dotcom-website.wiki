@@ -45,9 +45,9 @@ in detail.
 <details>
   <summary><strong>Used by</strong> (4)</summary><br />
 
+ - [[ Card ]]
  - [[ CTA ]]
  - [[ Image with caption ]]
- - [[ Card ]]
  - [[ Video ]]
 
 
