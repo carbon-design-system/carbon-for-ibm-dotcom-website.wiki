@@ -1,9 +1,9 @@
 `Core` <!-- category start -->
-`Layout component`
+`Utility`
 <!-- category end -->
 
 The Layout core component helps us to layout our different components with a
-more standard approach using Carbon’s 2x grid <sup>[[r2](#resources)]</sup> and
+more standard approach using Carbon’s 2x grid <sup>[r2](#resources)</sup> and
 pre-approved layout types.
 
 <hr width="40%" />
@@ -54,13 +54,13 @@ pre-approved layout types.
 - <a href="Callout#:~:text=Should%20there%20be%20a%20dependency%20added%20for%20Layout%20with%20new">Should there be a dependency added for ***Layout*** with new</a>
 
 **[[ Content block ]]** (4)
-- <a href="Content-block#:~:text=%7C%20If%20aside%20is%20true%20and%20contains%20children%20then%20Layout%20%3Csup%3E5.3%5D(%2353-layout)%5D%3C%2Fsup%3E%20is%20used%20to%20wrap">...| If aside is true and contains children then ***Layout*** <sup>5.3](#53-layout)]</sup> is used to wrap...</a>
-- <a href="Content-block#:~:text=aside%20is%20not%20provided%20or%20missing%20children%20than%20Layout%20%3Csup%3E5.3%5D(%2353-layout)%5D%3C%2Fsup%3E%20is%20NOT%20included.">...aside is not provided or missing children than ***Layout*** <sup>5.3](#53-layout)]</sup> is NOT included....</a>
-- <a href="Content-block#:~:text=rendered%20the%20Layout%20component%20helps%20lay%20the%20main%20content%20and%20the">rendered the ***Layout*** component helps lay the main content and the...</a>
+- <a href="Content-block#:~:text=%7C%20If%20aside%20is%20true%20and%20contains%20children%20then%20Layout%20%3Csup%3E%5B5.3%5D(%2353-layout)%3C%2Fsup%3E%20is%20used%20to%20wrap">...| If aside is true and contains children then ***Layout*** <sup>[5.3](#53-layout)</sup> is used to wrap...</a>
+- <a href="Content-block#:~:text=aside%20is%20not%20provided%20or%20missing%20children%20than%20Layout%20%3Csup%3E%5B5.3%5D(%2353-layout)%3C%2Fsup%3E%20is%20NOT%20included.">...aside is not provided or missing children than ***Layout*** <sup>[5.3](#53-layout)</sup> is NOT included.</a>
+- <a href="Content-block#:~:text=rendered%2C%20the%20Layout%20utility%20helps%20lay%20the%20main%20content%20and%20the">rendered, the ***Layout*** utility helps lay the main content and the</a>
 - <a href="Content-block#:~:text=See%20Layout%20for%20more">See ***Layout*** for more</a>
 
 **[[ Content section ]]** (3)
-- <a href="Content-section#:~:text=_When%20nesting%20children%20use%20with%20the%20Layout%20component's%20%608-4%60%20and">_When nesting children use with the ***Layout*** component's `8-4` and</a>
+- <a href="Content-section#:~:text=_When%20nesting%20children%20use%20with%20the%20Layout%20utility's%20%608-4%60%20and">_When nesting children use with the ***Layout*** utility's `8-4` and</a>
 - <a href="Content-section#:~:text=Content%20Section%20uses%20the%20Layout%20core%20component%20to%20position">Content Section uses the ***Layout*** core component to position</a>
 - <a href="Content-section#:~:text=content%20in%20the%20expected%20column%20layout.%20Refer%20to%20Layout">...content in the expected column layout. Refer to ***Layout***</a>
 

@@ -41,7 +41,7 @@ environments.
 
 
 **[[ Lightbox media viewer ]]** (2)
-- <a href="Lightbox-media-viewer#:~:text=Expressive%20modal%20wraps%20the">***Expressive modal*** wraps the</a>
+- <a href="Lightbox-media-viewer#:~:text=Expressive%20modal%20wraps%20the%20Viewer%20%3Csup%3E%5B2%5D(%232-viewer)%3C%2Fsup%3E">***Expressive modal*** wraps the Viewer <sup>[2](#2-viewer)</sup></a>
 - <a href="Lightbox-media-viewer#:~:text=See%20Expressive%20modal%20for%20more">See ***Expressive modal*** for more</a>
 
 
@@ -64,4 +64,4 @@ environments.
 <br />
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
-> See box folder <sup>[[r1](#resources)]</sup> for more details
+> See box folder <sup>[r1](#resources)</sup> for more details

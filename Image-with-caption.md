@@ -55,7 +55,7 @@ the image.
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (5)</summary><br />
+  <summary><strong>Back links</strong> (6)</summary><br />
 
 
 **[[ Content block simple ]]** (1)
@@ -64,8 +64,9 @@ the image.
 **[[ Content group simple ]]** (1)
 - <a href="Content-group-simple#:~:text=an%20optional%20media%20item%20(Image%20with%20caption%20or%20Video)">an optional media item (***Image with caption*** or Video)</a>
 
-**[[ Content item horizontal ]]** (1)
+**[[ Content item horizontal ]]** (2)
 - <a href="Content-item-horizontal#:~:text=media%20here%20is%20can%20be%20an%20Image%20with%20caption%20or%20a">media here is can be an ***Image with caption*** or a</a>
+- <a href="Content-item-horizontal#:~:text=See%20Image%20with%20caption%20and%20Video%20for%20more">See ***Image with caption*** and Video for more</a>
 
 **[[ Content item ]]** (2)
 - <a href="Content-item#:~:text=the%20adopter%20with%20option%20to%20use%20either%20Image%20with%20caption">the adopter with option to use either ***Image with caption***</a>
@@ -96,15 +97,15 @@ the image.
 
 ###### Events
 
-|         | event              | description                                                                                                                      |
-| :------ | :----------------- | :------------------------------------------------------------------------------------------------------------------------------- |
-| `1.0.1` | `onClick && 4.0.2` | Launches the [[Lightbox media viewer]] <sup>[[4](#4-lightbox-media-viewer)]</sup> if enabled. The whole image area is clickable. |
+|         | event              | description                                                                                                                    |
+| :------ | :----------------- | :----------------------------------------------------------------------------------------------------------------------------- |
+| `1.0.1` | `onClick && 4.0.2` | Launches the [[Lightbox media viewer]] <sup>[4](#4-lightbox-media-viewer)</sup> if enabled. The whole image area is clickable. |
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
 > See [[Image]] for more details
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
-> See design specs <sup>[[r1](#resources)]</sup> for visual states
+> See design specs <sup>[r1](#resources)</sup> for visual states
 
 <br />[Back to top](#wiki-wrapper)<br /><br /><br />
 
@@ -116,16 +117,16 @@ A short descriptive text that lives below the image.
 
 ###### Logic
 
-|         | condition | description                                                                                                 |
-| :------ | :-------- | :---------------------------------------------------------------------------------------------------------- |
-| `2.0.1` | `4.0.2`   | String of text is passed to [[Lightbox media viewer]]'s' <sup>[[4](#4-lightbox-media-viewer)]</sup> heading |
+|         | condition | description                                                                                               |
+| :------ | :-------- | :-------------------------------------------------------------------------------------------------------- |
+| `2.0.1` | `4.0.2`   | String of text is passed to [[Lightbox media viewer]]'s' <sup>[4](#4-lightbox-media-viewer)</sup> heading |
 
 <br />[Back to top](#wiki-wrapper)<br /><br /><br />
 
 ### 3. Button icon
 
 The button icon is displayed only if the [[Lightbox media viewer]]
-<sup>[[4](#4-lightbox-media-viewer)]</sup> is enabled to help communicate to the
+<sup>[4](#4-lightbox-media-viewer)</sup> is enabled to help communicate to the
 user that they can view this image with more detail.
 
 ###### Logic
@@ -136,7 +137,7 @@ user that they can view this image with more detail.
 | `3.0.1` | `4.0.2`   | Button is displayed. |
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
-> See design specs <sup>[[r1](#resources)]</sup> for visual states
+> See design specs <sup>[r1](#resources)</sup> for visual states
 
 <br />
 
@@ -162,8 +163,8 @@ user that they can view this image with more detail.
 
 `component`
 
-The [[Image]] here mirrors the [[Image]] <sup>[[1](#1-image)]</sup> component
-from above.
+The [[Image]] here mirrors the [[Image]] <sup>[1](#1-image)</sup> component from
+above.
 
 <br />
 
@@ -171,7 +172,7 @@ from above.
 
 `string`
 
-This string of text mirrors the Caption <sup>[[2](#2-caption)]</sup> content
+This string of text mirrors the Caption <sup>[2](#2-caption)</sup> content
 outlined above.
 
 <br />

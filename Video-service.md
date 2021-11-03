@@ -2,9 +2,8 @@
 `Service`
 <!-- category end -->
 
-The Video service intakes a Kaltura player <sup>[[r1](#resources)]</sup>
-`videoId` and fetches the video and associated meta data from Kaltura Media
-Center.
+The Video service intakes a Kaltura player <sup>[r1](#resources)</sup> `videoId`
+and fetches the video and associated meta data from Kaltura Media Center.
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873641-a6835d00-b265-11eb-8433-8c9c73a2e999.png)
 > WIP. Need to verify with dev.
@@ -26,7 +25,7 @@ Center.
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
 
-- Kaltura API <sup>[[r1](#resources)]</sup>
+- Kaltura API <sup>[r1](#resources)</sup>
 
 <br />
 </details>
@@ -66,9 +65,9 @@ Center.
 - <a href="Lightbox-media-viewer#:~:text=(default)%60%20%7C%20%60copy%60%20here%20is%20pre-filled%20by%20Video%20service's%20%60description%60%20if%20provided.">...(default)` | `copy` here is pre-filled by ***Video service***'s `description` if provided.</a>
 
 **[[ Video ]]** (3)
-- <a href="Video#:~:text=custom%20override%20of%20all%20content%20returned%20by%20the%20Video%20service">...custom override of all content returned by the ***Video service***</a>
+- <a href="Video#:~:text=the%20Video%20service%20except%20video">the ***Video service*** except video</a>
 - <a href="Video#:~:text=%7C%20%60undefined%20(default)%60%20%7C%20Caption%20prefilled%20by%20Video%20service's%20provided%20name.">...| `undefined (default)` | Caption prefilled by ***Video service***'s provided name.</a>
-- <a href="Video#:~:text=%3Csup%3E2%5D(%232-poster-image)%5D%3C%2Fsup%3E%20prefilled%20by%20Video%20service's%20provided%20image.">...<sup>2](#2-poster-image)]</sup> prefilled by ***Video service***'s provided image.</a>
+- <a href="Video#:~:text=%3Csup%3E%5B2%5D(%232-poster-image)%3C%2Fsup%3E%20prefilled%20by%20Video%20service's%20provided%20image.">...<sup>[2](#2-poster-image)</sup> prefilled by ***Video service***'s provided image.</a>
 
 
 <br />

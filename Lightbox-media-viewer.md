@@ -70,15 +70,15 @@ in detail.
 - <a href="Card#:~:text=Re-evaluate%20Lightbox%20media%20viewer">Re-evaluate ***Lightbox media viewer***</a>
 
 **[[ Image with caption ]]** (5)
-- <a href="Image-with-caption#:~:text=%601.0.1%60%20%7C%20%60onClick%20%26%26%204.0.2%60%20%7C%20Launches%20the%20Lightbox%20media%20viewer%20%3Csup%3E4%5D(%234-lightbox-media-viewer)%5D%3C%2Fsup%3E%20if">`1.0.1` | `onClick && 4.0.2` | Launches the ***Lightbox media viewer*** <sup>4](#4-lightbox-media-viewer)]</sup> if...</a>
-- <a href="Image-with-caption#:~:text=%7C%20%604.0.2%60%20%7C%20String%20of%20text%20is%20passed%20to%20Lightbox%20media%20viewer's'%20%3Csup%3E4%5D(%234-lightbox-media-viewer)%5D%3C%2Fsup%3E">...| `4.0.2`   | String of text is passed to ***Lightbox media viewer***'s' <sup>4](#4-lightbox-media-viewer)]</sup>...</a>
+- <a href="Image-with-caption#:~:text=%601.0.1%60%20%7C%20%60onClick%20%26%26%204.0.2%60%20%7C%20Launches%20the%20Lightbox%20media%20viewer%20%3Csup%3E%5B4%5D(%234-lightbox-media-viewer)%3C%2Fsup%3E%20if">`1.0.1` | `onClick && 4.0.2` | Launches the ***Lightbox media viewer*** <sup>[4](#4-lightbox-media-viewer)</sup> if...</a>
+- <a href="Image-with-caption#:~:text=%7C%20%604.0.2%60%20%7C%20String%20of%20text%20is%20passed%20to%20Lightbox%20media%20viewer's'%20%3Csup%3E%5B4%5D(%234-lightbox-media-viewer)%3C%2Fsup%3E">...| `4.0.2`   | String of text is passed to ***Lightbox media viewer***'s' <sup>[4](#4-lightbox-media-viewer)</sup>...</a>
 - <a href="Image-with-caption#:~:text=button%20icon%20is%20displayed%20only%20if%20the%20Lightbox%20media%20viewer">button icon is displayed only if the ***Lightbox media viewer***</a>
 - <a href="Image-with-caption#:~:text=%7C%20%60false%60%20%7C%20%60default%60%20disables%20the%20the%20use%20of%20Lightbox%20media%20viewer">...| `false`   | `default` disables the the use of ***Lightbox media viewer***</a>
 - <a href="Image-with-caption#:~:text=See%20Lightbox%20media%20viewer%20for%20more">See ***Lightbox media viewer*** for more</a>
 
 **[[ Video ]]** (5)
-- <a href="Video#:~:text=to%20play%20video%20either%20on%20page%20or%20in%20Lightbox%20media%20viewer">...to play video either on page or in ***Lightbox media viewer***</a>
-- <a href="Video#:~:text=%2F%3E%20%60Lightbox%60%20opens%20Lightbox%20media%20viewer%20%3Csup%3E3%5D(%233-lightbox-media-viewer)%5D%3C%2Fsup%3E.">.../> `Lightbox` opens ***Lightbox media viewer*** <sup>3](#3-lightbox-media-viewer)]</sup>.</a>
+- <a href="Video#:~:text=Lightbox%20media%20viewer.%20Video%20allows%20custom%20override%20of%20all%20content">***Lightbox media viewer***. Video allows custom override of all content...</a>
+- <a href="Video#:~:text=%2F%3E%20%60Lightbox%60%20opens%20Lightbox%20media%20viewer%20%3Csup%3E%5B3%5D(%233-lightbox-media-viewer)%3C%2Fsup%3E.">.../> `Lightbox` opens ***Lightbox media viewer*** <sup>[3](#3-lightbox-media-viewer)</sup>.</a>
 - <a href="Video#:~:text=%7C%20if%20%60string%60%20provided%20%7C%20Pass%20the%20%60string%60%20to%20Lightbox%20media%20viewer%20to%20override%20%60heading%60">...| if `string` provided | Pass the `string` to ***Lightbox media viewer*** to override `heading`</a>
 - <a href="Video#:~:text=%7C%20if%20%60string%60%20provided%20%7C%20Pass%20the%20%60string%60%20to%20Lightbox%20media%20viewer%20to%20override%20%60copy%60">...| if `string` provided | Pass the `string` to ***Lightbox media viewer*** to override `copy`</a>
 - <a href="Video#:~:text=See%20Lightbox%20media%20viewer%20for%20more">See ***Lightbox media viewer*** for more</a>
@@ -115,10 +115,10 @@ in detail.
 
 `required` `component`
 
-The [[Expressive modal]] wraps the Viewer
-<sup>[[2](#2-viewer)]</sup> or [[Carousel]] <sup>[[3](#3-carousel)]</sup>
-content to be viewed, dims the background, and ultimately launches the
-experience based on a user's interaction.
+The [[Expressive modal]] wraps the Viewer <sup>[2](#2-viewer)</sup> or
+[[Carousel]] <sup>[3](#3-carousel)</sup> content to be viewed, dims the
+background, and ultimately launches the experience based on a user's
+interaction.
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
 > See [[Expressive modal]] for more information
@@ -132,7 +132,7 @@ presents a large piece of media to be viewed with supporting `heading` and
 `copy` to provide the user with more information about what they are looking at.
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
-> See design specs <sup>[[r1](#resources)]</sup> for more information
+> See design specs <sup>[r1](#resources)</sup> for more information
 
 <br />
 
@@ -180,19 +180,19 @@ Renders an [[Image]] or [[Video]] depending on what the adopters passes.
 `optional` `string`
 
 This section outlines how the combined content of `heading`
-<sup>[[2.2](#22-heading)]</sup>, and `copy` <sup>[[2.3](#23-copy)]</sup> behave
+<sup>[2.2](#22-heading)</sup>, and `copy` <sup>[2.3](#23-copy)</sup> behave
 together.
 
 ###### Logic
 
-|         | Condition                                                    | Description                                                                                                                                         |
-| :------ | :----------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `2.4.1` | `y-overflow`                                                 | If content exceeds the height of the viewer area then handle the overflow of content with scrolling and a gradient above and below.                 |
-| `2.4.3` | `y-overflow` `sm`                                            | No overflow needed at the small breakpoint if [[Carousel]] <sup>[[3](#3-carousel)]</sup> isn't being used                                           |
-| `2.4.2` | `y-overflow` `sm` [[Carousel]] <sup>[[3](#3-carousel)]</sup> | If [[Carousel]] <sup>[[3](#3-carousel)]</sup> is included at the smallest breakpoint then the above <sup>[2.4.1]</sup> overflow is still in effect. |
+|         | Condition                                                  | Description                                                                                                                                       |
+| :------ | :--------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `2.4.1` | `y-overflow`                                               | If content exceeds the height of the viewer area then handle the overflow of content with scrolling and a gradient above and below.               |
+| `2.4.3` | `y-overflow` `sm`                                          | No overflow needed at the small breakpoint if [[Carousel]] <sup>[3](#3-carousel)</sup> isn't being used                                           |
+| `2.4.2` | `y-overflow` `sm` [[Carousel]] <sup>[3](#3-carousel)</sup> | If [[Carousel]] <sup>[3](#3-carousel)</sup> is included at the smallest breakpoint then the above <sup>[2.4.1]</sup> overflow is still in effect. |
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
-> See design specs <sup>[[r1](#resources)]</sup> for more information
+> See design specs <sup>[r1](#resources)</sup> for more information
 
 <br />[Back to top](#wiki-wrapper)<br /><br /><br />
 
@@ -205,10 +205,10 @@ one or more pieces of media content.
 
 ###### Logic
 
-|       | Condition                                         | Description                                                                                  |
-| :---- | :------------------------------------------------ | :------------------------------------------------------------------------------------------- |
-| `3.1` | `2` or more `media` <sup>[[2.1](#21-media)]</sup> | Carousel renders wrapping multiple `viewer` <sup>[[2](#2-viewer)]</sup> to navigate through. |
-| `3.2` | `1` or less `media` <sup>[[2.1](#21-media)]</sup> | Carousel does not render.                                                                    |
+|       | Condition                                       | Description                                                                                |
+| :---- | :---------------------------------------------- | :----------------------------------------------------------------------------------------- |
+| `3.1` | `2` or more `media` <sup>[2.1](#21-media)</sup> | Carousel renders wrapping multiple `viewer` <sup>[2](#2-viewer)</sup> to navigate through. |
+| `3.2` | `1` or less `media` <sup>[2.1](#21-media)</sup> | Carousel does not render.                                                                  |
 
 ###### Example
 

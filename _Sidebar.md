@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Resources]]
 
 ## Website guidelines
 
@@ -23,7 +22,7 @@
 
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (37)</summary>
+  <summary><strong>Layout component</strong> (36)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -53,7 +52,6 @@
 - [[ Content section ]]
 - [[ Dotcom shell ]]
 - [[ Feature section ]]
-- [[ Layout ]]
 - [[ Lead space block ]]
 - [[ Lead space search ]]
 - [[ Lead space ]]
@@ -112,8 +110,9 @@
 
 
 </details><details>
-  <summary><strong>Utility</strong> (4)</summary>
+  <summary><strong>Utility</strong> (5)</summary>
 
+- [[ Layout ]]
 - [[ Markdown utility ]]
 - [[ Same height utility ]]
 - [[ Scroll animations ]]

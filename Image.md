@@ -17,7 +17,7 @@ various breakpoints standardizing the image data model.
 <details open="true">
   <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
 
-- `<picture>` <sup>[[r2](#resources)]</sup>
+- `<picture>` <sup>[r2](#resources)</sup>
 
 <br />
 </details>
@@ -57,7 +57,7 @@ various breakpoints standardizing the image data model.
 - <a href="Image-with-caption#:~:text=component%20wraps%20the%20responsive%20Image%20component%20we%E2%80%99ve%20built%20and">component wraps the responsive ***Image*** component we’ve built and</a>
 - <a href="Image-with-caption#:~:text=See%20Image%20for%20more">See ***Image*** for more</a>
 - <a href="Image-with-caption#:~:text=Image%20here%20mirrors%20the">***Image*** here mirrors the</a>
-- <a href="Image-with-caption#:~:text=here%20mirrors%20the%20Image%20%3Csup%3E1%5D(%231-image)%5D%3C%2Fsup%3E">here mirrors the ***Image*** <sup>1](#1-image)]</sup></a>
+- <a href="Image-with-caption#:~:text=here%20mirrors%20the%20Image%20%3Csup%3E%5B1%5D(%231-image)%3C%2Fsup%3E%20component">here mirrors the ***Image*** <sup>[1](#1-image)</sup> component</a>
 
 **[[ Lightbox media viewer ]]** (3)
 - <a href="Lightbox-media-viewer#:~:text=an%20Image%20or%20Video%20depending%20on%20what%20the%20adopters">an ***Image*** or Video depending on what the adopters...</a>
@@ -65,10 +65,10 @@ various breakpoints standardizing the image data model.
 - <a href="Lightbox-media-viewer#:~:text=%7C%20If%20an%20Image%20is%20provided%2C%20render%20it%20as%20the%20main%20media%20piece.">| If an ***Image*** is provided, render it as the main media piece....</a>
 
 **[[ Video ]]** (5)
-- <a href="Video#:~:text=%602.1%60%20%7C%20%60undefined%20(default)%60%20%7C%20Poster%20Image%20%3Csup%3E2%5D(%232-poster-image)%5D%3C%2Fsup%3E%20prefilled%20by">`2.1` | `undefined (default)` | Poster ***Image*** <sup>2](#2-poster-image)]</sup> prefilled by...</a>
+- <a href="Video#:~:text=%602.1%60%20%7C%20%60undefined%20(default)%60%20%7C%20Poster%20Image%20%3Csup%3E%5B2%5D(%232-poster-image)%3C%2Fsup%3E%20prefilled%20by">`2.1` | `undefined (default)` | Poster ***Image*** <sup>[2](#2-poster-image)</sup> prefilled by...</a>
 - <a href="Video#:~:text=%602.1%60%20%7C%20Image%20%7C%20Adding%20a%20custom%20Poster">`2.1` | ***Image***             | Adding a custom Poster</a>
-- <a href="Video#:~:text=%7C%20Adding%20a%20custom%20Poster%20Image%20%3Csup%3E2%5D(%232-poster-image)%5D%3C%2Fsup%3E%20overrides%20the">| Adding a custom Poster ***Image*** <sup>2](#2-poster-image)]</sup> overrides the...</a>
-- <a href="Video#:~:text=%7C%20%60Inline%20(default)%60%20replaces%20Poster%20Image%20%3Csup%3E2%5D(%232-poster-image)%5D%3C%2Fsup%3E.%3Cbr%20%2F%3E">...| `Inline (default)` replaces Poster ***Image*** <sup>2](#2-poster-image)]</sup>.<br />...</a>
+- <a href="Video#:~:text=%7C%20Adding%20a%20custom%20Poster%20Image%20%3Csup%3E%5B2%5D(%232-poster-image)%3C%2Fsup%3E%20overrides%20the">| Adding a custom Poster ***Image*** <sup>[2](#2-poster-image)</sup> overrides the...</a>
+- <a href="Video#:~:text=%7C%20%60Inline%20(default)%60%20replaces%20Poster%20Image%20%3Csup%3E%5B2%5D(%232-poster-image)%3C%2Fsup%3E.%3Cbr%20%2F%3E">...| `Inline (default)` replaces Poster ***Image*** <sup>[2](#2-poster-image)</sup>.<br />...</a>
 - <a href="Video#:~:text=See%20Image%20for%20more">See ***Image*** for more</a>
 
 

@@ -45,8 +45,8 @@ through multiple panels of the same type of content upon interaction.
 - <a href="Card-section-carousel#:~:text=carousel%20combines%20the%20Content%20section%2C%20Carousel">...carousel combines the Content section, ***Carousel***</a>
 
 **[[ Lightbox media viewer ]]** (3)
-- <a href="Lightbox-media-viewer#:~:text=or%20Carousel">or ***Carousel***</a>
-- <a href="Lightbox-media-viewer#:~:text=%7C%20No%20overflow%20needed%20at%20the%20small%20breakpoint%20if%20Carousel%20%3Csup%3E3%5D(%233-carousel)%5D%3C%2Fsup%3E%20isn't%20being%20used">...| No overflow needed at the small breakpoint if ***Carousel*** <sup>3](#3-carousel)]</sup> isn't being used...</a>
+- <a href="Lightbox-media-viewer#:~:text=Carousel%20%3Csup%3E%5B3%5D(%233-carousel)%3C%2Fsup%3E%20content%20to%20be">***Carousel*** <sup>[3](#3-carousel)</sup> content to be...</a>
+- <a href="Lightbox-media-viewer#:~:text=%7C%20No%20overflow%20needed%20at%20the%20small%20breakpoint%20if%20Carousel%20%3Csup%3E%5B3%5D(%233-carousel)%3C%2Fsup%3E%20isn't%20being%20used">...| No overflow needed at the small breakpoint if ***Carousel*** <sup>[3](#3-carousel)</sup> isn't being used...</a>
 - <a href="Lightbox-media-viewer#:~:text=Carousel%20component%20can%20be%20included%20to%20help%20view%2C%20and">***Carousel*** component can be included to help view, and...</a>
 
 
@@ -69,4 +69,4 @@ through multiple panels of the same type of content upon interaction.
 <br />
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
-> See box folder <sup>[[r1](#resources)]</sup> for more details
+> See box folder <sup>[r1](#resources)</sup> for more details
