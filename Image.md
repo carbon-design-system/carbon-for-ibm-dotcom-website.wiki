@@ -29,8 +29,8 @@ various breakpoints standardizing the image data model.
  - [[ Data model ]]
  - [[ Logo grid ]]
  - [[ Background media ]]
- - [[ Card ]]
  - [[ Image with caption ]]
+ - [[ Card ]]
  - [[ Lightbox media viewer ]]
  - [[ Video ]]
 
