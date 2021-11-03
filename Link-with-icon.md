@@ -26,8 +26,8 @@ from [[Carbon icons]].
 <details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Card ]]
  - [[ CTA ]]
+ - [[ Card ]]
  - [[ Locale modal ]]
 
 
