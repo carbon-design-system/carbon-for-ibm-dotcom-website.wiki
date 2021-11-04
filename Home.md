@@ -150,10 +150,9 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Carbon tile ]]
 
 
-##### Design only  (10)
+##### Design only  (9)
 
 - [[ Accordion ]]
-- [[ Audio player ]]
 - [[ Content block accordion ]]
 - [[ Cookies ]]
 - [[ FPO images ]]
@@ -164,8 +163,9 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Site feedback ]]
 
 
-##### Feature flag  (2)
+##### Feature flag  (3)
 
+- [[ Audio player ]]
 - [[ Content block card static ]]
 - [[ Content block headlines ]]
 

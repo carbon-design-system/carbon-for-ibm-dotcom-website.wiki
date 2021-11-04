@@ -149,10 +149,9 @@
 
 
 </details><details>
-  <summary><strong>Design only</strong> (10)</summary>
+  <summary><strong>Design only</strong> (9)</summary>
 
 - [[ Accordion ]]
-- [[ Audio player ]]
 - [[ Content block accordion ]]
 - [[ Cookies ]]
 - [[ FPO images ]]
@@ -165,8 +164,9 @@
 
 
 </details><details>
-  <summary><strong>Feature flag</strong> (2)</summary>
+  <summary><strong>Feature flag</strong> (3)</summary>
 
+- [[ Audio player ]]
 - [[ Content block card static ]]
 - [[ Content block headlines ]]
 

@@ -1,5 +1,5 @@
 `Core` <!-- category start -->
-`Design only`
+`Feature flag`
 <!-- category end -->
 
 This [[Audio player]] is for embedding within the page. The component should be
@@ -15,7 +15,9 @@ context.
 <!-- toc end -->
 
 <details>
-  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->0<!-- dependencyCount end -->)</summary><br />
+  <summary><strong>Dependencies</strong> (<!-- dependencyCount start -->1<!-- dependencyCount end -->)</summary><br />
+
+- [[Video service]]
 
 <br />
 </details>
