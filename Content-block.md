@@ -50,10 +50,10 @@ providing you with more flexibility.
  - [[ Card section offset ]]
  - [[ Content block horizontal ]]
  - [[ Content block media ]]
- - [[ Content block cards ]]
  - [[ Content block mixed groups ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
+ - [[ Content block cards ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
 
