@@ -29,8 +29,8 @@
 
  - [[ Card section offset ]]
  - [[ Card section ]]
- - [[ Content group cards ]]
  - [[ Content block cards ]]
+ - [[ Content group cards ]]
 
 
 <br />
