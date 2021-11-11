@@ -52,8 +52,8 @@ limit the number of options for a specific pattern.
   <summary><strong>Used by</strong> (12)</summary><br />
 
  - [[ Data model ]]
- - [[ Card section carousel ]]
  - [[ Card group ]]
+ - [[ Card section carousel ]]
  - [[ Content block ]]
  - [[ Content group ]]
  - [[ Content item ]]
