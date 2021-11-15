@@ -45,15 +45,15 @@ providing you with more flexibility.
 <details>
   <summary><strong>Used by</strong> (11)</summary><br />
 
+ - [[ Content block accordion ]]
  - [[ CTA block ]]
  - [[ Card section offset ]]
  - [[ Content block cards ]]
- - [[ Content block accordion ]]
  - [[ Content block horizontal ]]
+ - [[ Content block media ]]
  - [[ Content block mixed groups ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
- - [[ Content block media ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
 
@@ -154,7 +154,7 @@ provides the component with a high level overview of its content.
 
 |       | props             | description                                        |
 | :---- | :---------------- | :------------------------------------------------- |
-| `2.1` | `*italic*`        | The italic option should be included.              |
+| `2.1` | `*italic*`        | The _italic_ option should be included.            |
 | `2.2` | `<p>new line</p>` | The new line paragraph feature should be included. |
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)

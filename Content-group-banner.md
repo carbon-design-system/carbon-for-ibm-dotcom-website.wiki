@@ -27,7 +27,17 @@ throughout the page.
 <!-- usedby start open="true" --><!-- usedby end -->
 
 <!-- backlinks start open="true" -->
+<details open="true">
+  <summary><strong>Back links</strong> (2)</summary><br />
 
+
+**[[ universal banner ]]** (2)
+- <a href="universal-banner#:~:text=of%20similarities%20between%20this%20component%20and%20the%20Content%20group%20banner.%20Can%20these%20features%20be%20absorbed%20into%20that%2C%20or">...of similarities between this component and the ***Content group banner***. Can these features be absorbed into that, or...</a>
+- <a href="universal-banner#:~:text=Can%20these%20features%20be%20absorbed%20into%20that%2C%20or%20can%20Content%20group%20banner%20depend%20on%20this%20component%20or%20vice">...Can these features be absorbed into that, or can ***Content group banner*** depend on this component or vice</a>
+
+
+<br />
+</details>
 <!-- backlinks end -->
 
 <a name="resources"></a>

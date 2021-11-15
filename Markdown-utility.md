@@ -24,7 +24,7 @@ strips out extraneous `HTML` tags.
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (7)</summary><br />
+  <summary><strong>Used by</strong> (8)</summary><br />
 
  - [[ Data model ]]
  - [[ Footnotes ]]
@@ -32,6 +32,7 @@ strips out extraneous `HTML` tags.
  - [[ Content group ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
+ - [[ universal banner ]]
  - [[ Card ]]
 
 
@@ -41,7 +42,7 @@ strips out extraneous `HTML` tags.
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (8)</summary><br />
+  <summary><strong>Back links</strong> (10)</summary><br />
 
 
 **[[ Content block ]]** (2)
@@ -61,6 +62,10 @@ strips out extraneous `HTML` tags.
 
 **[[ Data model ]]** (1)
 - <a href="Data model#:~:text=%60copy%60%20%7C%20Markdown%20utility">`copy`         | ***Markdown utility***</a>
+
+**[[ universal banner ]]** (2)
+- <a href="universal-banner#:~:text=optional%20String%20of%20text%20formatted%20using%20Markdown%20utility%20with%20a%20limited">optional String of text formatted using ***Markdown utility*** with a limited</a>
+- <a href="universal-banner#:~:text=See%20Markdown%20utility%20for%20more">See ***Markdown utility*** for more</a>
 
 
 <br />

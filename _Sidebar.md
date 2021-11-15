@@ -22,7 +22,7 @@
 
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (36)</summary>
+  <summary><strong>Layout component</strong> (37)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -60,6 +60,7 @@
 - [[ Table of contents ]]
 - [[ Tabs extended media ]]
 - [[ Tabs extended ]]
+- [[ universal banner ]]
 
 
 

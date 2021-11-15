@@ -33,7 +33,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 ## Functional specs
 
 <!-- categories start open="true" type="titleContent" group="Layout component, Service, UI component, Utility" -->
-##### Layout component  (36)
+##### Layout component  (37)
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -71,6 +71,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Table of contents ]]
 - [[ Tabs extended media ]]
 - [[ Tabs extended ]]
+- [[ universal banner ]]
 
 
 ##### Service  (3)

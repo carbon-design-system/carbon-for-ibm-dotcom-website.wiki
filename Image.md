@@ -24,10 +24,11 @@ various breakpoints standardizing the image data model.
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (7)</summary><br />
+  <summary><strong>Used by</strong> (8)</summary><br />
 
  - [[ Data model ]]
  - [[ Logo grid ]]
+ - [[ universal banner ]]
  - [[ Background media ]]
  - [[ Card ]]
  - [[ Image with caption ]]
@@ -41,7 +42,7 @@ various breakpoints standardizing the image data model.
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (15)</summary><br />
+  <summary><strong>Back links</strong> (18)</summary><br />
 
 
 **[[ Card in card ]]** (1)
@@ -70,6 +71,11 @@ various breakpoints standardizing the image data model.
 - <a href="Video#:~:text=%7C%20Adding%20a%20custom%20Poster%20Image%20%3Csup%3E%5B2%5D(%232-poster-image)%3C%2Fsup%3E%20overrides%20the">| Adding a custom Poster ***Image*** <sup>[2](#2-poster-image)</sup> overrides the...</a>
 - <a href="Video#:~:text=%7C%20%60Inline%20(default)%60%20replaces%20Poster%20Image%20%3Csup%3E%5B2%5D(%232-poster-image)%3C%2Fsup%3E.%3Cbr%20%2F%3E">...| `Inline (default)` replaces Poster ***Image*** <sup>[2](#2-poster-image)</sup>.<br />...</a>
 - <a href="Video#:~:text=See%20Image%20for%20more">See ***Image*** for more</a>
+
+**[[ universal banner ]]** (3)
+- <a href="universal-banner#:~:text=optional%20Image%20component%20at%20various">optional ***Image*** component at various</a>
+- <a href="universal-banner#:~:text=%601.0.1%60%20%7C%20%60%40sm%60%20%60%40md%60%20%7C%20Image%20is%20hidden">`1.0.1` | `@sm` `@md` | ***Image*** is hidden</a>
+- <a href="universal-banner#:~:text=See%20Image%20for%20more">See ***Image*** for more</a>
 
 
 <br />

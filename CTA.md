@@ -49,7 +49,7 @@ limit the number of options for a specific pattern.
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (12)</summary><br />
+  <summary><strong>Used by</strong> (13)</summary><br />
 
  - [[ Data model ]]
  - [[ Card group ]]
@@ -59,6 +59,7 @@ limit the number of options for a specific pattern.
  - [[ Content item ]]
  - [[ Content section ]]
  - [[ Feature section ]]
+ - [[ universal banner ]]
  - [[ Card in card ]]
  - [[ Link list ]]
  - [[ Masthead L0 ]]
@@ -71,7 +72,7 @@ limit the number of options for a specific pattern.
 
 <!-- backlinks start -->
 <details>
-  <summary><strong>Back links</strong> (22)</summary><br />
+  <summary><strong>Back links</strong> (24)</summary><br />
 
 
 **[[ CTA block ]]** (1)
@@ -127,6 +128,10 @@ limit the number of options for a specific pattern.
 
 **[[ Writing functional specs ]]** (1)
 - <a href="Writing-functional-specs#:~:text=%601.0.2%60%20%7C%20%60present%60%20%7C%20Enable%20component's%20CTA%2C%20and%20adjusts%20visuals">`1.0.2` | `present` | Enable component's ***CTA***, and adjusts visuals</a>
+
+**[[ universal banner ]]** (2)
+- <a href="universal-banner#:~:text=optional%20CTA%20that%20helps%20navigate%20users%20to%20more%20information">optional ***CTA*** that helps navigate users to more information...</a>
+- <a href="universal-banner#:~:text=See%20CTA%20for%20more">See ***CTA*** for more</a>
 
 
 <br />
