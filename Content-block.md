@@ -49,11 +49,11 @@ providing you with more flexibility.
  - [[ CTA block ]]
  - [[ Card section offset ]]
  - [[ Content block cards ]]
- - [[ Content block horizontal ]]
  - [[ Content block media ]]
  - [[ Content block mixed groups ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
+ - [[ Content block horizontal ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
 
