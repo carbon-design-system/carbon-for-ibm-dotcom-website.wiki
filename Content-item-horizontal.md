@@ -42,8 +42,8 @@ and [[CTA]]s in a horizontally-distributed column layout.
 <details>
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Content block horizontal ]]
  - [[ Tabs extended media ]]
+ - [[ Content block horizontal ]]
 
 
 <br />
