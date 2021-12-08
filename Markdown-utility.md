@@ -30,8 +30,8 @@ strips out extraneous `HTML` tags.
  - [[ Footnotes ]]
  - [[ Content block ]]
  - [[ Content group ]]
- - [[ Content item ]]
  - [[ Content item horizontal ]]
+ - [[ Content item ]]
  - [[ universal banner ]]
  - [[ Card ]]
 
