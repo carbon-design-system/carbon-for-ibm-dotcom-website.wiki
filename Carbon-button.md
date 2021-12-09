@@ -14,8 +14,8 @@
  - [[ Back to top ]]
  - [[ Button group ]]
  - [[ Carousel ]]
- - [[ Filter group ]]
  - [[ Filter panel ]]
+ - [[ Filter group ]]
 
 
 <br />
