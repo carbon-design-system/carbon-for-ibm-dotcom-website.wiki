@@ -47,9 +47,9 @@ providing you with more flexibility.
 
  - [[ Content block accordion ]]
  - [[ CTA block ]]
- - [[ Card section offset ]]
  - [[ Content block cards ]]
  - [[ Content block horizontal ]]
+ - [[ Card section offset ]]
  - [[ Content block media ]]
  - [[ Content block mixed groups ]]
  - [[ Content block segmented ]]

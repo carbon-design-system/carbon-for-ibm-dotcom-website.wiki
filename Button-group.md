@@ -27,8 +27,8 @@ match in widths.
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Lead space ]]
  - [[ CTA ]]
+ - [[ Lead space ]]
 
 
 <br />
