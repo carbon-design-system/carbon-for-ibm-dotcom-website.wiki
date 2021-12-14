@@ -1,7 +1,11 @@
 > **_For documentation on how to use this template more effectively reference
 > the [[Writing functional specs]] page._**
 
-`Tag` <!-- category start -->`Publishing guidelines`<!-- category end -->
+`Tag`
+
+<!-- category start -->
+`Publishing guidelines`
+<!-- category end -->
 
 Description goes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 Nunc pulvinar non felis non rutrum. Vestibulum fringilla imperdiet elit non

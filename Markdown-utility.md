@@ -26,12 +26,12 @@ strips out extraneous `HTML` tags.
 <details>
   <summary><strong>Used by</strong> (8)</summary><br />
 
- - [[ Data model ]]
  - [[ Footnotes ]]
+ - [[ Data model ]]
  - [[ Content block ]]
  - [[ Content group ]]
- - [[ Content item horizontal ]]
  - [[ Content item ]]
+ - [[ Content item horizontal ]]
  - [[ universal banner ]]
  - [[ Card ]]
 
