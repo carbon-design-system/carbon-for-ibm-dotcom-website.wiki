@@ -41,11 +41,11 @@ page's hierarchy.
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ Content block card static ]]
+ - [[ CTA block ]]
  - [[ Content block segmented ]]
- - [[ Content block simple ]]
  - [[ Content group simple ]]
  - [[ Pictogram item ]]
- - [[ CTA block ]]
+ - [[ Content block simple ]]
 
 
 <br />
