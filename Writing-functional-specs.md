@@ -189,8 +189,9 @@ design and development about what the component is, looks like, and does.
   <summary><strong>Example</strong></summary><br />
 
 ```html
-- [[Component or wiki page name 1]] - [[Component or wiki page name 2]] -
-[[Component or wiki page name 3]]
+- [[Component or wiki page name 1]]
+- [[Component or wiki page name 2]]
+- [[Component or wiki page name 3]]
 ```
 
 > ![image](https://user-images.githubusercontent.com/3793636/117873919-f6faba80-b265-11eb-81a5-039bdcd822e8.png)
@@ -238,9 +239,11 @@ linking.
   <summary><strong>Example</strong></summary><br />
 
 ```html
-- r1: [resource example](www.example.com) - r2: [resource
-example](www.example.com) - r3: [resource example](www.example.com) - r6:
-[resource example](www.example.com) - r7: [resource example](www.example.com)
+- r1: [resource example](www.example.com)
+- r2: [resource example](www.example.com)
+- r3: [resource example](www.example.com)
+- r6: [resource example](www.example.com)
+- r7: [resource example](www.example.com)
 ```
 
 <br />
