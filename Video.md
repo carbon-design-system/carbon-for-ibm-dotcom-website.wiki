@@ -43,12 +43,12 @@ by the [[Video service]] except video duration.
 <details>
   <summary><strong>Used by</strong> (8)</summary><br />
 
+ - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
- - [[ CTA block ]]
  - [[ Lead space block ]]
  - [[ Lightbox media viewer ]]
 

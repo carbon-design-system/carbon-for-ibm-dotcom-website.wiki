@@ -40,12 +40,12 @@ the image.
 <details>
   <summary><strong>Used by</strong> (7)</summary><br />
 
+ - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
- - [[ CTA block ]]
  - [[ Lead space block ]]
 
 
