@@ -42,10 +42,10 @@ page's hierarchy.
 
  - [[ Content block card static ]]
  - [[ CTA block ]]
- - [[ Content block segmented ]]
- - [[ Content group simple ]]
- - [[ Pictogram item ]]
  - [[ Content block simple ]]
+ - [[ Content group simple ]]
+ - [[ Content block segmented ]]
+ - [[ Pictogram item ]]
 
 
 <br />
