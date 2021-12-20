@@ -38,8 +38,8 @@ wrapper. It includes a heading and optional children.
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ CTA section ]]
- - [[ Card section carousel ]]
  - [[ Card section ]]
+ - [[ Card section carousel ]]
  - [[ Link list section ]]
 
 
