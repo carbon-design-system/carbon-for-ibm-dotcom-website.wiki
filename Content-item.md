@@ -40,8 +40,8 @@ page's hierarchy.
 <details open="true">
   <summary><strong>Used by</strong> (6)</summary><br />
 
- - [[ Content block card static ]]
  - [[ CTA block ]]
+ - [[ Content block card static ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
