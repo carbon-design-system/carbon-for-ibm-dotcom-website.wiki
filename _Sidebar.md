@@ -22,7 +22,7 @@
 
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (37)</summary>
+  <summary><strong>Layout component</strong> (38)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -52,6 +52,7 @@
 - [[ Content section ]]
 - [[ Dotcom shell ]]
 - [[ Feature section ]]
+- [[ Footnotes section ]]
 - [[ Lead space block ]]
 - [[ Lead space search ]]
 - [[ Lead space ]]
@@ -128,7 +129,7 @@
 
 <!-- categories start open="false" group="Design only, Feature flag, Under construction, Carbon component" -->
 <details>
-  <summary><strong>Carbon component</strong> (16)</summary>
+  <summary><strong>Carbon component</strong> (17)</summary>
 
 - [[ Carbon 2x grid ]]
 - [[ Carbon accordion ]]
@@ -138,6 +139,7 @@
 - [[ Carbon form label ]]
 - [[ Carbon icons ]]
 - [[ Carbon link ]]
+- [[ Carbon list ]]
 - [[ Carbon modal ]]
 - [[ Carbon notification ]]
 - [[ Carbon pagination ]]

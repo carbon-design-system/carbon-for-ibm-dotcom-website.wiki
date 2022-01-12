@@ -33,7 +33,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 ## Functional specs
 
 <!-- categories start open="true" type="titleContent" group="Layout component, Service, UI component, Utility" -->
-##### Layout component  (37)
+##### Layout component  (38)
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -63,6 +63,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Content section ]]
 - [[ Dotcom shell ]]
 - [[ Feature section ]]
+- [[ Footnotes section ]]
 - [[ Lead space block ]]
 - [[ Lead space search ]]
 - [[ Lead space ]]
@@ -131,7 +132,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 ## Additional components
 
 <!-- categories start open="true" type="titleContent" group="Design only, Feature flag, Under construction, Carbon component" -->
-##### Carbon component  (16)
+##### Carbon component  (17)
 
 - [[ Carbon 2x grid ]]
 - [[ Carbon accordion ]]
@@ -141,6 +142,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Carbon form label ]]
 - [[ Carbon icons ]]
 - [[ Carbon link ]]
+- [[ Carbon list ]]
 - [[ Carbon modal ]]
 - [[ Carbon notification ]]
 - [[ Carbon pagination ]]

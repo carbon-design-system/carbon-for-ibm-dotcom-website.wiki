@@ -35,11 +35,12 @@ wrapper. It includes a heading and optional children.
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (4)</summary><br />
+  <summary><strong>Used by</strong> (5)</summary><br />
 
  - [[ CTA section ]]
  - [[ Card section carousel ]]
  - [[ Card section ]]
+ - [[ Footnotes section ]]
  - [[ Link list section ]]
 
 
