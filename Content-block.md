@@ -46,6 +46,7 @@ providing you with more flexibility.
   <summary><strong>Used by</strong> (11)</summary><br />
 
  - [[ Content block accordion ]]
+ - [[ CTA block ]]
  - [[ Card section offset ]]
  - [[ Content block cards ]]
  - [[ Content block horizontal ]]
@@ -55,7 +56,6 @@ providing you with more flexibility.
  - [[ Content block simple ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
- - [[ CTA block ]]
 
 
 <br />
