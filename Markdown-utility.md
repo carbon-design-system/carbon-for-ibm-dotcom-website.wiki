@@ -24,10 +24,9 @@ strips out extraneous `HTML` tags.
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (8)</summary><br />
+  <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ Data model ]]
- - [[ Footnotes ]]
  - [[ Content block ]]
  - [[ Content group ]]
  - [[ Content item horizontal ]]

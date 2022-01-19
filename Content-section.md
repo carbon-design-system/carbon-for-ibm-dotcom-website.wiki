@@ -37,10 +37,10 @@ wrapper. It includes a heading and optional children.
 <details>
   <summary><strong>Used by</strong> (5)</summary><br />
 
+ - [[ Footnotes ]]
  - [[ CTA section ]]
  - [[ Card section carousel ]]
  - [[ Card section ]]
- - [[ Footnotes section ]]
  - [[ Link list section ]]
 
 

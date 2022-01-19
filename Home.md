@@ -33,7 +33,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 ## Functional specs
 
 <!-- categories start open="true" type="titleContent" group="Layout component, Service, UI component, Utility" -->
-##### Layout component  (38)
+##### Layout component  (37)
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -63,7 +63,6 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Content section ]]
 - [[ Dotcom shell ]]
 - [[ Feature section ]]
-- [[ Footnotes section ]]
 - [[ Lead space block ]]
 - [[ Lead space search ]]
 - [[ Lead space ]]

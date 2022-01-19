@@ -24,9 +24,8 @@ environments.
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (3)</summary><br />
+  <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Footnotes ]]
  - [[ Lightbox media viewer ]]
  - [[ Locale modal ]]
 

@@ -9,7 +9,7 @@
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Footnotes section ]]
+ - [[ Footnotes ]]
  - [[ Markdown utility ]]
 
 

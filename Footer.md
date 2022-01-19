@@ -39,12 +39,15 @@ The [[Footer]] is a component that appears at the bottom of every page.
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (3)</summary><br />
+  <summary><strong>Back links</strong> (4)</summary><br />
 
 
 **[[ Dotcom shell ]]** (2)
 - <a href="Dotcom-shell#:~:text=is%2C%20so%20check%20out%20Footer%20for%20how%20to%20use">is, so check out ***Footer*** for how to use</a>
 - <a href="Dotcom-shell#:~:text=See%20Footer%20for%20more">See ***Footer*** for more</a>
+
+**[[ Footnotes ]]** (1)
+- <a href="Footnotes#:~:text=full%20footnote%20list%20appears%20directly%20above%20the%20Footer%20component%20at%20the%20bottom%20of%20the%20page%2C%20and%20uses">...full footnote list appears directly above the ***Footer*** component at the bottom of the page, and uses...</a>
 
 **[[ Translation ]]** (1)
 - <a href="Translation#:~:text=on%20things%20like%20the%20Masthead%20and%20Footer">on things like the Masthead and ***Footer***</a>

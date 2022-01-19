@@ -22,7 +22,7 @@
 
 <!-- categories start open="false" group="Layout component, Service, UI component, Utility" -->
 <details>
-  <summary><strong>Layout component</strong> (38)</summary>
+  <summary><strong>Layout component</strong> (37)</summary>
 
 - [[ CTA block ]]
 - [[ CTA section ]]
@@ -52,7 +52,6 @@
 - [[ Content section ]]
 - [[ Dotcom shell ]]
 - [[ Feature section ]]
-- [[ Footnotes section ]]
 - [[ Lead space block ]]
 - [[ Lead space search ]]
 - [[ Lead space ]]
