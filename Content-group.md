@@ -39,9 +39,9 @@ only one type of child should be used within this component.
 
  - [[ Content block segmented ]]
  - [[ Content group banner ]]
+ - [[ Content group cards ]]
  - [[ Content group pictograms ]]
  - [[ Content group simple ]]
- - [[ Content group cards ]]
 
 
 <br />
