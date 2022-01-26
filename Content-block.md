@@ -51,11 +51,11 @@ providing you with more flexibility.
  - [[ Content block cards ]]
  - [[ Content block horizontal ]]
  - [[ Content block media ]]
- - [[ Content block segmented ]]
  - [[ Content block mixed groups ]]
+ - [[ Content block segmented ]]
  - [[ Content block simple ]]
- - [[ Logo grid ]]
  - [[ Lead space block ]]
+ - [[ Logo grid ]]
 
 
 <br />
