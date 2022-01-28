@@ -43,8 +43,8 @@ the image.
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
- - [[ Content item horizontal ]]
  - [[ Content group simple ]]
+ - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
 
