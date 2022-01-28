@@ -31,8 +31,8 @@ various breakpoints standardizing the image data model.
  - [[ universal banner ]]
  - [[ Background media ]]
  - [[ Card ]]
- - [[ Image with caption ]]
  - [[ Lightbox media viewer ]]
+ - [[ Image with caption ]]
  - [[ Video ]]
 
 
