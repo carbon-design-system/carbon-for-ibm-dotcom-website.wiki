@@ -40,8 +40,8 @@ only one type of child should be used within this component.
  - [[ Content group banner ]]
  - [[ Content block segmented ]]
  - [[ Content group cards ]]
- - [[ Content group simple ]]
  - [[ Content group pictograms ]]
+ - [[ Content group simple ]]
 
 
 <br />
