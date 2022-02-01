@@ -52,8 +52,8 @@ providing you with more flexibility.
  - [[ Content block horizontal ]]
  - [[ Content block media ]]
  - [[ Content block mixed groups ]]
- - [[ Content block simple ]]
  - [[ Content block segmented ]]
+ - [[ Content block simple ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
 
