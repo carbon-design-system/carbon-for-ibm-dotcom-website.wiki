@@ -13,8 +13,8 @@
  - [[ CTA ]]
  - [[ Card ]]
  - [[ Filter panel ]]
- - [[ Locale modal ]]
  - [[ Link with icon ]]
+ - [[ Locale modal ]]
 
 
 <br />
