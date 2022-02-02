@@ -34,8 +34,8 @@ profile services for IBM.com.
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Masthead ]]
  - [[ Masthead L1 ]]
+ - [[ Masthead ]]
 
 
 <br />
