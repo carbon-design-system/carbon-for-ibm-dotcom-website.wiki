@@ -41,11 +41,11 @@ the image.
   <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ CTA block ]]
- - [[ Content block simple ]]
  - [[ Content block segmented ]]
+ - [[ Content block simple ]]
+ - [[ Content group simple ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
- - [[ Content group simple ]]
  - [[ Lead space block ]]
 
 
