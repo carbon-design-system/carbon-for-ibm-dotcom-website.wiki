@@ -11,8 +11,8 @@
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Expressive modal ]]
- - [[ Filter panel ]]
  - [[ Leaving ibm ]]
+ - [[ Filter panel ]]
 
 
 <br />
