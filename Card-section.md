@@ -27,8 +27,8 @@ heading, while the right side includes an array of [[Card]]s
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Card section images ]]
  - [[ Card section simple ]]
+ - [[ Card section images ]]
 
 
 <br />
