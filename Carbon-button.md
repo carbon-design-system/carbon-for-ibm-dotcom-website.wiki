@@ -12,8 +12,8 @@
 
  - [[ Site feedback ]]
  - [[ Back to top ]]
- - [[ Button group ]]
  - [[ Carousel ]]
+ - [[ Button group ]]
  - [[ Filter group ]]
  - [[ Filter panel ]]
 
