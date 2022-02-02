@@ -41,9 +41,9 @@ the image.
   <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ CTA block ]]
+ - [[ Content block simple ]]
  - [[ Content block segmented ]]
  - [[ Content group simple ]]
- - [[ Content block simple ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Lead space block ]]

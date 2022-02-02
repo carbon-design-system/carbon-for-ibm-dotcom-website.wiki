@@ -27,8 +27,8 @@ various breakpoints standardizing the image data model.
   <summary><strong>Used by</strong> (8)</summary><br />
 
  - [[ Data model ]]
- - [[ Logo grid ]]
  - [[ universal banner ]]
+ - [[ Logo grid ]]
  - [[ Background media ]]
  - [[ Card ]]
  - [[ Image with caption ]]
