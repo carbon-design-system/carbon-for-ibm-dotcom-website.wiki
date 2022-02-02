@@ -37,8 +37,8 @@ pre-approved layout types.
 
  - [[ Content block ]]
  - [[ Content group banner ]]
- - [[ Table of contents ]]
  - [[ Content section ]]
+ - [[ Table of contents ]]
 
 
 <br />
