@@ -26,8 +26,8 @@ two or more tag components together within a wrapping list.
 <details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Lead space search ]]
  - [[ Lead space ]]
+ - [[ Lead space search ]]
  - [[ Card ]]
 
 
