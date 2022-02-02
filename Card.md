@@ -38,8 +38,8 @@ action.
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ CTA ]]
- - [[ Feature card ]]
  - [[ Card link ]]
+ - [[ Feature card ]]
 
 
 <br />
