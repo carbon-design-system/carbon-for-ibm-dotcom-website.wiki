@@ -34,8 +34,8 @@ and fetches the video's' associated meta data from Kaltura Media Center.
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ Audio player ]]
- - [[ CTA ]]
  - [[ Lightbox media viewer ]]
+ - [[ CTA ]]
  - [[ Video ]]
 
 

@@ -10,11 +10,11 @@
 <details open="true">
   <summary><strong>Used by</strong> (5)</summary><br />
 
- - [[ CTA ]]
  - [[ Card ]]
  - [[ Filter panel ]]
  - [[ Link with icon ]]
  - [[ Locale modal ]]
+ - [[ CTA ]]
 
 
 <br />
