@@ -11,8 +11,8 @@
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ Footer ]]
- - [[ Link with icon ]]
  - [[ Leaving ibm ]]
+ - [[ Link with icon ]]
  - [[ Markdown utility ]]
 
 
