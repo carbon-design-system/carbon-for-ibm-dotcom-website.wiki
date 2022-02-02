@@ -45,17 +45,17 @@ providing you with more flexibility.
 <details>
   <summary><strong>Used by</strong> (11)</summary><br />
 
+ - [[ Content block accordion ]]
  - [[ CTA block ]]
  - [[ Card section offset ]]
  - [[ Content block cards ]]
- - [[ Content block horizontal ]]
  - [[ Content block media ]]
+ - [[ Content block horizontal ]]
  - [[ Content block mixed groups ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Lead space block ]]
  - [[ Logo grid ]]
- - [[ Content block accordion ]]
 
 
 <br />

@@ -26,8 +26,8 @@ to the core component while we try to contribute these updates back to Carbon.
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Footer ]]
  - [[ Content block accordion ]]
+ - [[ Footer ]]
 
 
 <br />
