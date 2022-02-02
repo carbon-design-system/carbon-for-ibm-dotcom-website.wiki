@@ -45,8 +45,8 @@ by the [[Video service]] except video duration.
 
  - [[ CTA block ]]
  - [[ Content block segmented ]]
- - [[ Content group simple ]]
  - [[ Content block simple ]]
+ - [[ Content group simple ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ Lead space block ]]
