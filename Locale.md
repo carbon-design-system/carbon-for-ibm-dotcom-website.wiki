@@ -25,8 +25,8 @@ current location for translation services.
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Translation ]]
- - [[ Locale modal ]]
  - [[ Footer ]]
+ - [[ Locale modal ]]
 
 
 <br />

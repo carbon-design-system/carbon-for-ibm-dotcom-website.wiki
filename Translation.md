@@ -26,9 +26,9 @@ library on things like the [[Masthead]] and [[Footer]].
 <details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
+ - [[ Footer ]]
  - [[ Leaving ibm ]]
  - [[ Masthead L0 ]]
- - [[ Footer ]]
 
 
 <br />
