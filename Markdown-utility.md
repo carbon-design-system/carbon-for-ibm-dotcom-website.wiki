@@ -28,8 +28,8 @@ strips out extraneous `HTML` tags.
 
  - [[ Data model ]]
  - [[ Content block ]]
- - [[ Content item horizontal ]]
  - [[ Content group ]]
+ - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ universal banner ]]
  - [[ Card ]]
