@@ -37,10 +37,10 @@ only one type of child should be used within this component.
 <details>
   <summary><strong>Used by</strong> (5)</summary><br />
 
+ - [[ Content block segmented ]]
  - [[ Content group banner ]]
  - [[ Content group cards ]]
  - [[ Content group pictograms ]]
- - [[ Content block segmented ]]
  - [[ Content group simple ]]
 
 
