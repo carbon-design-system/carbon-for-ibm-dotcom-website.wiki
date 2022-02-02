@@ -42,8 +42,8 @@ page's hierarchy.
 
  - [[ Content block card static ]]
  - [[ CTA block ]]
- - [[ Content block segmented ]]
  - [[ Content block simple ]]
+ - [[ Content block segmented ]]
  - [[ Content group simple ]]
  - [[ Pictogram item ]]
 
