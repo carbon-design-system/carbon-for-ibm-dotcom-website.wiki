@@ -35,8 +35,8 @@ pre-approved layout types.
 <details>
   <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[ Content group banner ]]
  - [[ Content block ]]
+ - [[ Content group banner ]]
  - [[ Content section ]]
  - [[ Table of contents ]]
 
