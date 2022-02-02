@@ -49,8 +49,8 @@ by the [[Video service]] except video duration.
  - [[ Content group simple ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
- - [[ Lightbox media viewer ]]
  - [[ Lead space block ]]
+ - [[ Lightbox media viewer ]]
 
 
 <br />
