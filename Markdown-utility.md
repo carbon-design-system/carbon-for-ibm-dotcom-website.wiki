@@ -29,8 +29,8 @@ strips out extraneous `HTML` tags.
  - [[ Data model ]]
  - [[ Content block ]]
  - [[ Content group ]]
- - [[ Content item horizontal ]]
  - [[ Content item ]]
+ - [[ Content item horizontal ]]
  - [[ universal banner ]]
  - [[ Card ]]
 

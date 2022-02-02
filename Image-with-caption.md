@@ -44,8 +44,8 @@ the image.
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Content group simple ]]
- - [[ Content item horizontal ]]
  - [[ Content item ]]
+ - [[ Content item horizontal ]]
  - [[ Lead space block ]]
 
 
