@@ -29,8 +29,8 @@ includes an optional media item ([[Image with caption]] or [[Video]]) and
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Content block mixed groups ]]
  - [[ Content block media ]]
+ - [[ Content block mixed groups ]]
 
 
 <br />
