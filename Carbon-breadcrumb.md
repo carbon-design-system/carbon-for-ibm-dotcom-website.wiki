@@ -10,8 +10,8 @@
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Lead space search ]]
  - [[ Lead space ]]
+ - [[ Lead space search ]]
 
 
 <br />
