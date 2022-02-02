@@ -30,8 +30,8 @@ side of a main [[Content block]].
  - [[ Content block ]]
  - [[ Content group banner ]]
  - [[ Content item horizontal ]]
- - [[ Lead space block ]]
  - [[ Link list section ]]
+ - [[ Lead space block ]]
 
 
 <br />
