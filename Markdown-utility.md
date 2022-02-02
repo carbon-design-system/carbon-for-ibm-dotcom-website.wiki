@@ -27,12 +27,12 @@ strips out extraneous `HTML` tags.
   <summary><strong>Used by</strong> (7)</summary><br />
 
  - [[ Data model ]]
- - [[ Content block ]]
  - [[ Content group ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
  - [[ universal banner ]]
  - [[ Card ]]
+ - [[ Content block ]]
 
 
 <br />

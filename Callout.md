@@ -27,8 +27,8 @@ moment.
   <summary><strong>Used by</strong> (3)</summary><br />
 
  - [[ Callout data ]]
- - [[ Callout media ]]
  - [[ Callout quote ]]
+ - [[ Callout media ]]
 
 
 <br />
