@@ -10,12 +10,12 @@
 <details open="true">
   <summary><strong>Used by</strong> (6)</summary><br />
 
+ - [[ Site feedback ]]
  - [[ Back to top ]]
  - [[ Button group ]]
  - [[ Carousel ]]
  - [[ Filter group ]]
  - [[ Filter panel ]]
- - [[ Site feedback ]]
 
 
 <br />
