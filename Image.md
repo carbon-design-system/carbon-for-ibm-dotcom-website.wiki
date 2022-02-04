@@ -26,6 +26,7 @@ various breakpoints standardizing the image data model.
 <details>
   <summary><strong>Used by</strong> (8)</summary><br />
 
+ - [[ Data model ]]
  - [[ Logo grid ]]
  - [[ universal banner ]]
  - [[ Background media ]]
@@ -33,7 +34,6 @@ various breakpoints standardizing the image data model.
  - [[ Image with caption ]]
  - [[ Lightbox media viewer ]]
  - [[ Video ]]
- - [[ Data model ]]
 
 
 <br />
