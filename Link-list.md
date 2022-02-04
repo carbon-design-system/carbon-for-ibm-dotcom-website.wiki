@@ -27,11 +27,11 @@ side of a main [[Content block]].
   <summary><strong>Used by</strong> (6)</summary><br />
 
  - [[ CTA block ]]
+ - [[ Content block ]]
  - [[ Content group banner ]]
  - [[ Content item horizontal ]]
  - [[ Lead space block ]]
  - [[ Link list section ]]
- - [[ Content block ]]
 
 
 <br />
