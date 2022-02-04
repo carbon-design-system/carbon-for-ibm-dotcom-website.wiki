@@ -51,7 +51,6 @@ limit the number of options for a specific pattern.
 <details>
   <summary><strong>Used by</strong> (13)</summary><br />
 
- - [[ Data model ]]
  - [[ Card group ]]
  - [[ Card section carousel ]]
  - [[ Content block ]]
@@ -64,6 +63,7 @@ limit the number of options for a specific pattern.
  - [[ Link list ]]
  - [[ Masthead L0 ]]
  - [[ Quote ]]
+ - [[ Data model ]]
 
 
 <br />
