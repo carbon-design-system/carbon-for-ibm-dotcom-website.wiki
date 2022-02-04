@@ -10,10 +10,10 @@
 <details open="true">
   <summary><strong>Used by</strong> (4)</summary><br />
 
- - [[ Footer ]]
  - [[ Leaving ibm ]]
- - [[ Markdown utility ]]
+ - [[ Footer ]]
  - [[ Link with icon ]]
+ - [[ Markdown utility ]]
 
 
 <br />
