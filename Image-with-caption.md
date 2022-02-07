@@ -43,9 +43,9 @@ the image.
  - [[ CTA block ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
+ - [[ Content group simple ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
- - [[ Content group simple ]]
  - [[ Lead space block ]]
 
 
