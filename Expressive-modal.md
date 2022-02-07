@@ -26,8 +26,8 @@ environments.
 <details open="true">
   <summary><strong>Used by</strong> (2)</summary><br />
 
- - [[ Locale modal ]]
  - [[ Lightbox media viewer ]]
+ - [[ Locale modal ]]
 
 
 <br />
