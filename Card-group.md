@@ -28,9 +28,9 @@
   <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ Card section offset ]]
- - [[ Content group cards ]]
- - [[ Content block cards ]]
  - [[ Card section ]]
+ - [[ Content block cards ]]
+ - [[ Content group cards ]]
 
 
 <br />
