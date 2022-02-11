@@ -37,8 +37,8 @@ action.
 <details open="true">
   <summary><strong>Used by</strong> (3)</summary><br />
 
- - [[ Card link ]]
  - [[ CTA ]]
+ - [[ Card link ]]
  - [[ Feature card ]]
 
 
