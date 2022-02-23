@@ -48,13 +48,13 @@ providing you with more flexibility.
  - [[ Content block accordion ]]
  - [[ CTA block ]]
  - [[ Card section offset ]]
- - [[ Content block horizontal ]]
  - [[ Content block cards ]]
+ - [[ Content block horizontal ]]
  - [[ Content block media ]]
- - [[ Content block mixed groups ]]
  - [[ Content block segmented ]]
  - [[ Content block simple ]]
  - [[ Lead space block ]]
+ - [[ Content block mixed groups ]]
  - [[ Logo grid ]]
 
 
