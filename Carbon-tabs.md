@@ -19,8 +19,11 @@
 
 <!-- backlinks start open="true" -->
 <details open="true">
-  <summary><strong>Back links</strong> (6)</summary><br />
+  <summary><strong>Back links</strong> (7)</summary><br />
 
+
+**[[ Masthead navigation ]]** (1)
+- <a href="Masthead-navigation#:~:text=r4%3A%20Carbon%20tabs">r4: ***Carbon tabs***</a>
 
 **[[ Tabs extended ]]** (5)
 - <a href="Tabs-extended#:~:text=extended%20extends%20the%20Carbon%20tabs%20component%20by%20adding%20the">extended extends the ***Carbon tabs*** component by adding the</a>

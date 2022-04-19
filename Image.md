@@ -28,7 +28,7 @@ various breakpoints standardizing the image data model.
 
  - [[ Data model ]]
  - [[ Logo grid ]]
- - [[ universal banner ]]
+ - [[ Universal banner ]]
  - [[ Background media ]]
  - [[ Card ]]
  - [[ Image with caption ]]
@@ -65,17 +65,17 @@ various breakpoints standardizing the image data model.
 - <a href="Lightbox-media-viewer#:~:text=%602.1.1%60%20%7C%20Image%20%7C%20If%20an">`2.1.1` | ***Image***      | If an</a>
 - <a href="Lightbox-media-viewer#:~:text=%7C%20If%20an%20Image%20is%20provided%2C%20render%20it%20as%20the%20main%20media%20piece.">| If an ***Image*** is provided, render it as the main media piece....</a>
 
+**[[ Universal banner ]]** (3)
+- <a href="Universal-banner#:~:text=optional%20Image%20component%20at%20various">optional ***Image*** component at various</a>
+- <a href="Universal-banner#:~:text=%601.0.1%60%20%7C%20%60%40sm%60%20%60%40md%60%20%7C%20Image%20is%20hidden">`1.0.1` | `@sm` `@md` | ***Image*** is hidden</a>
+- <a href="Universal-banner#:~:text=See%20Image%20for%20more">See ***Image*** for more</a>
+
 **[[ Video ]]** (5)
 - <a href="Video#:~:text=%602.1%60%20%7C%20%60undefined%20(default)%60%20%7C%20Poster%20Image%20%3Csup%3E%5B2%5D(%232-poster-image)%3C%2Fsup%3E%20prefilled%20by">`2.1` | `undefined (default)` | Poster ***Image*** <sup>[2](#2-poster-image)</sup> prefilled by...</a>
 - <a href="Video#:~:text=%602.1%60%20%7C%20Image%20%7C%20Adding%20a%20custom%20Poster">`2.1` | ***Image***             | Adding a custom Poster</a>
 - <a href="Video#:~:text=%7C%20Adding%20a%20custom%20Poster%20Image%20%3Csup%3E%5B2%5D(%232-poster-image)%3C%2Fsup%3E%20overrides%20the">| Adding a custom Poster ***Image*** <sup>[2](#2-poster-image)</sup> overrides the...</a>
 - <a href="Video#:~:text=%7C%20%60Inline%20(default)%60%20replaces%20Poster%20Image%20%3Csup%3E%5B2%5D(%232-poster-image)%3C%2Fsup%3E.%3Cbr%20%2F%3E">...| `Inline (default)` replaces Poster ***Image*** <sup>[2](#2-poster-image)</sup>.<br />...</a>
 - <a href="Video#:~:text=See%20Image%20for%20more">See ***Image*** for more</a>
-
-**[[ universal banner ]]** (3)
-- <a href="universal-banner#:~:text=optional%20Image%20component%20at%20various">optional ***Image*** component at various</a>
-- <a href="universal-banner#:~:text=%601.0.1%60%20%7C%20%60%40sm%60%20%60%40md%60%20%7C%20Image%20is%20hidden">`1.0.1` | `@sm` `@md` | ***Image*** is hidden</a>
-- <a href="universal-banner#:~:text=See%20Image%20for%20more">See ***Image*** for more</a>
 
 
 <br />

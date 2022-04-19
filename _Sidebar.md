@@ -60,7 +60,7 @@
 - [[ Table of contents ]]
 - [[ Tabs extended media ]]
 - [[ Tabs extended ]]
-- [[ universal banner ]]
+- [[ Universal banner ]]
 
 
 
@@ -74,7 +74,7 @@
 
 
 </details><details>
-  <summary><strong>UI component</strong> (31)</summary>
+  <summary><strong>UI component</strong> (34)</summary>
 
 - [[ Back to top ]]
 - [[ Background media ]]
@@ -99,6 +99,9 @@
 - [[ Locale modal ]]
 - [[ Masthead L0 ]]
 - [[ Masthead L1 ]]
+- [[ Masthead account ]]
+- [[ Masthead mobile ]]
+- [[ Masthead navigation ]]
 - [[ Masthead ]]
 - [[ Mega menu ]]
 - [[ Pictogram item ]]
@@ -128,13 +131,14 @@
 
 <!-- categories start open="false" group="Design only, Feature flag, Under construction, Carbon component" -->
 <details>
-  <summary><strong>Carbon component</strong> (17)</summary>
+  <summary><strong>Carbon component</strong> (19)</summary>
 
 - [[ Carbon 2x grid ]]
 - [[ Carbon accordion ]]
 - [[ Carbon breadcrumb ]]
 - [[ Carbon button ]]
 - [[ Carbon checkbox ]]
+- [[ Carbon dropdown ]]
 - [[ Carbon form label ]]
 - [[ Carbon icons ]]
 - [[ Carbon link ]]
@@ -147,6 +151,7 @@
 - [[ Carbon tabs ]]
 - [[ Carbon tag ]]
 - [[ Carbon tile ]]
+- [[ Carbon tooltip ]]
 
 
 

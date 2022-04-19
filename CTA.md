@@ -49,20 +49,19 @@ limit the number of options for a specific pattern.
 
 <!-- usedby start -->
 <details>
-  <summary><strong>Used by</strong> (13)</summary><br />
+  <summary><strong>Used by</strong> (12)</summary><br />
 
  - [[ Data model ]]
- - [[ Card group ]]
  - [[ Card section carousel ]]
+ - [[ Card group ]]
  - [[ Content block ]]
  - [[ Content group ]]
  - [[ Content item ]]
  - [[ Content section ]]
  - [[ Feature section ]]
- - [[ universal banner ]]
+ - [[ Universal banner ]]
  - [[ Card in card ]]
  - [[ Link list ]]
- - [[ Masthead L0 ]]
  - [[ Quote ]]
 
 
@@ -126,12 +125,12 @@ limit the number of options for a specific pattern.
 **[[ Feature section ]]** (1)
 - <a href="Feature-section#:~:text=and%20a%20CTA%20using%20a%20static%20Feature%20card%20allowing%20for">and a ***CTA*** using a static Feature card allowing for...</a>
 
+**[[ Universal banner ]]** (2)
+- <a href="Universal-banner#:~:text=optional%20CTA%20that%20helps%20navigate%20users%20to%20more%20information">optional ***CTA*** that helps navigate users to more information...</a>
+- <a href="Universal-banner#:~:text=See%20CTA%20for%20more">See ***CTA*** for more</a>
+
 **[[ Writing functional specs ]]** (1)
 - <a href="Writing-functional-specs#:~:text=%601.0.2%60%20%7C%20%60present%60%20%7C%20Enable%20component's%20CTA%2C%20and%20adjusts%20visuals">`1.0.2` | `present` | Enable component's ***CTA***, and adjusts visuals</a>
-
-**[[ universal banner ]]** (2)
-- <a href="universal-banner#:~:text=optional%20CTA%20that%20helps%20navigate%20users%20to%20more%20information">optional ***CTA*** that helps navigate users to more information...</a>
-- <a href="universal-banner#:~:text=See%20CTA%20for%20more">See ***CTA*** for more</a>
 
 
 <br />

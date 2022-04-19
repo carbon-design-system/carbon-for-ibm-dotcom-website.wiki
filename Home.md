@@ -71,7 +71,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Table of contents ]]
 - [[ Tabs extended media ]]
 - [[ Tabs extended ]]
-- [[ universal banner ]]
+- [[ Universal banner ]]
 
 
 ##### Service  (3)
@@ -81,7 +81,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Video service ]]
 
 
-##### UI component  (31)
+##### UI component  (34)
 
 - [[ Back to top ]]
 - [[ Background media ]]
@@ -106,6 +106,9 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Locale modal ]]
 - [[ Masthead L0 ]]
 - [[ Masthead L1 ]]
+- [[ Masthead account ]]
+- [[ Masthead mobile ]]
+- [[ Masthead navigation ]]
 - [[ Masthead ]]
 - [[ Mega menu ]]
 - [[ Pictogram item ]]
@@ -131,13 +134,14 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 ## Additional components
 
 <!-- categories start open="true" type="titleContent" group="Design only, Feature flag, Under construction, Carbon component" -->
-##### Carbon component  (17)
+##### Carbon component  (19)
 
 - [[ Carbon 2x grid ]]
 - [[ Carbon accordion ]]
 - [[ Carbon breadcrumb ]]
 - [[ Carbon button ]]
 - [[ Carbon checkbox ]]
+- [[ Carbon dropdown ]]
 - [[ Carbon form label ]]
 - [[ Carbon icons ]]
 - [[ Carbon link ]]
@@ -150,6 +154,7 @@ for IBM.com. Production guideline,publishing process, tips & tricks, etc.
 - [[ Carbon tabs ]]
 - [[ Carbon tag ]]
 - [[ Carbon tile ]]
+- [[ Carbon tooltip ]]
 
 
 ##### Design only  (9)

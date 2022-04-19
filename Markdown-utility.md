@@ -31,7 +31,7 @@ strips out extraneous `HTML` tags.
  - [[ Content group ]]
  - [[ Content item horizontal ]]
  - [[ Content item ]]
- - [[ universal banner ]]
+ - [[ Universal banner ]]
  - [[ Card ]]
 
 
@@ -62,9 +62,9 @@ strips out extraneous `HTML` tags.
 **[[ Data model ]]** (1)
 - <a href="Data model#:~:text=%60copy%60%20%7C%20Markdown%20utility">`copy`         | ***Markdown utility***</a>
 
-**[[ universal banner ]]** (2)
-- <a href="universal-banner#:~:text=optional%20String%20of%20text%20formatted%20using%20Markdown%20utility%20with%20a%20limited">optional String of text formatted using ***Markdown utility*** with a limited</a>
-- <a href="universal-banner#:~:text=See%20Markdown%20utility%20for%20more">See ***Markdown utility*** for more</a>
+**[[ Universal banner ]]** (2)
+- <a href="Universal-banner#:~:text=optional%20String%20of%20text%20formatted%20using%20Markdown%20utility%20with%20a%20limited">optional String of text formatted using ***Markdown utility*** with a limited</a>
+- <a href="Universal-banner#:~:text=See%20Markdown%20utility%20for%20more">See ***Markdown utility*** for more</a>
 
 
 <br />

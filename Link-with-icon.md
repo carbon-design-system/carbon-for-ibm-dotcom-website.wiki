@@ -24,11 +24,12 @@ from [[Carbon icons]].
 
 <!-- usedby start open="true" -->
 <details open="true">
-  <summary><strong>Used by</strong> (3)</summary><br />
+  <summary><strong>Used by</strong> (4)</summary><br />
 
  - [[ CTA ]]
  - [[ Card ]]
  - [[ Locale modal ]]
+ - [[ Masthead mobile ]]
 
 
 <br />
